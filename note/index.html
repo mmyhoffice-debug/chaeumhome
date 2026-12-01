@@ -38,6 +38,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .watch summary::-webkit-details-marker{display:none}
 .watch summary b{font-size:15px;color:var(--g)}
 .watch summary span{font-size:12.5px;color:var(--sub)}
+.watch summary{position:relative;padding-right:34px}.watch summary::after{content:'🔻';position:absolute;right:2px;top:50%;transform:translateY(-50%);font-size:18px}.watch[open] summary::after{content:'🔺'}
 .wl{font-size:12px;color:var(--sub);margin:10px 0 6px}
 .wchips{display:flex;flex-wrap:wrap;gap:6px}
 .chip.w{color:var(--ink);border-color:var(--line);background:var(--soft);font-size:13px;padding:6px 11px}
@@ -382,6 +383,7 @@ var AREA_FIX = {
 var sub = store('note.sub') || '';
 var watch = []; try{ watch = JSON.parse(store('note.watch')||'[]')||[]; }catch(e){ watch=[]; }
 var watchOpen = false;
+document.addEventListener('toggle',function(e){ if(e.target.classList&&e.target.classList.contains('watch')) watchOpen=e.target.open; },true);
 function areaText(it){ return [it.sgg,it.addr,it.name,it.copyname,it.mapq].join(' '); }
 function areasIn(text, list){
   var out=[]; list.forEach(function(a){ var re=new RegExp('(^|[^가-힣])'+a); if(re.test(text)) out.push(a); }); return out;
