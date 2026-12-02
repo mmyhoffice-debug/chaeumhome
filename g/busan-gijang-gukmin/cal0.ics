@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//chaeumhome//KR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:busan-gijang-gukmin-0-20261202@chaeumhome.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:부산 기장군 LH 국민임대 5개 단지 예비입주자 · 2
+ ·3순위 접수 (고촌·정관4·정관5·장안)
+DESCRIPTION:12월 2일(수) 오전 10시 ~ 오후 4시 · 인터넷·모
+ 바일·현장 https://www.chaeumhome.com/g/busan-gijang-gukmin/
+URL:https://www.chaeumhome.com/g/busan-gijang-gukmin/
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:부산 기장군 LH 국민임대 5개 단지 예비입주자 
+ · 2·3순위 접수 (고촌·정관4·정관5·장안)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

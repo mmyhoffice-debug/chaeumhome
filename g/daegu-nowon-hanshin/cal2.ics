@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//chaeumhome//KR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:daegu-nowon-hanshin-2-20270330@chaeumhome.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:대구 노원한신더휴 12평 LH 선착순 매각 · 공고 마
+ 감
+DESCRIPTION:남은 집이 있어도 LH 사정에 따라 일찍 끝날 수
+  있음 https://www.chaeumhome.com/g/daegu-nowon-hanshin/
+URL:https://www.chaeumhome.com/g/daegu-nowon-hanshin/
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:대구 노원한신더휴 12평 LH 선착순 매각 · 공고
+  마감
+END:VALARM
+END:VEVENT
+END:VCALENDAR

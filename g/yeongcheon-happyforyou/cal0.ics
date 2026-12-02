@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//chaeumhome//KR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:yeongcheon-happyforyou-0-20261209@chaeumhome.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:영천 해피포유 34평 LH 선착순 매각 · 계약 가능일
+DESCRIPTION:매주 수요일 오후 1시 ~ 3시 (가장 가까운 날: 12
+ 월 9일) https://www.chaeumhome.com/g/yeongcheon-happyforyou/
+URL:https://www.chaeumhome.com/g/yeongcheon-happyforyou/
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:영천 해피포유 34평 LH 선착순 매각 · 계약 가
+ 능일
+END:VALARM
+END:VEVENT
+END:VCALENDAR

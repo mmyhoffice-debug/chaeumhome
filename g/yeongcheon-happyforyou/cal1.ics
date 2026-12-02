@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//chaeumhome//KR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:yeongcheon-happyforyou-1-20261207@chaeumhome.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:영천 해피포유 34평 LH 선착순 매각 · 사전 예약 
+ 마감
+DESCRIPTION:계약하려는 주 월요일까지 전화 예약(053-603-284
+ 2) https://www.chaeumhome.com/g/yeongcheon-happyforyou/
+URL:https://www.chaeumhome.com/g/yeongcheon-happyforyou/
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:영천 해피포유 34평 LH 선착순 매각 · 사전 예
+ 약 마감
+END:VALARM
+END:VEVENT
+END:VCALENDAR

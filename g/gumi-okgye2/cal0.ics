@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//chaeumhome//KR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gumi-okgye2-0-20261203@chaeumhome.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:구미 옥계 2단지 국민임대 예비입주자 · 접수
+DESCRIPTION:12월 3일(목) 오전 10시 ~ 오후 4시 · 하루만 https
+ ://www.chaeumhome.com/g/gumi-okgye2/
+URL:https://www.chaeumhome.com/g/gumi-okgye2/
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:구미 옥계 2단지 국민임대 예비입주자 · 접수
+END:VALARM
+END:VEVENT
+END:VCALENDAR
