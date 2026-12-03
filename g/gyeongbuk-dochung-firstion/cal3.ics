@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//chaeumhome//KR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gyeongbuk-dochung-firstion-3-20261215@chaeumhome.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:경북도청 푸르지오 퍼스티온 민간분양 · 12/7 청
+ 약 · 당첨자 발표
+DESCRIPTION:청약홈 https://www.chaeumhome.com/g/gyeongbuk-dochung-firs
+ tion/
+URL:https://www.chaeumhome.com/g/gyeongbuk-dochung-firstion/
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:경북도청 푸르지오 퍼스티온 민간분양 · 12/7 
+ 청약 · 당첨자 발표
+END:VALARM
+END:VEVENT
+END:VCALENDAR
