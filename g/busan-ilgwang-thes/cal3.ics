@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//chaeumhome//KR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:busan-ilgwang-thes-3-20261215@chaeumhome.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:부산 기장 일광 THE S 민간분양 · 12/7 청약 · 당첨
+ 자 발표
+DESCRIPTION:청약홈 · 서류접수 12/19~12/23 https://www.chaeumhome.
+ com/g/busan-ilgwang-thes/
+URL:https://www.chaeumhome.com/g/busan-ilgwang-thes/
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:부산 기장 일광 THE S 민간분양 · 12/7 청약 · 당
+ 첨자 발표
+END:VALARM
+END:VEVENT
+END:VCALENDAR

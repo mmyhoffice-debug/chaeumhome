@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//chaeumhome//KR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:uiwang-woram-happy-2-20261217@chaeumhome.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:의왕월암 신혼희망타운 행복주택 · 12/8~10 접수 ·
+  서류 제출
+DESCRIPTION:12월 17일(목) ~ 23일(수) https://www.chaeumhome.com/g/ui
+ wang-woram-happy/
+URL:https://www.chaeumhome.com/g/uiwang-woram-happy/
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:의왕월암 신혼희망타운 행복주택 · 12/8~10 접
+ 수 · 서류 제출
+END:VALARM
+END:VEVENT
+END:VCALENDAR

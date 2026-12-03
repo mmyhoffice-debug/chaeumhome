@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//chaeumhome//KR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:uiwang-woram-happy-3-20270413@chaeumhome.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:의왕월암 신혼희망타운 행복주택 · 12/8~10 접수 ·
+  계약
+DESCRIPTION:2027년 4월 13일 ~ 15일 전자계약 https://www.chaeumhom
+ e.com/g/uiwang-woram-happy/
+URL:https://www.chaeumhome.com/g/uiwang-woram-happy/
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:의왕월암 신혼희망타운 행복주택 · 12/8~10 접
+ 수 · 계약
+END:VALARM
+END:VEVENT
+END:VCALENDAR

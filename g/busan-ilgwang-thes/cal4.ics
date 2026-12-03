@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//chaeumhome//KR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:busan-ilgwang-thes-4-20261228@chaeumhome.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:부산 기장 일광 THE S 민간분양 · 12/7 청약 · 계약
+DESCRIPTION:12월 28일(월) ~ 30일(수) https://www.chaeumhome.com/g/bu
+ san-ilgwang-thes/
+URL:https://www.chaeumhome.com/g/busan-ilgwang-thes/
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:부산 기장 일광 THE S 민간분양 · 12/7 청약 · 계
+ 약
+END:VALARM
+END:VEVENT
+END:VCALENDAR

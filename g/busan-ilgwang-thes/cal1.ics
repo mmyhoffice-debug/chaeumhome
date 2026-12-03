@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//chaeumhome//KR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:busan-ilgwang-thes-1-20261208@chaeumhome.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:부산 기장 일광 THE S 민간분양 · 12/7 청약 · 1순위
+DESCRIPTION:청약홈 https://www.chaeumhome.com/g/busan-ilgwang-thes/
+URL:https://www.chaeumhome.com/g/busan-ilgwang-thes/
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:부산 기장 일광 THE S 민간분양 · 12/7 청약 · 1
+ 순위
+END:VALARM
+END:VEVENT
+END:VCALENDAR
