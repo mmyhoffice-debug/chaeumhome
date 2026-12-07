@@ -13,8 +13,9 @@ def dist(a, b, c, d):
     R = 6371000; p = math.radians
     x = math.sin(p(c - a) / 2) ** 2 + math.cos(p(a)) * math.cos(p(c)) * math.sin(p(d - b) / 2) ** 2
     return round(2 * R * math.asin(math.sqrt(x)))
+VW_OK = [True]
 def geocode(addr):
-    if not K['VWORLD_KEY']: return None
+    if not K['VWORLD_KEY'] or not VW_OK[0]: return None
     for typ in ('road', 'parcel'):
         try:
             u = ('https://api.vworld.kr/req/address?service=address&request=getcoord&version=2.0&crs=epsg:4326&format=json'
@@ -22,7 +23,8 @@ def geocode(addr):
             j = json.loads(get(u))['response']
             if j.get('status') == 'OK':
                 pt = j['result']['point']; return float(pt['y']), float(pt['x'])
-        except Exception as e: print('  geocode 실패', typ, addr, e)
+        except Exception as e:
+            print('  geocode 실패(브이월드는 해외 서버 접속을 막아 GitHub에선 안 될 수 있음)', e); VW_OK[0] = False; return None
     return None
 def bus(lat, lon):
     u = (f'https://apis.data.go.kr/1613000/BusSttnInfoInqireService/getCrdntPrxmtSttnList?serviceKey={sk(K["DATA_GO_KR_KEY"])}'
@@ -37,9 +39,14 @@ def bus(lat, lon):
         out.append({'name': it.get('nodenm'), 'm': d})
     out.sort(key=lambda x: x['m']); return out[:6]
 def schools(c, lat, lon):
-    u = (f'https://open.neis.go.kr/hub/schoolInfo?KEY={K["NEIS_KEY"]}&Type=json&pIndex=1&pSize=1000'
-         f'&ATPT_OFCDC_SC_CODE={c["neis_office"]}&LCTN_SC_NM=%EA%B2%BD%EA%B8%B0%EB%8F%84')
-    j = json.loads(get(u)); rows = j['schoolInfo'][1]['row']
+    rows = []
+    for pi in range(1, 8):
+        u = (f'https://open.neis.go.kr/hub/schoolInfo?KEY={K["NEIS_KEY"]}&Type=json&pIndex={pi}&pSize=1000'
+             f'&ATPT_OFCDC_SC_CODE={c["neis_office"]}')
+        j = json.loads(get(u))
+        if 'schoolInfo' not in j: break
+        rr = j['schoolInfo'][1]['row']; rows += rr
+        if len(rr) < 1000: break
     out = []
     for r in rows:
         ad = (r.get('ORG_RDNMA') or '') + ' ' + (r.get('ORG_RDNDA') or '')
