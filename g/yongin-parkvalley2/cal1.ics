@@ -1,0 +1,10 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//chaeumhome//KO
+BEGIN:VEVENT
+UID:pv2-1@chaeumhome.com
+DTSTART;VALUE=DATE:20261209
+SUMMARY:용인 파크밸리 2단지 · 84㎡ 5억 원대 · 12/9 1순위 · 1순위 접수
+DESCRIPTION:12월 9일(수) · 청약홈 https://www.chaeumhome.com/g/yongin-parkvalley2/
+END:VEVENT
+END:VCALENDAR
