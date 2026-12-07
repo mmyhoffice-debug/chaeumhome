@@ -26,6 +26,12 @@ def geocode(addr):
         except Exception as e:
             print('  geocode 실패(브이월드는 해외 서버 접속을 막아 GitHub에선 안 될 수 있음)', e); VW_OK[0] = False; return None
     return None
+def anchor(c):  # 단지 옆 정류장 이름으로 좌표 잡기(브이월드 대신, TAGO)
+    u = (f'https://apis.data.go.kr/1613000/BusSttnInfoInqireService/getSttnNoList?serviceKey={sk(K["DATA_GO_KR_KEY"])}'
+         f'&cityCode={c["city"]}&nodeNm={urllib.parse.quote(c["anchor_stop"])}&numOfRows=10&pageNo=1&_type=json')
+    j = json.loads(get(u)); it = j['response']['body']['items']['item']
+    it = it[0] if isinstance(it, list) else it
+    return float(it['gpslati']), float(it['gpslong'])
 def bus(lat, lon):
     u = (f'https://apis.data.go.kr/1613000/BusSttnInfoInqireService/getCrdntPrxmtSttnList?serviceKey={sk(K["DATA_GO_KR_KEY"])}'
          f'&gpsLati={lat}&gpsLong={lon}&numOfRows=30&pageNo=1&_type=json')
@@ -50,8 +56,8 @@ def schools(c, lat, lon):
     out = []
     for r in rows:
         ad = (r.get('ORG_RDNMA') or '') + ' ' + (r.get('ORG_RDNDA') or '')
-        if c['school_area'] in ad and r.get('SCHUL_KND_SC_NM') in ('초등학교', '중학교', '고등학교'):
-            g = geocode(r['ORG_RDNMA']); m = dist(lat, lon, *g) if g else None
+        if all(a in ad for a in c['school_area'].split('|')) and r.get('SCHUL_KND_SC_NM') in ('초등학교', '중학교', '고등학교'):
+            g = geocode(r['ORG_RDNMA']) if lat else None; m = dist(lat, lon, *g) if g else None
             out.append({'name': r['SCHUL_NM'], 'kind': r['SCHUL_KND_SC_NM'], 'addr': r['ORG_RDNMA'], 'm': m})
     out.sort(key=lambda x: (x['m'] is None, x['m'] or 0)); return out[:8]
 def trades(c):
@@ -81,11 +87,14 @@ def trades(c):
     return {'count_all': len(res), 'new84_count': len(near), 'new84_median': med, 'new84_recent': near[:6], 'months': 4}
 for slug, c in CFG.items():
     print('▶', slug)
-    lat, lon = c['lat'], c['lon']
-    g = geocode(c['addr'])
-    if g: print('  좌표(주소)', g)
-    out = {'slug': slug, 'name': c['name'], 'updated': datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'), 'lat': lat, 'lon': lon}
-    for key, fn in (('bus', lambda: bus(lat, lon)), ('schools', lambda: schools(c, lat, lon)), ('trades', lambda: trades(c))):
+    lat, lon = c.get('lat'), c.get('lon'); ok = False
+    if c.get('anchor_stop'):
+        try: lat, lon = anchor(c); ok = True; print('  기준 정류장 좌표', c['anchor_stop'], lat, lon)
+        except Exception as e: print('  기준 정류장 실패', e)
+    out = {'coord_ok': ok, 'slug': slug, 'name': c['name'], 'updated': datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'), 'lat': lat, 'lon': lon}
+    jobs = [('schools', lambda: schools(c, lat, lon)), ('trades', lambda: trades(c))]
+    if ok: jobs.insert(0, ('bus', lambda: bus(lat, lon)))
+    for key, fn in jobs:
         try:
             out[key] = fn(); print(' ', key, 'OK', (len(out[key]) if isinstance(out[key], list) else out[key].get('new84_count')))
         except Exception as e:
@@ -94,5 +103,5 @@ for slug, c in CFG.items():
     if os.path.exists(prev):  # 이번에 실패한 칸은 지난번 값 유지
         old = json.load(open(prev, encoding='utf-8'))
         for k in ('bus', 'schools', 'trades'):
-            if out.get(k) is None and old.get(k) is not None: out[k] = old[k]
+            if k in out and out[k] is None and old.get(k) is not None: out[k] = old[k]
     json.dump(out, open(prev, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

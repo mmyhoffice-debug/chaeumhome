@@ -1,13 +1,28 @@
 {
-  "yongin-parkvalley2": {
-    "name": "용인 파크밸리 2단지",
-    "query": "용인반도체클러스터 동일하이빌 파크밸리",
-    "addr": "경기도 용인시 처인구 원삼면 독성리",
-    "lat": 37.1622, "lon": 127.3373,
-    "lawd": "41461",
-    "umd": "원삼면",
-    "neis_office": "J10",
-    "school_area": "원삼면",
-    "new_build": true
-  }
+ "yongin-parkvalley2": {
+  "name": "용인 파크밸리 2단지",
+  "query": "용인반도체클러스터 동일하이빌 파크밸리",
+  "addr": "경기도 용인시 처인구 원삼면 독성리",
+  "lat": 37.1622,
+  "lon": 127.3373,
+  "lawd": "41461",
+  "umd": "원삼면",
+  "neis_office": "J10",
+  "school_area": "원삼면",
+  "new_build": true,
+  "city": "31190",
+  "anchor_stop": "원삼초등학교"
+ },
+ "busan-ilgwang-thes": {
+  "name": "부산 일광 THE S",
+  "lawd": "26710",
+  "neis_office": "C10",
+  "school_area": "일광읍"
+ },
+ "gyeongbuk-dochung-firstion": {
+  "name": "경북도청 푸르지오 퍼스티온",
+  "lawd": "47900",
+  "neis_office": "R10",
+  "school_area": "호명"
+ }
 }
