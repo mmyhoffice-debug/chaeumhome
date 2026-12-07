@@ -1,0 +1,41 @@
+{
+ "coord_ok": false,
+ "slug": "busan-ilgwang-thes",
+ "name": "부산 일광 THE S",
+ "updated": "2026-12-07 11:06 UTC",
+ "lat": null,
+ "lon": null,
+ "schools": [
+  {
+   "name": "(가칭)일광3초등학교",
+   "kind": "초등학교",
+   "addr": "부산광역시 기장군 일광읍 일광로 169",
+   "m": null
+  },
+  {
+   "name": "일광중학교",
+   "kind": "중학교",
+   "addr": "부산광역시 기장군 일광읍 해빛3로 99",
+   "m": null
+  },
+  {
+   "name": "일광초등학교",
+   "kind": "초등학교",
+   "addr": "부산광역시 기장군 일광읍 해빛로 46",
+   "m": null
+  },
+  {
+   "name": "칠암초등학교",
+   "kind": "초등학교",
+   "addr": "부산광역시 기장군 일광읍 박영준길 19",
+   "m": null
+  },
+  {
+   "name": "해빛초등학교",
+   "kind": "초등학교",
+   "addr": "부산광역시 기장군 일광읍 해빛6로 9",
+   "m": null
+  }
+ ],
+ "trades": null
+}

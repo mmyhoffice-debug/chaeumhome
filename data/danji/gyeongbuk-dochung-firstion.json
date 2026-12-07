@@ -1,0 +1,23 @@
+{
+ "coord_ok": false,
+ "slug": "gyeongbuk-dochung-firstion",
+ "name": "경북도청 푸르지오 퍼스티온",
+ "updated": "2026-12-07 11:06 UTC",
+ "lat": null,
+ "lon": null,
+ "schools": [
+  {
+   "name": "경북일고등학교",
+   "kind": "고등학교",
+   "addr": "경상북도 예천군 호명읍 행복로 193",
+   "m": null
+  },
+  {
+   "name": "호명초등학교",
+   "kind": "초등학교",
+   "addr": "경상북도 예천군 호명읍 행복로 151",
+   "m": null
+  }
+ ],
+ "trades": null
+}
