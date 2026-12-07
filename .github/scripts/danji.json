@@ -1,0 +1,13 @@
+{
+  "yongin-parkvalley2": {
+    "name": "용인 파크밸리 2단지",
+    "query": "용인반도체클러스터 동일하이빌 파크밸리",
+    "addr": "경기도 용인시 처인구 원삼면 독성리",
+    "lat": 37.1622, "lon": 127.3373,
+    "lawd": "41461",
+    "umd": "원삼면",
+    "neis_office": "J10",
+    "school_area": "원삼면",
+    "new_build": true
+  }
+}

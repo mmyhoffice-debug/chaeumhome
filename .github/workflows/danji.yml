@@ -1,0 +1,24 @@
+name: 단지 정보 수집(학교·버스·실거래)
+on:
+  schedule:
+    - cron: '17 21 * * *'   # 매일 06:17 KST
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/danji.py
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          NEIS_KEY: ${{ secrets.NEIS_KEY }}
+          SCHOOLINFO_KEY: ${{ secrets.SCHOOLINFO_KEY }}
+          VWORLD_KEY: ${{ secrets.VWORLD_KEY }}
+      - run: |
+          if [ -n "$(git status --porcelain data)" ]; then
+            git config user.name "chaeumhome-bot"
+            git config user.email "chaeumhome-bot@users.noreply.github.com"
+            git add data && git commit -m "단지 정보 자동 수집" && git pull --rebase origin main && git push
+          fi

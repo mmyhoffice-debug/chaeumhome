@@ -1,0 +1,91 @@
+# 단지 정보 수집기 — 매일 GitHub Actions가 실행. 키는 GitHub 비밀 칸(Secrets)에서만 읽음.
+# 결과: data/danji/<slug>.json  (단지 페이지가 이 파일을 읽어 '단지 정보' 칸을 그림)
+import json, os, math, urllib.request, urllib.parse, datetime, re, xml.etree.ElementTree as ET, traceback
+K = {k: os.environ.get(k, '') for k in ['DATA_GO_KR_KEY', 'NEIS_KEY', 'SCHOOLINFO_KEY', 'VWORLD_KEY']}
+CFG = json.load(open(os.path.join(os.path.dirname(__file__), 'danji.json'), encoding='utf-8'))
+OUT = 'data/danji'; os.makedirs(OUT, exist_ok=True)
+def get(url, timeout=25):
+    req = urllib.request.Request(url, headers={'User-Agent': 'chaeumhome-bot/1.0', 'Referer': 'https://www.chaeumhome.com'})
+    with urllib.request.urlopen(req, timeout=timeout) as r: return r.read().decode('utf-8', 'replace')
+def sk(k):  # data.go.kr 키: 이미 인코딩된 키면 그대로
+    return k if '%' in k else urllib.parse.quote(k, safe='')
+def dist(a, b, c, d):
+    R = 6371000; p = math.radians
+    x = math.sin(p(c - a) / 2) ** 2 + math.cos(p(a)) * math.cos(p(c)) * math.sin(p(d - b) / 2) ** 2
+    return round(2 * R * math.asin(math.sqrt(x)))
+def geocode(addr):
+    if not K['VWORLD_KEY']: return None
+    for typ in ('road', 'parcel'):
+        try:
+            u = ('https://api.vworld.kr/req/address?service=address&request=getcoord&version=2.0&crs=epsg:4326&format=json'
+                 f'&type={typ}&address={urllib.parse.quote(addr)}&key={K["VWORLD_KEY"]}&domain=www.chaeumhome.com')
+            j = json.loads(get(u))['response']
+            if j.get('status') == 'OK':
+                pt = j['result']['point']; return float(pt['y']), float(pt['x'])
+        except Exception as e: print('  geocode 실패', typ, addr, e)
+    return None
+def bus(lat, lon):
+    u = (f'https://apis.data.go.kr/1613000/BusSttnInfoInqireService/getCrdntPrxmtSttnList?serviceKey={sk(K["DATA_GO_KR_KEY"])}'
+         f'&gpsLati={lat}&gpsLong={lon}&numOfRows=30&pageNo=1&_type=json')
+    t = get(u); j = json.loads(t)
+    items = (((j.get('response') or {}).get('body') or {}).get('items') or {})
+    items = items.get('item', []) if isinstance(items, dict) else []
+    if isinstance(items, dict): items = [items]
+    out = []
+    for it in items:
+        d = dist(lat, lon, float(it['gpslati']), float(it['gpslong']))
+        out.append({'name': it.get('nodenm'), 'm': d})
+    out.sort(key=lambda x: x['m']); return out[:6]
+def schools(c, lat, lon):
+    u = (f'https://open.neis.go.kr/hub/schoolInfo?KEY={K["NEIS_KEY"]}&Type=json&pIndex=1&pSize=1000'
+         f'&ATPT_OFCDC_SC_CODE={c["neis_office"]}&LCTN_SC_NM=%EA%B2%BD%EA%B8%B0%EB%8F%84')
+    j = json.loads(get(u)); rows = j['schoolInfo'][1]['row']
+    out = []
+    for r in rows:
+        ad = (r.get('ORG_RDNMA') or '') + ' ' + (r.get('ORG_RDNDA') or '')
+        if c['school_area'] in ad and r.get('SCHUL_KND_SC_NM') in ('초등학교', '중학교', '고등학교'):
+            g = geocode(r['ORG_RDNMA']); m = dist(lat, lon, *g) if g else None
+            out.append({'name': r['SCHUL_NM'], 'kind': r['SCHUL_KND_SC_NM'], 'addr': r['ORG_RDNMA'], 'm': m})
+    out.sort(key=lambda x: (x['m'] is None, x['m'] or 0)); return out[:8]
+def trades(c):
+    today = datetime.date.today(); res = []
+    for k in range(4):
+        y, m = today.year, today.month - k
+        while m <= 0: y -= 1; m += 12
+        ymd = f'{y}{m:02d}'
+        u = (f'https://apis.data.go.kr/1613000/RTMSDataSvcAptTrade/getRTMSDataSvcAptTrade?serviceKey={sk(K["DATA_GO_KR_KEY"])}'
+             f'&LAWD_CD={c["lawd"]}&DEAL_YMD={ymd}&numOfRows=1000&pageNo=1')
+        t = get(u)
+        try: root = ET.fromstring(t)
+        except ET.ParseError: print('  실거래 응답 이상', t[:200]); continue
+        for it in root.iter('item'):
+            g = lambda n: (it.findtext(n) or '').strip()
+            try:
+                if g('cdealType') == 'O': continue  # 해제된 거래 제외
+                res.append({'apt': g('aptNm'), 'umd': g('umdNm'), 'area': float(g('excluUseAr')), 'floor': g('floor'),
+                            'price': int(g('dealAmount').replace(',', '')), 'built': int(g('buildYear') or 0),
+                            'date': f"{g('dealYear')}-{int(g('dealMonth')):02d}-{int(g('dealDay')):02d}"})
+            except Exception: pass
+    # 비교용: 2018년 이후 준공 · 전용 80~86㎡
+    near = [r for r in res if r['built'] >= 2018 and 80 <= r['area'] <= 86]
+    near.sort(key=lambda r: r['date'], reverse=True)
+    prices = sorted(r['price'] for r in near)
+    med = prices[len(prices) // 2] if prices else None
+    return {'count_all': len(res), 'new84_count': len(near), 'new84_median': med, 'new84_recent': near[:6], 'months': 4}
+for slug, c in CFG.items():
+    print('▶', slug)
+    lat, lon = c['lat'], c['lon']
+    g = geocode(c['addr'])
+    if g: print('  좌표(주소)', g)
+    out = {'slug': slug, 'name': c['name'], 'updated': datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'), 'lat': lat, 'lon': lon}
+    for key, fn in (('bus', lambda: bus(lat, lon)), ('schools', lambda: schools(c, lat, lon)), ('trades', lambda: trades(c))):
+        try:
+            out[key] = fn(); print(' ', key, 'OK', (len(out[key]) if isinstance(out[key], list) else out[key].get('new84_count')))
+        except Exception as e:
+            print(' ', key, '실패', e); traceback.print_exc(limit=1); out[key] = None
+    prev = os.path.join(OUT, slug + '.json')
+    if os.path.exists(prev):  # 이번에 실패한 칸은 지난번 값 유지
+        old = json.load(open(prev, encoding='utf-8'))
+        for k in ('bus', 'schools', 'trades'):
+            if out.get(k) is None and old.get(k) is not None: out[k] = old[k]
+    json.dump(out, open(prev, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
