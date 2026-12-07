@@ -14,6 +14,7 @@
 body{margin:0;background:var(--g);color:var(--ink);font-family:'Noto Sans KR',system-ui,-apple-system,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--deep);z-index:10}
 .wrap{max-width:560px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:14px 32px}
+.homebtn{flex:0 0 auto;width:46px;height:46px;border-radius:14px;background:#0CD56F;color:#011D16;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:22px;font-weight:900;text-decoration:none;line-height:1}.homebtn small{font-size:10px;font-weight:800;margin-top:1px}
 .top{display:flex;align-items:center;gap:12px;color:#fff;margin:6px 0 10px}
 .logo{width:46px;height:46px;border-radius:14px;background:var(--y);position:relative;flex:none}
 .logo::after{content:"";position:absolute;inset:13px;border:3px solid var(--g);border-radius:4px;border-top-width:7px}
@@ -180,7 +181,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 
 <div class="wrap">
   <div class="top">
-    <div class="logo" aria-hidden="true"></div>
+    <a class="homebtn" href="/" aria-label="채움홈으로">⌂<small>홈</small></a>
     <div><h1>청약·분양 노트</h1><p>공인중개사 이정제 · <span id="upd"></span></p></div>
     <button class="share" id="share" type="button">링크 복사</button>
   </div>
@@ -755,7 +756,7 @@ document.addEventListener('click',function(e){
   if (t.id==='mclose'){ document.getElementById('mapsheet').hidden=true; return; }
   if (t.dataset && t.dataset.who!==undefined){ benWho=t.dataset.who; store('note.who',benWho); render(); return; }
   if (t.classList.contains('tab')){ tab=t.dataset.t; store('note.tab',tab); render(); return; }
-  if (t.dataset.r){ region=t.dataset.r; store('note.region',region); sub=''; store('note.sub',''); render(); return; }
+  if (t.dataset.r){ region=t.dataset.r; store('note.region',region); if(tab==='찜'||tab==='혜택'||tab==='계산기'||tab==='예약'){ tab='전체'; store('note.tab',tab); } sub=''; store('note.sub',''); render(); return; }
   if (t.dataset.sub!==undefined && t.classList.contains('s')){ sub=t.dataset.sub; store('note.sub',sub); render(); return; }
   if (t.dataset.w){ var w=t.dataset.w, k=watch.indexOf(w); if(k>=0) watch.splice(k,1); else watch.push(w); store('note.watch',JSON.stringify(watch)); watchOpen=true; render(); updNew(); toast(k>=0?w+' 관심 지역에서 뺐어요':w+' 공고를 자동으로 모아요'); return; }
   if (t.id==='newbar'){ if(watch.length){ tab='찜'; } else { tab='전체'; region='전국'; } render(); window.scrollTo(0,0); return; }
