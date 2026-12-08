@@ -42,7 +42,7 @@ var cur='전체',D=[];
 function isHouse(t){t=t||'';return !/토지|상가/.test(t)}
 function d(s){return s?new Date(s.replace(/\./g,'-')):null}
 function card(r){var c=r.status==='접수중'?'s1':(r.status==='공고중'?'s2':'s3');var nw=(new Date()-d(r.posted))/864e5<=3?'<span class="new">NEW</span>':'';
-return '<a class="it" href="'+(r.url||'#')+'" target="_blank" rel="noopener"><span class="st '+c+'">'+(r.status||'')+'</span><span class="ty">'+(r.type||'')+'</span>'+nw+'<b>'+r.title+'</b><small>공고 '+(r.posted||'')+' · 마감 '+(r.close||'')+' · LH 원문 보기 ↗</small></a>'}
+return '<a class="it" href="'+(r.url||'#')+'" target="_blank" rel="noopener"><span class="st '+c+'">'+(r.status||'')+'</span><span class="ty">'+(r.region||'').replace('광역시','').replace('상북도','북')+' · '+(r.type||'')+'</span>'+nw+'<b>'+r.title+'</b><small>공고 '+(r.posted||'')+' · 마감 '+(r.close||'')+' · LH 원문 보기 ↗</small></a>'}
 function draw(){var h=D.filter(function(r){return isHouse(r.type)&&(cur==='전체'||(r.type||'').indexOf(cur)>=0)});
 var open=h.filter(function(r){return r.status!=='접수마감'}),closed=h.filter(function(r){return r.status==='접수마감'});
 document.getElementById('list').innerHTML=open.length?open.map(card).join(''):'<p class="muted">지금 접수 중인 공고가 없어요. 새 공고가 뜨면 여기에 바로 올라옵니다.</p>';
