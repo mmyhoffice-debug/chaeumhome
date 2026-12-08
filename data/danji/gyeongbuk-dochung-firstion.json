@@ -2,7 +2,7 @@
  "coord_ok": false,
  "slug": "gyeongbuk-dochung-firstion",
  "name": "경북도청 푸르지오 퍼스티온",
- "updated": "2026-12-07 11:06 UTC",
+ "updated": "2026-12-08 04:47 UTC",
  "lat": null,
  "lon": null,
  "schools": [
@@ -19,5 +19,66 @@
    "m": null
   }
  ],
- "trades": null
+ "trades": {
+  "count_all": 121,
+  "new84_count": 26,
+  "new84_median": 31200,
+  "new84_recent": [
+   {
+    "apt": "동일스위트더파크",
+    "umd": "호명읍 산합리",
+    "area": 84.7978,
+    "floor": "13",
+    "price": 34000,
+    "built": 2019,
+    "date": "2026-11-29"
+   },
+   {
+    "apt": "동일스위트더파크",
+    "umd": "호명읍 산합리",
+    "area": 84.7978,
+    "floor": "6",
+    "price": 30000,
+    "built": 2019,
+    "date": "2026-11-24"
+   },
+   {
+    "apt": "동일스위트더파크",
+    "umd": "호명읍 산합리",
+    "area": 84.7978,
+    "floor": "6",
+    "price": 31200,
+    "built": 2019,
+    "date": "2026-11-21"
+   },
+   {
+    "apt": "동일스위트더파크",
+    "umd": "호명읍 산합리",
+    "area": 84.7978,
+    "floor": "14",
+    "price": 33500,
+    "built": 2019,
+    "date": "2026-11-18"
+   },
+   {
+    "apt": "경북도청모아엘가에듀파크",
+    "umd": "호명읍 산합리",
+    "area": 84.7397,
+    "floor": "14",
+    "price": 27500,
+    "built": 2018,
+    "date": "2026-11-16"
+   },
+   {
+    "apt": "예천이테크코아루",
+    "umd": "예천읍 남본리",
+    "area": 84.99,
+    "floor": "13",
+    "price": 24400,
+    "built": 2018,
+    "date": "2026-11-04"
+   }
+  ],
+  "months": 4
+ }
 }

@@ -2,7 +2,7 @@
  "coord_ok": false,
  "slug": "busan-ilgwang-thes",
  "name": "부산 일광 THE S",
- "updated": "2026-12-07 11:06 UTC",
+ "updated": "2026-12-08 04:47 UTC",
  "lat": null,
  "lon": null,
  "schools": [
@@ -37,5 +37,66 @@
    "m": null
   }
  ],
- "trades": null
+ "trades": {
+  "count_all": 411,
+  "new84_count": 40,
+  "new84_median": 51000,
+  "new84_recent": [
+   {
+    "apt": "일광자이푸르지오2단지",
+    "umd": "일광읍 삼성리",
+    "area": 84.9849,
+    "floor": "25",
+    "price": 54700,
+    "built": 2020,
+    "date": "2026-12-04"
+   },
+   {
+    "apt": "일광자이푸르지오2단지",
+    "umd": "일광읍 삼성리",
+    "area": 84.9849,
+    "floor": "12",
+    "price": 53300,
+    "built": 2020,
+    "date": "2026-12-02"
+   },
+   {
+    "apt": "e편한세상일광",
+    "umd": "일광읍 삼성리",
+    "area": 84.9868,
+    "floor": "20",
+    "price": 51700,
+    "built": 2020,
+    "date": "2026-12-01"
+   },
+   {
+    "apt": "e편한세상일광",
+    "umd": "일광읍 삼성리",
+    "area": 84.9868,
+    "floor": "14",
+    "price": 50800,
+    "built": 2020,
+    "date": "2026-11-28"
+   },
+   {
+    "apt": "일광자이푸르지오1단지",
+    "umd": "일광읍 삼성리",
+    "area": 84.9849,
+    "floor": "17",
+    "price": 49000,
+    "built": 2020,
+    "date": "2026-11-26"
+   },
+   {
+    "apt": "일광자이푸르지오1단지",
+    "umd": "일광읍 삼성리",
+    "area": 84.9849,
+    "floor": "10",
+    "price": 50500,
+    "built": 2020,
+    "date": "2026-11-22"
+   }
+  ],
+  "months": 4
+ }
 }
