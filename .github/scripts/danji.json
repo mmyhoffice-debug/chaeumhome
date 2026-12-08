@@ -24,5 +24,34 @@
   "lawd": "47900",
   "neis_office": "R10",
   "school_area": "호명"
+ },
+ "daegu-centreville-opera": {
+  "name": "대구역 센트레빌 더 오페라",
+  "lawd": "27230",
+  "lawds": [
+   "27230",
+   "27110"
+  ],
+  "umd_near": [
+   "칠성동",
+   "고성동",
+   "침산동",
+   "태평로",
+   "수창동",
+   "인교동",
+   "노원동"
+  ],
+  "neis_office": "D10",
+  "school_area": "북구",
+  "school_any": [
+   "칠성",
+   "고성로",
+   "태평로",
+   "경진로",
+   "침산"
+  ],
+  "city": "22",
+  "anchor_stop": "대구역",
+  "our_price": 49400
  }
 }

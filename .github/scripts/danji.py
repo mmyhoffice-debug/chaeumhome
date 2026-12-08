@@ -56,18 +56,19 @@ def schools(c, lat, lon):
     out = []
     for r in rows:
         ad = (r.get('ORG_RDNMA') or '') + ' ' + (r.get('ORG_RDNDA') or '')
-        if all(a in ad for a in c['school_area'].split('|')) and r.get('SCHUL_KND_SC_NM') in ('초등학교', '중학교', '고등학교'):
+        if all(a in ad for a in c['school_area'].split('|')) and (not c.get('school_any') or any(a in ad for a in c['school_any'])) and r.get('SCHUL_KND_SC_NM') in ('초등학교', '중학교', '고등학교'):
             g = geocode(r['ORG_RDNMA']) if lat else None; m = dist(lat, lon, *g) if g else None
             out.append({'name': r['SCHUL_NM'], 'kind': r['SCHUL_KND_SC_NM'], 'addr': r['ORG_RDNMA'], 'm': m})
     out.sort(key=lambda x: (x['m'] is None, x['m'] or 0)); return out[:8]
 def trades(c):
     today = datetime.date.today(); res = []
-    for k in range(4):
+    for lawd in c.get('lawds', [c['lawd']]):
+     for k in range(4):
         y, m = today.year, today.month - k
         while m <= 0: y -= 1; m += 12
         ymd = f'{y}{m:02d}'
         u = (f'https://apis.data.go.kr/1613000/RTMSDataSvcAptTrade/getRTMSDataSvcAptTrade?serviceKey={sk(K["DATA_GO_KR_KEY"])}'
-             f'&LAWD_CD={c["lawd"]}&DEAL_YMD={ymd}&numOfRows=1000&pageNo=1')
+             f'&LAWD_CD={lawd}&DEAL_YMD={ymd}&numOfRows=1000&pageNo=1')
         t = get(u)
         try: root = ET.fromstring(t)
         except ET.ParseError: print('  실거래 응답 이상', t[:200]); continue
@@ -84,7 +85,18 @@ def trades(c):
     near.sort(key=lambda r: r['date'], reverse=True)
     prices = sorted(r['price'] for r in near)
     med = prices[len(prices) // 2] if prices else None
-    return {'count_all': len(res), 'new84_count': len(near), 'new84_median': med, 'new84_recent': near[:6], 'months': 4}
+    out = {'count_all': len(res), 'new84_count': len(near), 'new84_median': med, 'new84_recent': near[:6], 'months': 4}
+    if c.get('umd_near'):  # 단지 주변 동만: 단지별 최근 거래로 비교표
+        nb = [r for r in near if any(r['umd'].startswith(u) for u in c['umd_near'])]
+        g = {}
+        for r in nb: g.setdefault(r['apt'], []).append(r)
+        rows = []
+        for apt, rs in g.items():
+            rs.sort(key=lambda r: r['date'], reverse=True); ps = sorted(r['price'] for r in rs)
+            rows.append({'apt': apt, 'umd': rs[0]['umd'], 'built': rs[0]['built'], 'n': len(rs), 'last': rs[0]['price'], 'last_date': rs[0]['date'], 'last_floor': rs[0]['floor'], 'last_area': rs[0]['area'], 'median': ps[len(ps) // 2]})
+        rows.sort(key=lambda r: -r['built'])
+        out['near'] = rows[:10]; out['near_count'] = len(nb)
+    return out
 for slug, c in CFG.items():
     print('▶', slug)
     lat, lon = c.get('lat'), c.get('lon'); ok = False
