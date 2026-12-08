@@ -1,0 +1,57 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>대구·경북 LH 임대 공고 모음 · 매입임대·국민임대·공공임대 | 채움홈</title>
+<meta name="description" content="대구·경북에서 올라온 LH 매입임대·국민임대·통합공공임대·전세임대 공고를 하루 세 번 자동으로 모아 접수중인 것부터 보여 드립니다.">
+<meta property="og:title" content="대구·경북 LH 임대 공고 모음"><meta property="og:url" content="https://www.chaeumhome.com/lh/">
+<link rel="icon" href="/favicon.svg">
+<style>
+:root{--bg:#06180F;--card:#0E2A1C;--line:#1F4733;--g:#0CD56F;--t:#E9F3EE;--m:#9DB8AA}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+header{position:sticky;top:0;background:rgba(6,24,15,.95);border-bottom:1px solid var(--line);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;z-index:5}
+header a{color:var(--t);text-decoration:none;font-weight:800}
+main{max-width:720px;margin:0 auto;padding:18px 16px 80px}
+h1{font-size:26px;margin:6px 0 6px;letter-spacing:-.5px}.sub{color:var(--m);margin:0 0 16px;line-height:1.5}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}.chip{border:1px solid var(--line);background:transparent;color:var(--t);border-radius:20px;padding:8px 14px;font-size:14px;font-weight:700}
+.chip.on{background:var(--g);border-color:var(--g);color:#05210F}
+.it{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:0 0 10px;color:var(--t);text-decoration:none}
+.it b{display:block;font-size:16px;line-height:1.4;margin:6px 0}.it small{color:var(--m)}
+.st{display:inline-block;font-size:12px;font-weight:800;border-radius:8px;padding:3px 8px;margin-right:6px}
+.s1{background:var(--g);color:#05210F}.s2{background:#FFDD00;color:#222}.s3{background:#2A3B33;color:#9DB8AA}
+.ty{font-size:12px;color:var(--m);font-weight:700}
+.new{color:#FFDD00;font-size:12px;font-weight:900;margin-left:4px}
+h2{font-size:18px;margin:26px 0 10px}details summary{cursor:pointer;color:var(--m);margin:10px 0}
+.cta{display:flex;gap:8px;margin:18px 0}.cta a{flex:1;text-align:center;border-radius:14px;padding:13px 0;font-weight:800;text-decoration:none}
+.k{background:#FEE500;color:#191600}.p{border:1px solid var(--line);color:var(--t)}
+.muted{color:var(--m);font-size:13px;line-height:1.6}
+</style></head><body>
+<header><a href="/">← 채움홈</a><a href="/note/" style="font-size:14px;color:var(--g)">전국 청약 노트 →</a></header>
+<main>
+<h1>대구·경북 LH 임대 공고 모음</h1>
+<p class="sub">매입임대·국민임대·공공임대·전세임대 공고를 LH에서 하루 세 번(07·12·17시) 자동으로 모읍니다. <b>접수중</b>인 것부터 보여요.</p>
+<div class="chips" id="chips"></div>
+<div id="list"></div>
+<details id="closedBox"><summary>지난 공고(접수 마감) 보기</summary><div id="closed"></div></details>
+<details id="etcBox"><summary>토지·상가 공고(참고)</summary><div id="etc"></div></details>
+<div class="cta"><a class="k" href="http://pf.kakao.com/_TmxhEX/chat" target="_blank" rel="noopener">💬 자격 확인 상담</a><a class="p" href="tel:01057738778">📞 010-5773-8778</a></div>
+<p class="muted" id="upd"></p>
+<p class="muted">자료: 한국토지주택공사(LH) 분양임대공고문 조회 서비스(공공데이터포털). 신청 전 LH 청약플러스 공고 원문을 꼭 확인하세요. · 공인중개사 이정제(채움공인중개사사무소)</p>
+</main>
+<script>
+(function(){
+var HOUSE=['매입임대','국민임대','공공임대','통합공공임대','영구임대','행복주택','전세임대','장기전세','신혼희망타운','분양주택','공공분양'];
+var cur='전체',D=[];
+function isHouse(t){t=t||'';return !/토지|상가/.test(t)}
+function d(s){return s?new Date(s.replace(/\./g,'-')):null}
+function card(r){var c=r.status==='접수중'?'s1':(r.status==='공고중'?'s2':'s3');var nw=(new Date()-d(r.posted))/864e5<=3?'<span class="new">NEW</span>':'';
+return '<a class="it" href="'+(r.url||'#')+'" target="_blank" rel="noopener"><span class="st '+c+'">'+(r.status||'')+'</span><span class="ty">'+(r.type||'')+'</span>'+nw+'<b>'+r.title+'</b><small>공고 '+(r.posted||'')+' · 마감 '+(r.close||'')+' · LH 원문 보기 ↗</small></a>'}
+function draw(){var h=D.filter(function(r){return isHouse(r.type)&&(cur==='전체'||(r.type||'').indexOf(cur)>=0)});
+var open=h.filter(function(r){return r.status!=='접수마감'}),closed=h.filter(function(r){return r.status==='접수마감'});
+document.getElementById('list').innerHTML=open.length?open.map(card).join(''):'<p class="muted">지금 접수 중인 공고가 없어요. 새 공고가 뜨면 여기에 바로 올라옵니다.</p>';
+document.getElementById('closed').innerHTML=closed.map(card).join('');document.getElementById('closedBox').hidden=!closed.length}
+fetch('/data/lh/daegu.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){D=j.items||[];
+var types=['전체'];D.forEach(function(r){if(isHouse(r.type)&&types.indexOf(r.type)<0)types.push(r.type)});
+document.getElementById('chips').innerHTML=types.map(function(t){return '<button class="chip'+(t===cur?' on':'')+'" data-t="'+t+'">'+t+'</button>'}).join('');
+document.getElementById('chips').addEventListener('click',function(e){var t=e.target.dataset.t;if(!t)return;cur=t;[].forEach.call(this.children,function(b){b.classList.toggle('on',b.dataset.t===t)});draw()});
+var etc=D.filter(function(r){return !isHouse(r.type)});document.getElementById('etc').innerHTML=etc.map(card).join('');document.getElementById('etcBox').hidden=!etc.length;
+document.getElementById('upd').textContent='마지막 갱신: '+j.updated.replace(' UTC','')+' (UTC, 한국시간 +9시간)';draw()});
+})();
+</script></body></html>

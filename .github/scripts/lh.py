@@ -3,7 +3,7 @@ import json, os, urllib.request, urllib.parse, datetime
 KEY = os.environ.get('DATA_GO_KR_KEY', '')
 sk = KEY if '%' in KEY else urllib.parse.quote(KEY, safe='')
 today = datetime.date.today(); st = today - datetime.timedelta(days=75)
-REG = {'27': '대구'}
+REG = {'27': '대구', '47': '경북'}
 out = []
 for cd, nm in REG.items():
     for page in range(1, 6):
