@@ -26,7 +26,7 @@ h1{font-size:24px;line-height:1.35;margin:0 0 6px;letter-spacing:-.5px}h2{font-s
 .hero img{width:100%;height:auto}.hero{position:relative}.hero .cap{position:absolute;right:8px;bottom:8px;font-size:11px;background:rgba(0,0,0,.55);color:#fff;padding:2px 8px;border-radius:6px}
 .title{text-align:center;padding:22px 18px 26px;border-bottom:10px solid var(--bg)}.title .name{font-size:22px;font-weight:900;margin:0}.title .sub{color:var(--sub);font-weight:700;margin:4px 0 10px}
 .title .was{color:var(--mut);text-decoration:line-through;font-weight:700;margin:0}.title .now{font-size:34px;font-weight:900;color:var(--g);margin:0;line-height:1.2}.title .now small{font-size:18px;color:var(--ink)}
-.chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:14px}.chips span{border:1px solid #CBD5E1;border-radius:99px;padding:5px 12px;font-size:13px;font-weight:700}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:14px}.chips span{border:1px solid #CBD5E1;border-radius:10px;padding:8px 4px;font-size:13px;font-weight:700;text-align:center;line-height:1.3;word-break:keep-all}.qbtn{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}.qbtn a{display:block;padding:13px 6px;border-radius:12px;font-weight:800;text-align:center;text-decoration:none;font-size:15px}.qbtn .v{background:#E11D2E;color:#fff}.qbtn .c{background:#0F172A;color:#fff}.lstrip{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;margin:12px 0 6px;padding-bottom:4px}.lstrip img{width:150px;height:113px;object-fit:cover;border-radius:10px;flex:none;scroll-snap-align:start;cursor:zoom-in}.calc2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.calc2 label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:700}.calc2 input,.calc2 select{padding:10px;border-radius:10px;border:1px solid #CBD5E1;font:inherit;font-size:16px;background:#fff;width:100%;box-sizing:border-box}.calc2 .w2{grid-column:1/3}.cout{margin-top:12px;padding:14px;border-radius:12px;background:#F1F5F9;line-height:1.7}.cout b{color:#0F172A}.cout .big{font-size:1.35em;color:#16A34A}.faq details{border-bottom:1px solid #E2E8F0;padding:12px 0}.faq summary{font-weight:800;cursor:pointer;list-style:none}.faq summary::before{content:"Q. ";color:#16A34A}.faq p{margin:8px 0 0;color:#334155;line-height:1.7}
 .pts{list-style:none;padding:0;margin:14px 0 0;border-top:2px solid var(--ink)}.pts li{display:flex;gap:12px;align-items:center;padding:12px 2px;border-bottom:1px solid var(--ln);font-size:15px}
 .pts b.n{flex:none;width:26px;height:26px;border-radius:7px;background:var(--dk);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center}.pts mark{background:linear-gradient(transparent 60%,#C7F9DB 60%);color:inherit;font-weight:800}
 table.ov{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:14px;border:1px solid var(--ln)}table.ov th{width:92px;background:var(--dk);color:#fff;font-weight:800;padding:12px 8px;text-align:center;border-bottom:1px solid rgba(255,255,255,.15)}table.ov td{padding:12px;border-bottom:1px solid var(--ln)}table.ov td small{display:block;color:var(--mut);font-size:12.5px}
@@ -86,6 +86,7 @@ footer{background:var(--dk);color:#C9D6D0;font-size:12.5px;padding:22px 18px 110
 <p class="was">처음 분양가 6억 3,390만 원</p>
 <p class="now"><small>84㎡</small> 4억 9,400만 원~</p>
 <div class="chips"><span>최대 22% 할인</span><span>즉시 입주</span><span>1차 계약금 500만 원</span><span>중도금 없음</span><span>취득세 감면(조건)</span><span>발코니 확장 포함가</span></div>
+<div class="qbtn"><a class="v" href="#vsec" id="vbtn">▶ 현장 영상 바로 보기</a><a class="c" href="#calc">대출 계산기</a></div>
 </div>
 
 <section class="sec">
@@ -155,14 +156,15 @@ footer{background:var(--dk);color:#C9D6D0;font-size:12.5px;padding:22px 18px 110
 <section class="sec">
 <p class="eyebrow">INTERIOR</p><h2>세대 내부</h2><p class="lead">현장에서 직접 찍은 사진</p>
 <div class="swipe">
-<figure><img src="/img/centreville/in_1.jpg" alt="거실" class="z"><figcaption>거실</figcaption></figure>
-<figure><img src="/img/centreville/in_2.jpg" alt="주방" class="z"><figcaption>주방</figcaption></figure>
-<figure><img src="/img/centreville/in_3.jpg" alt="안방" class="z"><figcaption>안방</figcaption></figure>
-<figure><img src="/img/centreville/in_6.jpg" alt="침실" class="z"><figcaption>침실</figcaption></figure>
-<figure><img src="/img/centreville/in_5.jpg" alt="드레스룸" class="z"><figcaption>드레스룸</figcaption></figure>
-<figure><img src="/img/centreville/in_4.jpg" alt="욕실" class="z"><figcaption>욕실</figcaption></figure>
-<figure><img src="/img/centreville/in_8.jpg" alt="욕실2" class="z"><figcaption>욕실 2</figcaption></figure>
-<figure><img src="/img/centreville/in_7.jpg" alt="복도" class="z"><figcaption>복도</figcaption></figure>
+<figure><img src="/img/centreville/ip_living.jpg" alt="거실" class="z"><figcaption>거실</figcaption></figure>
+<figure><img src="/img/centreville/ip_living2.jpg" alt="거실에서 본 주방" class="z"><figcaption>거실 · 주방</figcaption></figure>
+<figure><img src="/img/centreville/ip_kitchen.jpg" alt="아일랜드 주방" class="z"><figcaption>아일랜드 주방</figcaption></figure>
+<figure><img src="/img/centreville/ip_bed.jpg" alt="침실" class="z"><figcaption>침실</figcaption></figure>
+<figure><img src="/img/centreville/ip_dress.jpg" alt="드레스룸" class="z"><figcaption>드레스룸</figcaption></figure>
+<figure><img src="/img/centreville/ip_pantry.jpg" alt="팬트리" class="z"><figcaption>팬트리</figcaption></figure>
+<figure><img src="/img/centreville/ip_bath.jpg" alt="욕실" class="z"><figcaption>욕실</figcaption></figure>
+<figure><img src="/img/centreville/ip_bath2.jpg" alt="욕실 2" class="z"><figcaption>욕실 2</figcaption></figure>
+<figure><img src="/img/centreville/ip_entry.jpg" alt="현관" class="z"><figcaption>현관</figcaption></figure>
 </div>
 <p class="hint">👉 옆으로 밀어서 더 보기 · 눌러서 크게 보기</p>
 </section>
@@ -170,19 +172,20 @@ footer{background:var(--dk);color:#C9D6D0;font-size:12.5px;padding:22px 18px 110
 <section class="sec">
 <p class="eyebrow">VIEW</p><h2>고층에서 보이는 것</h2><p class="lead">현장 촬영 · 실제 조망은 동·층·라인마다 다릅니다</p>
 <div class="cgrid">
-<figure><img src="/img/centreville/view_rail.jpg" alt="대구역 철길 조망" class="z"><figcaption>대구역 방향</figcaption></figure>
-<figure><img src="/img/centreville/view_stadium.jpg" alt="DGB대구은행파크 조망" class="z"><figcaption>5호 라인 안방 · 경기장</figcaption></figure>
+<figure><img src="/img/centreville/v_rail.jpg" alt="대구역 철길 조망" class="z"><figcaption>대구역 방향</figcaption></figure>
+<figure><img src="/img/centreville/v_stadium.jpg" alt="DGB대구은행파크 조망" class="z"><figcaption>5호 라인 안방 · 경기장</figcaption></figure>
 </div>
 </section>
 
 <section class="sec">
 <p class="eyebrow">LOCATION</p><h2>입지 환경</h2><p class="lead">대구역·백화점·문화시설까지 걸어서</p>
 <img src="/img/centreville/map.jpg" alt="위치도" class="zoom z">
-<div class="loc"><img src="/img/centreville/station.jpg" alt="대구역" class="z"><div><b class="k">교통</b><h3>대구역 더블 역세권</h3><p>1호선 대구역 도보 5분 · 대구권 광역철도로 구미·경산 출퇴근</p></div></div>
-<div class="loc"><img src="/img/centreville/mall.jpg" alt="쇼핑" class="z"><div><b class="k">쇼핑</b><h3>백화점·대형마트 생활권</h3><p>대구역사 백화점, 칠성시장, 동성로 상권까지 가까이</p></div></div>
-<div class="loc"><img src="/img/centreville/view_stadium.jpg" alt="문화" class="z"><div><b class="k">문화</b><h3>오페라하우스·경기장 문화벨트</h3><p>대구오페라하우스, DGB대구은행파크가 한 생활권</p></div></div>
-<div class="loc"><img src="/img/centreville/train.jpg" alt="주거" class="z"><div><b class="k">주거</b><h3>신축 주거타운 한가운데</h3><p>태평로 일대 새 아파트 단지가 모인 오페라시티</p></div></div>
-<p class="note">※ 위치도는 이해를 돕기 위한 것으로 실제와 다를 수 있습니다.</p>
+<div class="loc"><img src="/img/centreville/train.jpg" alt="대구역 열차" class="z"><div><b class="k">교통</b><h3>대구역 더블 역세권</h3><p>1호선 대구역 도보 5분 · 대구권 광역철도로 구미·경산 출퇴근</p></div></div>
+<div class="loc"><img src="/img/centreville/ls_lotte.jpg" alt="롯데백화점 대구점" class="z"><div><b class="k">쇼핑</b><h3>백화점·대형마트 생활권</h3><p>롯데백화점 대구점·이마트 칠성점, 칠성시장·동성로 상권까지 가까이</p></div></div>
+<div class="loc"><img src="/img/centreville/ls_opera.jpg" alt="대구오페라하우스" class="z"><div><b class="k">문화</b><h3>오페라하우스·경기장 문화벨트</h3><p>대구오페라하우스, DGB대구은행파크가 한 생활권</p></div></div>
+<div class="loc"><img src="/img/centreville/v_town.jpg" alt="고층에서 본 주변 새 아파트" class="z"><div><b class="k">주거</b><h3>신축 주거타운 한가운데</h3><p>태평로 일대 새 아파트 단지가 모인 오페라시티</p></div></div>
+<p class="hint" style="margin-top:14px">걸어서 닿는 생활 시설 👉 옆으로 밀어 보기</p><div class="lstrip"><img src="/img/centreville/ls_lotte.jpg" alt="롯데백화점 대구점" class="z"><img src="/img/centreville/ls_opera.jpg" alt="대구오페라하우스" class="z"><img src="/img/centreville/ls_emart.jpg" alt="이마트 칠성점" class="z"><img src="/img/centreville/ls_concert.jpg" alt="대구콘서트하우스" class="z"><img src="/img/centreville/ls_dgb.jpg" alt="DGB대구은행파크" class="z"><img src="/img/centreville/ls_cgv.jpg" alt="CGV 대구" class="z"></div>
+<p class="note">※ 위치도는 이해를 돕기 위한 것으로 실제와 다를 수 있습니다. 주거 사진은 현장 고층에서 직접 찍은 주변 모습입니다.</p>
 </section>
 
 <section class="sec">
@@ -206,6 +209,30 @@ footer{background:var(--dk);color:#C9D6D0;font-size:12.5px;padding:22px 18px 110
 <li><b class="n">03</b><div><h3>도심 문화벨트</h3><p>오페라하우스·콘서트하우스·창조캠퍼스·경기장 한 생활권</p></div></li>
 </ul>
 <a class="boxline" href="#apply">대구역 앞 마지막 새 아파트, 지금 상담 →</a>
+</section>
+
+<section class="sec" id="calc">
+<p class="eyebrow">CALCULATOR</p><h2>대출 · 월 상환<br>계산기</h2><p class="lead">분양가를 고르면 내 돈과 월 상환액이 바로 나옵니다</p>
+<div class="calc2">
+<label class="w2">타입·라인<select id="cp"><option value="x">✏️ 금액 직접 입력</option><option value="49400" selected>84A 1호 4억 9,400만부터</option><option value="52200">84A 5호 5억 2,200만부터</option><option value="51300">84B 5억 1,300만부터</option><option value="50800">84C 5억 800만부터</option><option value="51300">84D 5억 1,300만부터</option></select><input id="cpx" inputmode="numeric" placeholder="분양가 입력 (예: 494,000,000)" style="display:none;margin-top:6px"></label>
+<label>대출(분양가의 %)<input id="cl" type="number" value="70" min="0" max="80" step="5"></label>
+<label>금리(연 %)<input id="cr" type="number" value="4.0" step="0.1"></label>
+<label class="w2">기간(년)<input id="cy" type="number" value="30" min="5" max="50"></label>
+</div>
+<div id="co" class="cout"></div>
+<p class="note">※ 원리금균등 기준 어림값입니다. 실제 한도·금리는 소득·주택 수·은행 심사에 따라 다릅니다. 상담 때 내 조건으로 같이 계산해 드립니다.</p>
+<h3 style="margin:22px 0 8px">㎡ ↔ 평 바로 바꾸기</h3>
+<div class="calc2"><label>㎡<input id="um" inputmode="decimal" value="84"></label><label>평<input id="up" inputmode="decimal"></label></div>
+<p class="note">1평 = 3.3058㎡ · 전용 84㎡ ≈ 25.4평, 공급 약 115㎡ ≈ 35평</p>
+</section>
+
+<section class="sec faq">
+<p class="eyebrow">FAQ</p><h2>자주 묻는 질문</h2>
+<details><summary>정말 바로 들어가 살 수 있나요?</summary><p>네. 2026년 2월 준공된 다 지어진 아파트라 세대를 직접 보고 고른 뒤 잔금을 내면 바로 입주합니다.</p></details>
+<details><summary>계약금은 얼마가 필요한가요?</summary><p>계약금은 5%이고, 1차로 500만 원만 먼저 내면 됩니다. 나머지 계약금은 14일 이내, 중도금 없이 잔금으로 마무리합니다.</p></details>
+<details><summary>취득세 감면은 누구나 받나요?</summary><p>아닙니다. 올해 안 잔금, 취득가액 6억 원 이하 등 조건이 있고 개인 상황(주택 수 등)에 따라 달라집니다. 상담 때 내 조건으로 확인해 드립니다.</p></details>
+<details><summary>어느 라인이 좋나요?</summary><p>5호 라인(84A)은 남서향에 안방 창이 양쪽으로 나 있고 DGB대구은행파크가 보입니다. 3호(84C)는 남동향 코너, 2·4호(84B)는 남서향입니다. 남은 호실은 상담 때 실시간으로 안내해 드립니다.</p></details>
+<details><summary>할인은 언제까지인가요?</summary><p>할인 분양은 남은 호실이 다 나갈 때까지입니다. 동·호수와 계약 시점에 따라 할인율이 다를 수 있습니다.</p></details>
 </section>
 
 <section class="sec" id="vsec"><p class="eyebrow">VIDEO</p><h2>현장 영상</h2><div class="vid empty" id="vid" data-s="daegu-centreville-opera"></div></section>
@@ -238,5 +265,16 @@ show('a');
 var fl=document.querySelector('.float');new IntersectionObserver(function(e){var v=e.some(function(x){return x.isIntersecting});fl.style.display=v?'none':'flex'}).observe(document.getElementById('apply'));
 document.querySelectorAll('.agree').forEach(function(g){var all=g.querySelector('.aall'),sub=g.querySelectorAll('.a1,.a2');all.onchange=function(){sub.forEach(function(s){s.checked=all.checked})};sub.forEach(function(s){s.onchange=function(){all.checked=[].every.call(sub,function(x){return x.checked})}})});
 function go(f){var n=f.n.value.trim(),p=f.p.value.trim();if(!n||!p)return false;var body='[대구역 센트레빌 상담 신청] 성함: '+n+' / 연락처: '+p+' / 개인정보 수집·이용 및 제3자 제공 동의함';try{gtag&&gtag('event','lead',{page:'centreville'})}catch(e){}location.href='sms:01057738778?body='+encodeURIComponent(body);f.querySelector('.formmsg').style.display='block';return false}
-fetch('/videos.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():{}}).then(function(m){var v=document.getElementById('vid'),id=m&&m[v.dataset.s];if(!id){document.getElementById('vsec').style.display='none';return}v.className='vid';v.innerHTML='<iframe src="https://www.youtube.com/embed/'+id+'" allowfullscreen loading="lazy"></iframe>'}).catch(function(){document.getElementById('vsec').style.display='none'});
+(function(){function W(x){return Math.round(x).toLocaleString('ko-KR')+'원'}
+var cp=document.getElementById('cp'),cx=document.getElementById('cpx');
+function price(){if(cp.value==='x')return +(cx.value.replace(/[^0-9]/g,''));return +cp.value*10000}
+function u(){cx.style.display=cp.value==='x'?'block':'none';var P=price(),L=+document.getElementById('cl').value/100,r=+document.getElementById('cr').value/1200,n=+document.getElementById('cy').value*12,o=document.getElementById('co');
+if(!P){o.innerHTML='분양가를 입력하면 바로 계산됩니다';return}
+var loan=Math.round(P*L/10000)*10000,own=P-loan,mo=r?loan*r/(1-Math.pow(1+r,-n)):loan/n;mo=Math.round(mo/1000)*1000;
+o.innerHTML='분양가 <b>'+W(P)+'</b><br>대출 <b>'+W(loan)+'</b> · 내 돈 <b>'+W(own)+'</b><br>월 상환 약 <b class="big">'+W(mo)+'</b> ('+(n/12)+'년, 연 '+(r*1200).toFixed(1)+'%)'}
+cx.addEventListener('input',function(){var d=cx.value.replace(/[^0-9]/g,'');cx.value=d?(+d).toLocaleString('ko-KR'):'';u()});
+['cp','cl','cr','cy'].forEach(function(i){document.getElementById(i).addEventListener('input',u)});u();
+var um=document.getElementById('um'),up=document.getElementById('up');function f(x){return (Math.round(x*10)/10).toString()}
+um.addEventListener('input',function(){var m=parseFloat(um.value);up.value=isNaN(m)?'':f(m/3.3058)});up.addEventListener('input',function(){var q=parseFloat(up.value);um.value=isNaN(q)?'':f(q*3.3058)});up.value=f(84/3.3058)})();
+fetch('/videos.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():{}}).then(function(m){var v=document.getElementById('vid'),id=m&&m[v.dataset.s];if(!id){document.getElementById('vsec').style.display='none';document.getElementById('vbtn').style.display='none';return}v.className='vid';v.innerHTML='<iframe src="https://www.youtube.com/embed/'+id+'" allowfullscreen loading="lazy"></iframe>'}).catch(function(){document.getElementById('vsec').style.display='none'});
 </script></body></html>
