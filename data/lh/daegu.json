@@ -1,0 +1,225 @@
+{
+ "updated": "2026-12-08 01:38 UTC",
+ "items": [
+  {
+   "title": "(대구도남) 단독, 자족, 근린생활, 주차장, 준주거용지 공급 공고",
+   "type": "토지",
+   "region": "대구광역시",
+   "status": "접수중",
+   "posted": "2026.11.24",
+   "close": "2026.12.08",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008179&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+   "id": "BN-0008179"
+  },
+  {
+   "title": "대구국가산업단지 2단계 산업시설용지 공급 공고",
+   "type": "토지",
+   "region": "대구광역시",
+   "status": "공고중",
+   "posted": "2026.12.03",
+   "close": "2026.12.18",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008224&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+   "id": "BN-0008224"
+  },
+  {
+   "title": "[토지리턴제] 대구연호 업무시설 및 상업시설용지 공급공고",
+   "type": "토지",
+   "region": "대구광역시",
+   "status": "공고중",
+   "posted": "2026.12.08",
+   "close": "2026.12.22",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008237&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+   "id": "BN-0008237"
+  },
+  {
+   "title": "[정정공고]2026년 3차 대구경북지역 신혼ㆍ신생아Ⅰ매입임대 입주자 모집공고",
+   "type": "매입임대",
+   "region": "대구광역시 외",
+   "status": "접수마감",
+   "posted": "2026.10.06",
+   "close": "2026.10.15",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020876&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "id": "2015122300020876"
+  },
+  {
+   "title": "2026년 3차 대구경북지역 신혼ㆍ신생아Ⅱ(전세형) 입주자 모집공고",
+   "type": "매입임대",
+   "region": "대구광역시 외",
+   "status": "접수마감",
+   "posted": "2026.09.29",
+   "close": "2026.10.15",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020841&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "id": "2015122300020841"
+  },
+  {
+   "title": "2026년 3차 대구경북지역 신혼ㆍ신생아Ⅰ매입임대 입주자 모집공고",
+   "type": "매입임대",
+   "region": "대구광역시 외",
+   "status": "접수마감",
+   "posted": "2026.09.29",
+   "close": "2026.10.15",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020840&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "id": "2015122300020840"
+  },
+  {
+   "title": "2026년 3차 대구경북지역 청년매입임대 입주자 모집공고",
+   "type": "매입임대",
+   "region": "대구광역시 외",
+   "status": "접수마감",
+   "posted": "2026.09.29",
+   "close": "2026.10.15",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020838&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "id": "2015122300020838"
+  },
+  {
+   "title": "[정정공고]대구연호 A-2BL, A-3BL 통합공공임대주택 입주자 모집",
+   "type": "통합공공임대",
+   "region": "대구광역시",
+   "status": "접수마감",
+   "posted": "2026.10.06",
+   "close": "2026.10.16",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020878&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+   "id": "2015122300020878"
+  },
+  {
+   "title": "대구연호 A-2BL, A-3BL 통합공공임대주택 입주자 모집",
+   "type": "통합공공임대",
+   "region": "대구광역시",
+   "status": "접수마감",
+   "posted": "2026.09.30",
+   "close": "2026.10.16",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020855&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+   "id": "2015122300020855"
+  },
+  {
+   "title": "[정정공고]2026년 하반기 대구경북지역 기존주택매입 입주자 모집공고",
+   "type": "매입임대",
+   "region": "대구광역시 외",
+   "status": "접수마감",
+   "posted": "2026.10.06",
+   "close": "2026.10.21",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020877&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "id": "2015122300020877"
+  },
+  {
+   "title": "2026년 하반기 대구경북지역 기존주택매입 입주자 모집공고",
+   "type": "매입임대",
+   "region": "대구광역시 외",
+   "status": "접수마감",
+   "posted": "2026.10.06",
+   "close": "2026.10.21",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020875&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "id": "2015122300020875"
+  },
+  {
+   "title": "대구연호 자족시설용지(자2-1~2) 일괄공급 재공고",
+   "type": "토지",
+   "region": "대구광역시",
+   "status": "접수마감",
+   "posted": "2026.10.14",
+   "close": "2026.10.28",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008071&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+   "id": "BN-0008071"
+  },
+  {
+   "title": "[정정공고]대곡 호정포레스트, 풍경그린, 옥포 르상트레빌, 테크노4 10년공공임대주택 예비입주자 모집",
+   "type": "공공임대",
+   "region": "대구광역시",
+   "status": "접수마감",
+   "posted": "2026.10.22",
+   "close": "2026.10.29",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061191&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
+   "id": "0000061191"
+  },
+  {
+   "title": "대곡 호정포레스트, 풍경그린, 옥포 르상트레빌, 테크노4 10년공공임대주택 예비입주자 모집",
+   "type": "공공임대",
+   "region": "대구광역시",
+   "status": "접수마감",
+   "posted": "2026.10.20",
+   "close": "2026.10.29",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061187&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
+   "id": "0000061187"
+  },
+  {
+   "title": "2026년 2차 대구경북지역 든든전세주택 입주자 모집공고(비분양전환형)",
+   "type": "매입임대",
+   "region": "대구광역시 외",
+   "status": "접수마감",
+   "posted": "2026.10.21",
+   "close": "2026.11.04",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020923&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "id": "2015122300020923"
+  },
+  {
+   "title": "2026년 대구권 LH희망상가(일반형-수의) 입점자 모집",
+   "type": "임대상가(공모ㆍ심사)",
+   "region": "대구광역시",
+   "status": "접수마감",
+   "posted": "2026.10.23",
+   "close": "2026.11.23",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020914&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=38&mi=1069",
+   "id": "2015122300020914"
+  },
+  {
+   "title": "대구안심3 임대상가 입점자 모집공고",
+   "type": "임대상가(추첨)",
+   "region": "대구광역시",
+   "status": "접수마감",
+   "posted": "2026.11.16",
+   "close": "2026.11.30",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002909&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+   "id": "LN-0002909"
+  },
+  {
+   "title": "대구안심1 임대상가 입점자 모집공고",
+   "type": "임대상가(추첨)",
+   "region": "대구광역시",
+   "status": "접수마감",
+   "posted": "2026.11.16",
+   "close": "2026.11.30",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002908&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+   "id": "LN-0002908"
+  },
+  {
+   "title": "[대구시 달서구,달성군] 일반 매입임대 입주자 모집공고",
+   "type": "매입임대",
+   "region": "대구광역시",
+   "status": "접수마감",
+   "posted": "2026.11.19",
+   "close": "2026.12.01",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021118&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "id": "2015122300021118"
+  },
+  {
+   "title": "대구본동 임대상가 입점자 모집공고",
+   "type": "임대상가(추첨)",
+   "region": "대구광역시",
+   "status": "접수마감",
+   "posted": "2026.11.18",
+   "close": "2026.12.02",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002907&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+   "id": "LN-0002907"
+  },
+  {
+   "title": "대구신서13,14, 경산삼주봉황1,2 국민임대주택 입주자격완화 선계약 후검증 동호지정 입주자 모집",
+   "type": "국민임대",
+   "region": "대구광역시 외",
+   "status": "접수마감",
+   "posted": "2026.11.11",
+   "close": "2026.12.02",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021018&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "id": "2015122300021018"
+  },
+  {
+   "title": "대구금호5 국민임대주택 입주자격 완화 동호지정 입주자모집",
+   "type": "국민임대",
+   "region": "대구광역시",
+   "status": "접수마감",
+   "posted": "2026.11.18",
+   "close": "2026.12.03",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021103&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "id": "2015122300021103"
+  }
+ ]
+}
