@@ -276,6 +276,9 @@ var tab = store('note.tab') || '전체'; if (tab==='공부') tab='혜택';
 try{ var hh=decodeURIComponent((location.hash||'').slice(1)); if(hh==='예약'||hh==='reserve') tab='예약'; else if(hh==='혜택'||hh==='benefits') tab='혜택'; else if(hh==='계산기'||hh==='loan'||hh==='calc') tab='계산기'; }catch(e){}
 var favs = {}; try{ favs = JSON.parse(store('note.favs')||'{}')||{}; }catch(e){ favs={}; }
 var query = '';
+var lhk = store('note.lhk') || '전체';
+var KINDS=['매입임대','국민임대','행복주택','영구임대','통합공공임대','공공임대','전세임대','장기전세','민간임대','든든전세'];
+function kindOf(it){ var t=(it.badge||'')+' '+(it.name||''); for(var i=0;i<KINDS.length;i++){ if(t.indexOf(KINDS[i])>=0) return KINDS[i]; } return '기타'; }
 
 function d(s){ return new Date(s + 'T00:00:00+09:00'); }
 function kstToday(){ return new Date(new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Seoul'})+'T00:00:00+09:00'); }
@@ -472,6 +475,7 @@ function render(){
       if (!inRegion(it)) return;
       if (!subOk(it)) return;
       if (tab!=='전체' && it.tab!==tab) return;
+      if (tab==='임대' && lhk!=='전체' && kindOf(it)!==lhk) return;
     }
     if (query && (it.region+' '+(it.sgg||'')+' '+it.name+' '+(it.addr||'')+' '+it.badge+' '+(it.copyname||'')+' '+(it.mapq||'')+' '+(it.pageLabel||'')).replace(/\s/g,'').indexOf(query)<0) return;
     if (st.past){ past.push(it); return; }
@@ -491,6 +495,9 @@ function render(){
     out = tab==='찜' ? '<div class="empty">'+(watch.length?'관심 지역에 지금 열린 공고가 없어요.<br>새 공고가 뜨면 여기로 자동으로 모여요.':'위에서 관심 지역을 고르거나<br>카드 오른쪽 위 ☆를 눌러 모아 보세요.')+'</div>'
       : '<div class="empty">'+esc(region)+'에는 지금 열린 '+(tab==='전체'?'':esc(tab)+' ')+'공고가 없어요.<br>새 공고 소식은 카카오톡 채널에서 먼저 알려 드려요.<br><a href="'+KAKAO_HOME+'" target="_blank" rel="noopener">카카오톡 채널 추가하기</a></div>';
   }
+  if (tab==='임대'){ var kc={}; ITEMS.forEach(function(x){ if(x.tab!=='임대'||!inRegion(x)||status(x,today).past) return; var k=kindOf(x); kc[k]=(kc[k]||0)+1; });
+    var ks=KINDS.concat(['기타']).filter(function(k){ return kc[k]; }); if(lhk!=='전체'&&!kc[lhk]) { lhk='전체'; }
+    out = '<div class="chips" style="display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px">'+['전체'].concat(ks).map(function(k){ return '<button class="chip s" type="button" data-lhk="'+k+'" aria-pressed="'+(lhk===k)+'">'+(k==='전체'?'임대 전체':k)+(k!=='전체'?' <small>'+kc[k]+'</small>':'')+'</button>'; }).join('')+'</div>' + out; }
   if (tab==='찜'){ var wn=0; ITEMS.forEach(function(x){ if(watched(x)&&!status(x,today).past) wn++; }); out = watchBox(wn) + out; }
   list.innerHTML=out;
   if (mapOn) drawMap();
@@ -776,6 +783,25 @@ render();
 try{fetch('/videos.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():{};}).then(function(v){window.VIDS=v||{};render();}).catch(function(){});}catch(e){}
 (function(){ var h=decodeURIComponent((location.hash||'').slice(1)); if(!h) return; var it=byId(h); if(!it) return;
   tab='전체'; region='전국'; render(); var el=document.getElementById(h); if(el){ el.scrollIntoView({block:'start'}); el.classList.add('flash'); setTimeout(function(){el.classList.remove('flash');},2600); } })();
+document.addEventListener('click',function(e){ var b=e.target.closest&&e.target.closest('[data-lhk]'); if(!b) return; lhk=b.getAttribute('data-lhk'); store('note.lhk',lhk); render(); });
+// 2) LH 공고 자동 수집분 합치기 (GitHub Actions가 하루 3번 /data/lh/all.json 갱신)
+(function(){
+  var RM={'서울특별시':'서울','부산광역시':'부산','대구광역시':'대구','인천광역시':'인천','광주광역시':'광주·전남','대전광역시':'대전','울산광역시':'울산','세종특별자치시':'세종','경기도':'경기','강원도':'강원','강원특별자치도':'강원','충청북도':'충북','충청남도':'충남','전라북도':'전북','전북특별자치도':'전북','전라남도':'광주·전남','경상북도':'경북','경상남도':'경남','제주특별자치도':'제주'};
+  function nm(x){ return String(x||'').replace(/\[[^\]]*\]|\([^)]*\)|\s|입주자|모집|공고/g,''); }
+  function ymd(x){ return String(x||'').replace(/\./g,'-').slice(0,10); }
+  fetch('/data/lh/all.json',{cache:'no-store'}).then(function(r){ return r.ok?r.json():null; }).then(function(j){ if(!j) return;
+    var have=ITEMS.map(function(it){ return nm(it.name); }), add=0;
+    (j.items||[]).forEach(function(r){ var ty=r.type||''; if(/토지|상가/.test(ty)) return; if(!r.close) return;
+      var n=nm(r.title); if(!n) return; for(var i=0;i<have.length;i++){ if(have[i] && (have[i].indexOf(n.slice(0,10))>=0 || n.indexOf(have[i].slice(0,10))>=0)) return; }
+      var reg=RM[r.region]||r.region||'전국';
+      ITEMS.push({id:'lh'+String(r.id||n).replace(/[^0-9A-Za-z]/g,''), tab:(/분양|매각/.test(ty+r.title)&&!/임대/.test(ty))?'분양':'임대', badge:'LH '+ty, name:r.title, region:reg,
+        posted:ymd(r.posted), end:ymd(r.close), notice:r.url, sched:[['공고',String(r.posted||'')],['마감',String(r.close||'')]],
+        src:'LH 분양임대공고(공공데이터포털) 자동 수집 · '+(r.status||''), copyname:r.title});
+      have.push(n); add++; });
+    if(add){ var up=new Date(j.updated.replace(' UTC','Z').replace(' ','T')); if(up>new Date(UPDATED)){ UPDATED=up.toISOString(); document.getElementById('upd').textContent='업데이트 '+up.toLocaleString('ko-KR',{timeZone:'Asia/Seoul',month:'numeric',day:'numeric',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}); }
+      updNew(); render(); }
+  }).catch(function(){});
+})();
 setInterval(render, 300000);
 </script>
 
