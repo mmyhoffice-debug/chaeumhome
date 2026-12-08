@@ -10,7 +10,13 @@ for cd, nm in REG.items():
         u = ('https://apis.data.go.kr/B552555/lhLeaseNoticeInfo1/lhLeaseNoticeInfo1'
              f'?serviceKey={sk}&PG_SZ=100&PAGE={page}' + (f'&CNP_CD={cd}' if cd else '') +
              f'&PAN_ST_DT={st:%Y%m%d}&PAN_ED_DT={today:%Y%m%d}')
-        t = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'chaeumhome-bot'}), timeout=30).read().decode('utf-8', 'replace')
+        t = None
+        for tr in range(4):
+            try:
+                t = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'chaeumhome-bot'}), timeout=40).read().decode('utf-8', 'replace'); break
+            except Exception as e:
+                print('  재시도', tr + 1, e); import time; time.sleep(5 * (tr + 1))
+        if t is None: print('  건너뜀', nm, page); break
         try: j = json.loads(t)
         except Exception: print('응답 이상', t[:300]); raise
         rows = []
