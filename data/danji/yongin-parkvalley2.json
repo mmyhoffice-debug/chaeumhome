@@ -2,7 +2,7 @@
  "coord_ok": false,
  "slug": "yongin-parkvalley2",
  "name": "용인 파크밸리 2단지",
- "updated": "2026-12-08 10:42 UTC",
+ "updated": "2026-12-09 05:51 UTC",
  "lat": 37.1622,
  "lon": 127.3373,
  "schools": [
@@ -38,7 +38,7 @@
   }
  ],
  "trades": {
-  "count_all": 671,
+  "count_all": 680,
   "new84_count": 96,
   "new84_median": 50000,
   "new84_recent": [
