@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 14:41 UTC",
+ "updated": "2026-12-09 06:51 UTC",
  "items": [
   {
    "title": "구미인의주공 단지내 관리동 어린이집 임차운영자 선정공고 [1차]",
@@ -50,6 +50,16 @@
    "close": "2026.12.22",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021164&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
    "id": "2015122300021164"
+  },
+  {
+   "title": "[토지리턴제] 대구연호 자족시설용지(자2-1~2) 일괄공급 공고",
+   "type": "토지",
+   "region": "대구광역시",
+   "status": "공고중",
+   "posted": "2026.12.09",
+   "close": "2026.12.23",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008238&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+   "id": "BN-0008238"
   },
   {
    "title": "경산진량우림필유 미분양매입 잔여세대 선착순 일반매각 공고",
@@ -440,6 +450,16 @@
    "close": "2026.12.08",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020963&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
    "id": "2015122300020963"
+  },
+  {
+   "title": "경산대임 이주자택지(점포겸용 단독주택용지) 최종(2차)공급 공고",
+   "type": "토지",
+   "region": "경상북도",
+   "status": "상담요청",
+   "posted": "2026.12.09",
+   "close": "2026.12.23",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008234&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+   "id": "BN-0008234"
   }
  ]
 }
