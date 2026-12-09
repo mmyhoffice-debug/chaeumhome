@@ -1,36 +1,10 @@
 {
- "coord_ok": true,
+ "coord_ok": false,
  "slug": "daegu-centreville-opera",
  "name": "대구역 센트레빌 더 오페라",
- "updated": "2026-12-09 05:52 UTC",
- "lat": 35.87538,
- "lon": 128.58773,
- "bus": [
-  {
-   "name": "대구역센트럴자이",
-   "m": 0
-  },
-  {
-   "name": "대구역센트럴자이",
-   "m": 1
-  },
-  {
-   "name": "경진테크빌앞",
-   "m": 56
-  },
-  {
-   "name": "대구행복기숙사앞",
-   "m": 58
-  },
-  {
-   "name": "중구보건소건너",
-   "m": 308
-  },
-  {
-   "name": "중구보건소건너",
-   "m": 308
-  }
- ],
+ "updated": "2026-12-09 09:46 UTC",
+ "lat": null,
+ "lon": null,
  "schools": [
   {
    "name": "경명여자고등학교",
@@ -82,6 +56,10 @@
   }
  ],
  "trades": {
+  "area_rng": [
+   80,
+   86
+  ],
   "count_all": 1199,
   "new84_count": 188,
   "new84_median": 58000,

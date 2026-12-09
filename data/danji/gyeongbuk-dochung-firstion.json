@@ -2,7 +2,7 @@
  "coord_ok": false,
  "slug": "gyeongbuk-dochung-firstion",
  "name": "경북도청 푸르지오 퍼스티온",
- "updated": "2026-12-09 05:52 UTC",
+ "updated": "2026-12-09 09:46 UTC",
  "lat": null,
  "lon": null,
  "schools": [
@@ -20,6 +20,10 @@
   }
  ],
  "trades": {
+  "area_rng": [
+   80,
+   86
+  ],
   "count_all": 123,
   "new84_count": 26,
   "new84_median": 31200,
