@@ -81,11 +81,12 @@ def trades(c):
                             'date': f"{g('dealYear')}-{int(g('dealMonth')):02d}-{int(g('dealDay')):02d}"})
             except Exception: pass
     # 비교용: 2018년 이후 준공 · 전용 80~86㎡
-    near = [r for r in res if r['built'] >= 2018 and 80 <= r['area'] <= 86]
+    lo, hi = c.get('area_rng', [80, 86])
+    near = [r for r in res if r['built'] >= 2018 and lo <= r['area'] <= hi]
     near.sort(key=lambda r: r['date'], reverse=True)
     prices = sorted(r['price'] for r in near)
     med = prices[len(prices) // 2] if prices else None
-    out = {'count_all': len(res), 'new84_count': len(near), 'new84_median': med, 'new84_recent': near[:6], 'months': 4}
+    out = {'area_rng': [lo, hi], 'count_all': len(res), 'new84_count': len(near), 'new84_median': med, 'new84_recent': near[:6], 'months': 4}
     if c.get('umd_near'):  # 단지 주변 동만: 단지별 최근 거래로 비교표
         nb = [r for r in near if any(r['umd'].startswith(u) for u in c['umd_near'])]
         g = {}

@@ -53,5 +53,34 @@
   "city": "22",
   "anchor_stop": "대구역",
   "our_price": 49400
+ },
+ "myeongdeok-firstmark": {
+  "name": "e편한세상 명덕역 퍼스트마크",
+  "lawd": "27200",
+  "lawds": [
+   "27200",
+   "27110"
+  ],
+  "umd_near": [
+   "대명동",
+   "봉덕동",
+   "이천동",
+   "남산동",
+   "대봉동",
+   "봉산동"
+  ],
+  "neis_office": "D10",
+  "school_area": "남구",
+  "school_any": [
+   "대명로",
+   "명덕로",
+   "큰골"
+  ],
+  "city": "22",
+  "anchor_stop": "명덕역",
+  "area_rng": [
+   33,
+   62
+  ]
  }
 }
