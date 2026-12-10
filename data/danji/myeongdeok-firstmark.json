@@ -2,7 +2,7 @@
  "coord_ok": true,
  "slug": "myeongdeok-firstmark",
  "name": "e편한세상 명덕역 퍼스트마크",
- "updated": "2026-12-09 09:46 UTC",
+ "updated": "2026-12-10 09:44 UTC",
  "lat": 35.8578,
  "lon": 128.59124,
  "bus": [
@@ -50,10 +50,19 @@
    33,
    62
   ],
-  "count_all": 543,
-  "new84_count": 75,
+  "count_all": 550,
+  "new84_count": 76,
   "new84_median": 46800,
   "new84_recent": [
+   {
+    "apt": "e편한세상대신",
+    "umd": "대신동",
+    "area": 59.984,
+    "floor": "7",
+    "price": 48000,
+    "built": 2018,
+    "date": "2026-12-03"
+   },
    {
     "apt": "엑소디움센트럴동인",
     "umd": "동인동3가",
@@ -98,15 +107,6 @@
     "price": 40500,
     "built": 2024,
     "date": "2026-11-20"
-   },
-   {
-    "apt": "남산롯데캐슬센트럴스카이",
-    "umd": "남산동",
-    "area": 59.8763,
-    "floor": "20",
-    "price": 68700,
-    "built": 2021,
-    "date": "2026-11-17"
    }
   ],
   "months": 4,
