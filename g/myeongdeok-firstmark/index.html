@@ -87,7 +87,7 @@ footer{background:var(--dk);color:#C9D6D0;font-size:12.5px;padding:22px 18px 110
 <p class="sub">1·3호선 명덕역 바로 앞 · 1,758세대 중 90세대</p>
 <p class="now"><small>청약통장 없이</small><br>10년 민간임대</p>
 <div class="chips"><span>청약통장 필요 없음</span><span>집이 있어도 신청</span><span>10년 임대료 동결</span><span>10년 뒤 우선 분양</span><span>취득세·재산세 없음</span><span>보증금 반환보증</span></div>
-<div class="qbtn"><a class="v" href="#vsec" id="vbtn">▶ 견본 세대 영상 보기</a><a class="c" href="#type">평면도 보기</a></div>
+<div class="qbtn"><a class="v" href="#vsec" id="vbtn">▶ 견본 세대 영상 보기</a><a class="c" href="#calc">월 주거비 계산기</a></div>
 </div>
 
 <section class="sec">
@@ -180,7 +180,16 @@ footer{background:var(--dk);color:#C9D6D0;font-size:12.5px;padding:22px 18px 110
 </section>
 
 <section class="sec" id="calc">
-<p class="eyebrow">CALCULATOR</p><h2>㎡ ↔ 평<br>바로 바꾸기</h2><p class="lead">39㎡·41㎡가 몇 평인지 바로 확인</p>
+<p class="eyebrow">CALCULATOR</p><h2>보증금 대출 · 월 주거비<br>계산기</h2><p class="lead">상담에서 받은 보증금·월 임대료를 넣으면 한 달 실제 주거비가 바로 나옵니다</p>
+<div class="calc2">
+<label>보증금(만 원)<input id="bd" inputmode="numeric" value="5000"></label>
+<label>월 임대료(만 원)<input id="bm" inputmode="numeric" value="50"></label>
+<label>보증금 대출(%)<input id="bl" type="number" value="80" min="0" max="90" step="10"></label>
+<label>대출 금리(연 %)<input id="br" type="number" value="3.5" step="0.1"></label>
+</div>
+<div id="bo" class="cout"></div>
+<p class="note">※ 예시 숫자가 들어 있습니다. 실제 보증금·임대료는 1:1 상담으로 알려 드립니다. 대출 이자는 이자만 내는 방식의 어림값이며, 한도·금리는 소득과 은행 심사에 따라 다릅니다.</p>
+<h3 style="margin:22px 0 8px">㎡ ↔ 평 바로 바꾸기</h3>
 <div class="calc2"><label>㎡<input id="um" inputmode="decimal" value="39"></label><label>평<input id="up" inputmode="decimal"></label></div>
 <p class="note">1평 = 3.3058㎡ · 전용 39㎡ ≈ 11.8평 · 전용 41㎡ ≈ 12.4평 (전용면적 기준)</p>
 </section>
@@ -224,6 +233,10 @@ show('a');
 var fl=document.querySelector('.float');new IntersectionObserver(function(e){var v=e.some(function(x){return x.isIntersecting});fl.style.display=v?'none':'flex'}).observe(document.getElementById('apply'));
 document.querySelectorAll('.agree').forEach(function(g){var all=g.querySelector('.aall'),sub=g.querySelectorAll('.a1,.a2');all.onchange=function(){sub.forEach(function(s){s.checked=all.checked})};sub.forEach(function(s){s.onchange=function(){all.checked=[].every.call(sub,function(x){return x.checked})}})});
 function go(f){var n=f.n.value.trim(),p=f.p.value.trim();if(!n||!p)return false;var body='[명덕역 퍼스트마크 임대 상담 신청] 성함: '+n+' / 연락처: '+p+' / 개인정보 수집·이용 및 제3자 제공 동의함';try{gtag&&gtag('event','lead',{page:'myeongdeok'})}catch(e){}location.href='sms:01057738778?body='+encodeURIComponent(body);f.querySelector('.formmsg').style.display='block';return false}
+(function(){function W(x){return Math.round(x).toLocaleString('ko-KR')+'원'}function n(i){return +(document.getElementById(i).value+'').replace(/[^0-9.]/g,'')||0}
+function u(){var D=n('bd')*10000,M=n('bm')*10000,L=n('bl')/100,R=n('br')/100,loan=Math.round(D*L/10000)*10000,own=D-loan,it=Math.round(loan*R/12/100)*100;
+document.getElementById('bo').innerHTML='보증금 <b>'+W(D)+'</b> 중 대출 <b>'+W(loan)+'</b> · 내 돈 <b>'+W(own)+'</b><br>대출 이자 월 약 <b>'+W(it)+'</b> + 임대료 <b>'+W(M)+'</b><br>한 달 주거비 약 <b class="big">'+W(it+M)+'</b> · 10년 동안 임대료 그대로'}
+['bd','bm','bl','br'].forEach(function(i){document.getElementById(i).addEventListener('input',u)});u()})();
 (function(){var um=document.getElementById('um'),up=document.getElementById('up');function f(x){return (Math.round(x*10)/10).toString()}
 um.addEventListener('input',function(){var m=parseFloat(um.value);up.value=isNaN(m)?'':f(m/3.3058)});up.addEventListener('input',function(){var q=parseFloat(up.value);um.value=isNaN(q)?'':f(q*3.3058)});up.value=f(39/3.3058)})();
 (function(){function ek(v){var e=Math.floor(v/10000),m=v%10000;return (e?e+'억':'')+(m?' '+m.toLocaleString('ko-KR')+'만':'')}
