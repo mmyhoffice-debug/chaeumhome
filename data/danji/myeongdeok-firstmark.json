@@ -2,7 +2,7 @@
  "coord_ok": true,
  "slug": "myeongdeok-firstmark",
  "name": "e편한세상 명덕역 퍼스트마크",
- "updated": "2026-12-10 09:44 UTC",
+ "updated": "2026-12-11 10:57 UTC",
  "lat": 35.8578,
  "lon": 128.59124,
  "bus": [
@@ -50,7 +50,7 @@
    33,
    62
   ],
-  "count_all": 550,
+  "count_all": 552,
   "new84_count": 76,
   "new84_median": 46800,
   "new84_recent": [

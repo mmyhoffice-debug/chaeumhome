@@ -2,7 +2,7 @@
  "coord_ok": true,
  "slug": "daegu-centreville-opera",
  "name": "대구역 센트레빌 더 오페라",
- "updated": "2026-12-10 09:44 UTC",
+ "updated": "2026-12-11 10:56 UTC",
  "lat": 35.87538,
  "lon": 128.58773,
  "bus": [
@@ -86,9 +86,9 @@
    80,
    86
   ],
-  "count_all": 1213,
-  "new84_count": 191,
-  "new84_median": 57600,
+  "count_all": 1228,
+  "new84_count": 193,
+  "new84_median": 57500,
   "new84_recent": [
    {
     "apt": "대봉서한이다음",
