@@ -65,7 +65,7 @@ footer{background:var(--dk);color:#C9D6D0;font-size:12.5px;padding:22px 18px 110
 <section class="sec form" id="apply">
 <p class="eyebrow">CONSULT</p>
 <h1>e편한세상 명덕역 퍼스트마크<br>10년 민간임대 상담</h1>
-<p class="desc">임대료·보증금은 <b>1:1 상담으로 바로</b> 알려 드립니다.<br>성함과 연락처를 남겨 주시면 순서대로 연락드리고, 견본 세대 방문 예약도 같이 잡아 드립니다.</p>
+<p class="desc">보증금 <b>2억 4,700만 원부터</b> · 내 층 정확한 금액은 <b>1:1 상담으로 바로</b> 알려 드립니다.<br>성함과 연락처를 남겨 주시면 순서대로 연락드리고, 견본 세대 방문 예약도 같이 잡아 드립니다.</p>
 <form id="f1" onsubmit="return go(this)">
 <label class="f">성함 <i>*</i></label><input type="text" name="n" placeholder="성함을 입력해 주세요" required autocomplete="name">
 <label class="f">연락처 <i>*</i></label><input type="tel" name="p" placeholder="010-0000-0000" required inputmode="tel" autocomplete="tel">
@@ -130,9 +130,14 @@ footer{background:var(--dk);color:#C9D6D0;font-size:12.5px;padding:22px 18px 110
 </section>
 
 <section class="sec">
-<p class="eyebrow">RENT</p><h2>임대료 · 보증금</h2><p class="lead">공개 전이라 1:1로 안내해 드립니다</p>
-<div class="rent"><p>전용 39㎡ · 41㎡ 타입별</p><b>보증금 · 월 임대료 1:1 상담</b><p>내 예산에 맞는 보증금·월세 조합까지 같이 계산해 드립니다</p><a href="tel:01057738778">전화로 바로 묻기 010-5773-8778</a></div>
-<p class="note">※ 임대료가 공식 공개되면 이 페이지에 바로 올립니다.</p>
+<p class="eyebrow">RENT</p><h2>임대보증금</h2><p class="lead">10년 확정 · 층마다 조금씩 다릅니다</p>
+<table class="ov">
+<tr><th>전용 39㎡</th><td><b>2억 4,700만 ~ 2억 4,990만 원</b><small>72세대 · 2층이 가장 낮고 18·19층이 가장 높음</small></td></tr>
+<tr><th>전용 41㎡</th><td><b>2억 5,100만 ~ 2억 5,390만 원</b><small>18세대 · 층마다 1세대</small></td></tr>
+<tr><th>10년 뒤</th><td>우선 분양가도 지금 정해져 있음<small>층별 분양가는 상담·현장 브리핑에서 안내</small></td></tr>
+</table>
+<div class="rent"><p>내 층 · 내 예산 기준</p><b>정확한 보증금 · 대출 1:1 상담</b><p>원하는 층의 보증금과 대출을 끼면 한 달에 얼마인지 같이 계산해 드립니다</p><a href="tel:01057738778">전화로 바로 묻기 010-5773-8778</a></div>
+<p class="note">※ 시행 측 「10년 확정 임대보증금 및 우선분양가표」(39·41타입) 기준입니다. 계약서로 다시 확인하세요.</p>
 </section>
 
 <section class="sec" id="type">
@@ -182,13 +187,13 @@ footer{background:var(--dk);color:#C9D6D0;font-size:12.5px;padding:22px 18px 110
 <section class="sec" id="calc">
 <p class="eyebrow">CALCULATOR</p><h2>보증금 대출 · 월 주거비<br>계산기</h2><p class="lead">상담에서 받은 보증금·월 임대료를 넣으면 한 달 실제 주거비가 바로 나옵니다</p>
 <div class="calc2">
-<label>보증금(만 원)<input id="bd" inputmode="numeric" value="5000"></label>
-<label>월 임대료(만 원)<input id="bm" inputmode="numeric" value="50"></label>
+<label>보증금(만 원)<input id="bd" inputmode="numeric" value="24700"></label>
+<label>월 임대료(만 원)<input id="bm" inputmode="numeric" value="0"></label>
 <label>보증금 대출(%)<input id="bl" type="number" value="80" min="0" max="90" step="10"></label>
 <label>대출 금리(연 %)<input id="br" type="number" value="3.5" step="0.1"></label>
 </div>
 <div id="bo" class="cout"></div>
-<p class="note">※ 예시 숫자가 들어 있습니다. 실제 보증금·임대료는 1:1 상담으로 알려 드립니다. 대출 이자는 이자만 내는 방식의 어림값이며, 한도·금리는 소득과 은행 심사에 따라 다릅니다.</p>
+<p class="note">※ 처음 값은 39㎡ 2·3층 보증금(2억 4,700만 원) 예시입니다. 월 임대료가 따로 있는지는 상담 때 확인해 드립니다. 대출 이자는 이자만 내는 방식의 어림값이며, 한도·금리는 소득과 은행 심사에 따라 다릅니다.</p>
 <h3 style="margin:22px 0 8px">㎡ ↔ 평 바로 바꾸기</h3>
 <div class="calc2"><label>㎡<input id="um" inputmode="decimal" value="39"></label><label>평<input id="up" inputmode="decimal"></label></div>
 <p class="note">1평 = 3.3058㎡ · 전용 39㎡ ≈ 11.8평 · 전용 41㎡ ≈ 12.4평 (전용면적 기준)</p>
@@ -198,7 +203,7 @@ footer{background:var(--dk);color:#C9D6D0;font-size:12.5px;padding:22px 18px 110
 <p class="eyebrow">FAQ</p><h2>자주 묻는 질문</h2>
 <details><summary>청약통장이 필요한가요?</summary><p>아니요. 청약통장을 쓰지 않아서, 살면서 다른 아파트 청약도 그대로 넣을 수 있습니다(시행 측 안내).</p></details>
 <details><summary>집이 있어도 되나요?</summary><p>유주택자도 신청할 수 있다고 안내되어 있습니다. 정확한 자격은 모집 공고로 확인하세요.</p></details>
-<details><summary>임대료는 얼마인가요?</summary><p>아직 공식 공개 전입니다. 대략적인 보증금·월 임대료는 1:1 상담(전화·카카오톡)으로 바로 알려 드립니다.</p></details>
+<details><summary>보증금은 얼마인가요?</summary><p>전용 39㎡는 2억 4,700만~2억 4,990만 원, 41㎡는 2억 5,100만~2억 5,390만 원입니다(층마다 다름, 10년 확정). 원하는 층의 정확한 금액은 1:1 상담으로 바로 알려 드립니다.</p></details>
 <details><summary>10년 동안 임대료가 정말 안 오르나요?</summary><p>10년간 처음 임대료가 동결된다고 안내되어 있습니다(시행 측 안내).</p></details>
 <details><summary>10년 뒤에는 어떻게 되나요?</summary><p>의무임대기간이 끝나면 정해진 분양가로 우선 분양받을지 선택할 수 있습니다. 분양받지 않으면 보증금을 돌려받고 나가면 됩니다.</p></details>
 <details><summary>세금은요?</summary><p>임차인이라 취득세·재산세 등이 없다고 안내되어 있습니다. 분양 전환 때는 그때 기준이 적용됩니다.</p></details>
