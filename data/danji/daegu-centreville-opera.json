@@ -2,7 +2,7 @@
  "coord_ok": true,
  "slug": "daegu-centreville-opera",
  "name": "대구역 센트레빌 더 오페라",
- "updated": "2026-12-11 10:56 UTC",
+ "updated": "2026-12-12 11:12 UTC",
  "lat": 35.87538,
  "lon": 128.58773,
  "bus": [
@@ -86,9 +86,9 @@
    80,
    86
   ],
-  "count_all": 1228,
-  "new84_count": 193,
-  "new84_median": 57500,
+  "count_all": 1236,
+  "new84_count": 194,
+  "new84_median": 57600,
   "new84_recent": [
    {
     "apt": "대봉서한이다음",
@@ -170,6 +170,17 @@
     "median": 68000
    },
    {
+    "apt": "더샵프리미엘",
+    "umd": "침산동",
+    "built": 2024,
+    "n": 4,
+    "last": 66000,
+    "last_date": "2026-12-03",
+    "last_floor": "38",
+    "last_area": 84.9563,
+    "median": 67500
+   },
+   {
     "apt": "대구오페라스위첸",
     "umd": "고성동1가",
     "built": 2024,
@@ -190,17 +201,6 @@
     "last_floor": "15",
     "last_area": 84.8715,
     "median": 60000
-   },
-   {
-    "apt": "더샵프리미엘",
-    "umd": "침산동",
-    "built": 2024,
-    "n": 3,
-    "last": 67500,
-    "last_date": "2026-11-02",
-    "last_floor": "37",
-    "last_area": 84.9563,
-    "median": 67500
    },
    {
     "apt": "오페라센텀파크서한이다음",
@@ -258,6 +258,6 @@
     "median": 43000
    }
   ],
-  "near_count": 45
+  "near_count": 46
  }
 }
