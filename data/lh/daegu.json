@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-14 10:03 UTC",
+ "updated": "2026-12-15 16:06 UTC",
  "items": [
-  {
-   "title": "구미인의주공 단지내 관리동 어린이집 임차운영자 선정공고 [1차]",
-   "type": "임대상가(추첨)",
-   "region": "경상북도",
-   "status": "공고중",
-   "posted": "2026.12.03",
-   "close": "2026.12.15",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002918&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
-   "id": "LN-0002918"
-  },
   {
    "title": "대구국가산업단지 2단계 산업시설용지 공급 공고",
    "type": "토지",
@@ -72,14 +62,14 @@
    "id": "BN-0008255"
   },
   {
-   "title": "경산진량우림필유 미분양매입 잔여세대 선착순 일반매각 공고",
-   "type": "분양주택",
+   "title": "경북서부권 구미시, 김천시, 의성군 행복주택 예비입주자 모집",
+   "type": "행복주택",
    "region": "경상북도",
    "status": "공고중",
-   "posted": "2026.09.30",
-   "close": "2027.08.31",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020823&ccrCnntSysDsCd=03&uppAisTpCd=05&aisTpCd=05&mi=1027",
-   "id": "2015122300020823"
+   "posted": "2026.12.15",
+   "close": "2027.01.08",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021205&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "id": "2015122300021205"
   },
   {
    "title": "포항권 미분양매입 잔여세대 선착순 일반매각 공고",
@@ -110,16 +100,6 @@
    "close": "2026.10.16",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020878&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
    "id": "2015122300020878"
-  },
-  {
-   "title": "대구연호 A-2BL, A-3BL 통합공공임대주택 입주자 모집",
-   "type": "통합공공임대",
-   "region": "대구광역시",
-   "status": "접수마감",
-   "posted": "2026.09.30",
-   "close": "2026.10.16",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020855&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
-   "id": "2015122300020855"
   },
   {
    "title": "상주냉림3 임대상가 입점자 모집공고",
@@ -332,16 +312,6 @@
    "id": "2015122300021065"
   },
   {
-   "title": "대구안심1 임대상가 입점자 모집공고",
-   "type": "임대상가(추첨)",
-   "region": "대구광역시",
-   "status": "접수마감",
-   "posted": "2026.11.16",
-   "close": "2026.11.30",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002908&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
-   "id": "LN-0002908"
-  },
-  {
    "title": "대구안심3 임대상가 입점자 모집공고",
    "type": "임대상가(추첨)",
    "region": "대구광역시",
@@ -350,6 +320,16 @@
    "close": "2026.11.30",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002909&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
    "id": "LN-0002909"
+  },
+  {
+   "title": "대구안심1 임대상가 입점자 모집공고",
+   "type": "임대상가(추첨)",
+   "region": "대구광역시",
+   "status": "접수마감",
+   "posted": "2026.11.16",
+   "close": "2026.11.30",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002908&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+   "id": "LN-0002908"
   },
   {
    "title": "[대구시 달서구,달성군] 일반 매입임대 입주자 모집공고",
@@ -422,6 +402,16 @@
    "id": "2015122300020963"
   },
   {
+   "title": "구미인의주공 단지내 관리동 어린이집 임차운영자 선정공고 [1차]",
+   "type": "임대상가(추첨)",
+   "region": "경상북도",
+   "status": "접수마감",
+   "posted": "2026.12.03",
+   "close": "2026.12.15",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002918&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+   "id": "LN-0002918"
+  },
+  {
    "title": "경산대임 이주자택지(점포겸용 단독주택용지) 최종(2차)공급 공고",
    "type": "토지",
    "region": "경상북도",
@@ -430,6 +420,16 @@
    "close": "2026.12.23",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008234&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
    "id": "BN-0008234"
+  },
+  {
+   "title": "구미거의2 단독주택용지, 근린생활시설용지, 주차장용지 수의계약 공급공고",
+   "type": "토지",
+   "region": "경상북도",
+   "status": "상담요청",
+   "posted": "2026.12.15",
+   "close": "2027.01.28",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008246&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+   "id": "BN-0008246"
   }
  ]
 }
