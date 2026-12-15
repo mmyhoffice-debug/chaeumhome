@@ -41,8 +41,8 @@ table.pr{width:100%;border-collapse:collapse;font-size:14px;margin-top:12px}tabl
 .swipe{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;margin:14px -18px 0;padding:0 18px 6px;-webkit-overflow-scrolling:touch}.swipe figure{flex:0 0 78%;scroll-snap-align:center;margin:0;position:relative}
 .swipe img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;cursor:zoom-in}.swipe figcaption{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px}
 .hint{font-size:12.5px;color:var(--mut);margin:6px 0 0}
-.loc{display:flex;gap:12px;border:1px solid var(--ln);border-radius:14px;padding:10px;margin-top:10px;align-items:center}.loc .li{width:64px;height:64px;border-radius:12px;flex:none;background:#E8FBEF;color:#0E9F4A;display:flex;align-items:center;justify-content:center}.loc .li svg{width:34px;height:34px}
-.loc img{width:96px;height:96px;object-fit:cover;border-radius:10px;flex:none;cursor:zoom-in}.loc b.k{display:inline-block;font-size:11.5px;color:#fff;background:var(--dk);border-radius:6px;padding:1px 7px;margin-bottom:3px}.loc h3{margin:0;font-size:16px}.loc p{margin:2px 0 0;font-size:13.5px;color:var(--sub)}
+.loc{display:block;border:1px solid var(--ln);border-radius:14px;padding:10px;margin-top:10px;align-items:center}.loc .li{width:64px;height:64px;border-radius:12px;flex:none;background:#E8FBEF;color:#0E9F4A;display:flex;align-items:center;justify-content:center}.loc .li svg{width:34px;height:34px}
+.loc img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;margin-bottom:10px;cursor:zoom-in}.loc b.k{display:inline-block;font-size:11.5px;color:#fff;background:var(--dk);border-radius:6px;padding:1px 7px;margin-bottom:3px}.loc h3{margin:0;font-size:16px}.loc p{margin:2px 0 0;font-size:13.5px;color:var(--sub)}
 .zoom{cursor:zoom-in;border-radius:14px;border:1px solid var(--ln);margin-top:14px;width:100%}
 .cgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.cgrid figure{margin:0;position:relative}.cgrid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;cursor:zoom-in}.cgrid figcaption{position:absolute;left:6px;bottom:6px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;font-weight:700;padding:1px 8px;border-radius:6px}
 .cl{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:10px}.cl span{background:#F7F8FA;border-radius:10px;padding:10px 4px;text-align:center;font-size:13px;font-weight:700}
@@ -124,9 +124,9 @@ footer{background:var(--dk);color:#C9D6D0;font-size:12.5px;padding:22px 18px 110
 
 <section class="sec">
 <p class="eyebrow">LOCATION</p><h2>위치</h2><p class="lead">달성군 가창면 · 수성구와 맞닿은 곳</p>
-<div class="loc"><span class="li"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg></span><div><b class="k">도심</b><h3>수성구까지 차로 약 10분</h3><p>경대병원역(도심)까지 차로 18~20분</p></div></div>
-<div class="loc"><span class="li"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></span><div><b class="k">학교</b><h3>가창초 · 가창중 인근</h3><p>가창중 차로 약 3분 · 뮤지컬 특성화 중학교</p></div></div>
-<div class="loc"><span class="li"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14l-1.5-6h-11z"/><circle cx="8" cy="18" r="1.6"/><circle cx="16" cy="18" r="1.6"/><path d="M7 11l1.5-4h7L17 11"/></svg></span><div><b class="k">생활</b><h3>자가용 생활권</h3><p>대중교통은 다소 불편 · 폭 8m 미만 골목에 접함</p></div></div>
+<div class="loc"><img src="/img/gc/loc_city.jpg" alt="수성구 방향 도심 전경" loading="lazy"><div><b class="k">도심</b><h3>수성구까지 차로 약 10분</h3><p>경대병원역(도심)까지 차로 18~20분</p></div></div>
+<div class="loc"><img src="/img/gc/loc_school.jpg" alt="가창중학교" loading="lazy"><div><b class="k">학교</b><h3>가창초 · 가창중 인근</h3><p>가창중 차로 약 3분 · 뮤지컬 특성화 중학교</p></div></div>
+<div class="loc"><img src="/img/gc/loc_road.jpg" alt="가창 가는 길" loading="lazy"><div><b class="k">생활</b><h3>자가용 생활권</h3><p>대중교통은 다소 불편 · 폭 8m 미만 골목에 접함</p></div></div>
 <a class="boxline" href="https://map.kakao.com/?q=%EB%8C%80%EA%B5%AC%20%EB%8B%AC%EC%84%B1%EA%B5%B0%20%EA%B0%80%EC%B0%BD%EB%A9%B4%20%EB%83%89%EC%B2%9C%EB%A6%AC%20562-3" target="_blank" rel="noopener">카카오맵에서 위치 보기 →</a>
 </section>
 
