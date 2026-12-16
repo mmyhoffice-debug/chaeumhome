@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 16:06 UTC",
+ "updated": "2026-12-16 09:54 UTC",
  "items": [
   {
    "title": "대구국가산업단지 2단계 산업시설용지 공급 공고",
@@ -62,6 +62,16 @@
    "id": "BN-0008255"
   },
   {
+   "title": "경북서부권 김천삼락 행복주택 입주자격완화 예비입주자 모집",
+   "type": "행복주택",
+   "region": "경상북도",
+   "status": "공고중",
+   "posted": "2026.12.16",
+   "close": "2027.01.08",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021215&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "id": "2015122300021215"
+  },
+  {
    "title": "경북서부권 구미시, 김천시, 의성군 행복주택 예비입주자 모집",
    "type": "행복주택",
    "region": "경상북도",
@@ -100,16 +110,6 @@
    "close": "2026.10.16",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020878&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
    "id": "2015122300020878"
-  },
-  {
-   "title": "상주냉림3 임대상가 입점자 모집공고",
-   "type": "임대상가(추첨)",
-   "region": "경상북도",
-   "status": "접수마감",
-   "posted": "2026.10.01",
-   "close": "2026.10.20",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002873&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
-   "id": "LN-0002873"
   },
   {
    "title": "[정정공고]2026년 하반기 대구경북지역 기존주택매입 입주자 모집공고",
