@@ -69,8 +69,11 @@ def trades(c):
         ymd = f'{y}{m:02d}'
         u = (f'https://apis.data.go.kr/1613000/RTMSDataSvcAptTrade/getRTMSDataSvcAptTrade?serviceKey={sk(K["DATA_GO_KR_KEY"])}'
              f'&LAWD_CD={lawd}&DEAL_YMD={ymd}&numOfRows=1000&pageNo=1')
-        t = get(u)
-        if c.get('trades_only') and '<item>' not in t: raise ValueError('No reliable transaction data')
+        if c.get('trades_only'):
+            try: t = get(u)
+            except Exception: continue
+        else: t = get(u)
+        if c.get('trades_only') and '<item>' not in t: continue
         try: root = ET.fromstring(t)
         except ET.ParseError: print('  실거래 응답 이상', t[:200]); continue
         for it in root.iter('item'):
@@ -81,6 +84,9 @@ def trades(c):
                             'price': int(g('dealAmount').replace(',', '')), 'built': int(g('buildYear') or 0),
                             'date': f"{g('dealYear')}-{int(g('dealMonth')):02d}-{int(g('dealDay')):02d}"})
             except Exception: pass
+    if c.get('trades_only'):
+        if not res: raise ValueError('No transactions returned')
+        res=list({tuple(r.items()):r for r in res}.values())
     # 비교용: 2018년 이후 준공 · 전용 80~86㎡
     lo, hi = c.get('area_rng', [80, 86])
     near = [r for r in res if r['built'] >= 2018 and lo <= r['area'] <= hi]

@@ -98,6 +98,10 @@
    80,
    86
   ],
-  "trades_only": true
+  "trades_only": true,
+  "lawds": [
+   "41597",
+   "41590"
+  ]
  }
 }
