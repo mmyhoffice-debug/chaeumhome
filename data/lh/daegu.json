@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-18 01:34 UTC",
+ "updated": "2026-12-18 09:52 UTC",
  "items": [
-  {
-   "title": "대구국가산업단지 2단계 산업시설용지 공급 공고",
-   "type": "토지",
-   "region": "대구광역시",
-   "status": "접수중",
-   "posted": "2026.12.03",
-   "close": "2026.12.18",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008224&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-   "id": "BN-0008224"
-  },
   {
    "title": "구미황상3 영구임대주택 예비입주자 모집",
    "type": "영구임대",
@@ -412,6 +402,16 @@
    "id": "LN-0002918"
   },
   {
+   "title": "대구국가산업단지 2단계 산업시설용지 공급 공고",
+   "type": "토지",
+   "region": "대구광역시",
+   "status": "접수마감",
+   "posted": "2026.12.03",
+   "close": "2026.12.18",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008224&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+   "id": "BN-0008224"
+  },
+  {
    "title": "경산대임 이주자택지(점포겸용 단독주택용지) 최종(2차)공급 공고",
    "type": "토지",
    "region": "경상북도",
@@ -430,6 +430,16 @@
    "close": "2027.01.28",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008246&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
    "id": "BN-0008246"
+  },
+  {
+   "title": "경산대임 업무시설(업무3-1~4), 체육시설용지(체육1) 수의계약 공급 공고",
+   "type": "토지",
+   "region": "경상북도",
+   "status": "상담요청",
+   "posted": "2026.12.18",
+   "close": "2027.01.29",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008174&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+   "id": "BN-0008174"
   }
  ]
 }
