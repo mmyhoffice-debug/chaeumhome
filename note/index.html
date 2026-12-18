@@ -802,6 +802,31 @@ document.addEventListener('click',function(e){ var b=e.target.closest&&e.target.
       updNew(); render(); }
   }).catch(function(){});
 })();
+// 3) 청약홈 아파트 청약 자동 수집분 합치기 (12/18 추가 · GitHub Actions가 하루 3번 /data/applyhome/all.json 갱신)
+(function(){
+  var SD=[['서울','서울'],['부산','부산'],['대구','대구'],['인천','인천'],['광주','광주·전남'],['대전','대전'],['울산','울산'],['세종','세종'],['경기','경기'],['강원','강원'],['충청북','충북'],['충북','충북'],['충청남','충남'],['충남','충남'],['전라북','전북'],['전북','전북'],['전라남','광주·전남'],['전남','광주·전남'],['경상북','경북'],['경북','경북'],['경상남','경남'],['경남','경남'],['제주','제주']];
+  function reg(a,addr){ var t=String(a||addr||'').trim(); for(var i=0;i<SD.length;i++){ if(t.indexOf(SD[i][0])===0) return SD[i][1]; } t=String(addr||''); for(i=0;i<SD.length;i++){ if(t.indexOf(SD[i][0])===0) return SD[i][1]; } return '전국'; }
+  function nm(x){ return String(x||'').replace(/\[[^\]]*\]|\([^)]*\)|\s|입주자|모집|공고/g,''); }
+  function md2(x){ return x?x.slice(5).replace('-','.'):''; }
+  fetch('/data/applyhome/all.json',{cache:'no-store'}).then(function(r){ return r.ok?r.json():null; }).then(function(j){ if(!j) return;
+    var have=ITEMS.map(function(it){ return nm(it.name); }), ids={}, add=0; ITEMS.forEach(function(it){ ids[it.id]=1; });
+    (j.items||[]).forEach(function(r){ if(!r.end||ids[r.id]) return; var n=nm(r.name); if(!n) return;
+      for(var i=0;i<have.length;i++){ if(have[i] && (have[i].indexOf(n.slice(0,10))>=0 || n.indexOf(have[i].slice(0,10))>=0)) return; }
+      var rm=r.kind==='remndr', sc=[];
+      if(!rm && r.spsply && r.spsply[0]) sc.push(['특별공급',md2(r.spsply[0])+(r.spsply[1]&&r.spsply[1]!==r.spsply[0]?'~'+r.spsply[1].slice(8):'')]);
+      if(!rm && r.rank1) sc.push(['1순위',md2(r.rank1)]);
+      if(rm || !sc.length) sc.push(['접수',md2(r.start)+(r.end&&r.end!==r.start?'~'+md2(r.end):'')]);
+      if(r.ann) sc.push(['발표',md2(r.ann)]);
+      if(r.cntrct && r.cntrct[0]) sc.push(['계약',md2(r.cntrct[0])+(r.cntrct[1]&&r.cntrct[1]!==r.cntrct[0]?'~'+r.cntrct[1].slice(8):'')]);
+      ITEMS.push({id:r.id, tab:'청약', badge:rm?('무순위·잔여세대'+(r.type&&r.type!=='APT'?' · '+r.type:'')):('아파트 청약'+(r.type?' · '+r.type:'')), name:r.name, region:reg(r.area,r.addr),
+        addr:r.addr||'', posted:r.posted||'', start:r.start||'', end:r.end, price:r.price||(r.units?r.units+'세대':''), priceNote:r.price?(r.priceNote||''):'',
+        sched:sc, meta:((r.price&&r.units)?r.units+'세대':'')+(r.movein?((r.price&&r.units)?' · ':'')+'입주 예정 '+r.movein:''), notice:r.url||'https://www.applyhome.co.kr', home:r.home||'',
+        src:'청약홈 분양정보(공공데이터포털) 자동 수집', copyname:r.name});
+      have.push(n); ids[r.id]=1; add++; });
+    if(add){ var up=new Date(j.updated.replace(' UTC','Z').replace(' ','T')); if(up>new Date(UPDATED)){ UPDATED=up.toISOString(); document.getElementById('upd').textContent='업데이트 '+up.toLocaleString('ko-KR',{timeZone:'Asia/Seoul',month:'numeric',day:'numeric',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}); }
+      updNew(); render(); }
+  }).catch(function(){});
+})();
 setInterval(render, 300000);
 </script>
 
