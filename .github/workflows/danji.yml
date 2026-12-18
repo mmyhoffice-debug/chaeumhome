@@ -1,5 +1,8 @@
 name: 단지 정보 수집(학교·버스·실거래)
 on:
+  push:
+    branches: [main]
+    paths: ['.github/scripts/danji.json']
   schedule:
     - cron: '17 21 * * *'   # 매일 06:17 KST
   workflow_dispatch:

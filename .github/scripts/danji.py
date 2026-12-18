@@ -70,6 +70,7 @@ def trades(c):
         u = (f'https://apis.data.go.kr/1613000/RTMSDataSvcAptTrade/getRTMSDataSvcAptTrade?serviceKey={sk(K["DATA_GO_KR_KEY"])}'
              f'&LAWD_CD={lawd}&DEAL_YMD={ymd}&numOfRows=1000&pageNo=1')
         t = get(u)
+        if c.get('trades_only') and '<item>' not in t: raise ValueError('No reliable transaction data')
         try: root = ET.fromstring(t)
         except ET.ParseError: print('  실거래 응답 이상', t[:200]); continue
         for it in root.iter('item'):
@@ -106,6 +107,7 @@ for slug, c in CFG.items():
         except Exception as e: print('  기준 정류장 실패', e)
     out = {'coord_ok': ok, 'slug': slug, 'name': c['name'], 'updated': datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'), 'lat': lat, 'lon': lon}
     jobs = [('schools', lambda: schools(c, lat, lon)), ('trades', lambda: trades(c))]
+    if c.get("trades_only"): jobs = [jobs[-1]]
     if ok: jobs.insert(0, ('bus', lambda: bus(lat, lon)))
     for key, fn in jobs:
         try:
