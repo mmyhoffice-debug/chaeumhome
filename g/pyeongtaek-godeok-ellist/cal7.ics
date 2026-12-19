@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//chaeumhome//KR
 BEGIN:VEVENT
 UID:pyeongtaek-godeok-ellist-7@chaeumhome.com
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-SUMMARY:평택 고덕엘리스트 계약
-DESCRIPTION:2027년 2월 15일(월)~18일(목) https://www.chaeumhome.com/g/pyeongtaek-godeok-ellist/
+SUMMARY:고덕엘리스트 계약
+DESCRIPTION:2월 15일(월)~18일(목) https://www.chaeumhome.com/g/pyeongtaek-godeok-ellist/
 BEGIN:VALARM
 TRIGGER:-PT15H
 ACTION:DISPLAY
-DESCRIPTION:평택 고덕엘리스트 계약
+DESCRIPTION:고덕엘리스트 계약
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//chaeumhome//KR
+BEGIN:VEVENT
+UID:seongnam-hanshin-arcel-2@chaeumhome.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:한신더휴 아르크엘 1순위 · 그 밖의 수도권
+DESCRIPTION:12월 23일(수) 09:00~17:30 https://www.chaeumhome.com/g/seongnam-hanshin-arcel/
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:한신더휴 아르크엘 1순위 · 그 밖의 수도권
+END:VALARM
+END:VEVENT
+END:VCALENDAR

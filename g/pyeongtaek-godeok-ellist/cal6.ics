@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//chaeumhome//KR
 BEGIN:VEVENT
 UID:pyeongtaek-godeok-ellist-6@chaeumhome.com
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:평택 고덕엘리스트 당첨자 서류 접수
-DESCRIPTION:2027년 1월 11일(월)~16일(토) https://www.chaeumhome.com/g/pyeongtaek-godeok-ellist/
+SUMMARY:고덕엘리스트 서류 접수
+DESCRIPTION:1월 11일(월)~16일(토) https://www.chaeumhome.com/g/pyeongtaek-godeok-ellist/
 BEGIN:VALARM
 TRIGGER:-PT15H
 ACTION:DISPLAY
-DESCRIPTION:평택 고덕엘리스트 당첨자 서류 접수
+DESCRIPTION:고덕엘리스트 서류 접수
 END:VALARM
 END:VEVENT
 END:VCALENDAR

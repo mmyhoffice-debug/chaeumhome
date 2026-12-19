@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//chaeumhome//KR
 BEGIN:VEVENT
 UID:pyeongtaek-godeok-ellist-3@chaeumhome.com
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:평택 고덕엘리스트 A35 당첨자 발표
-DESCRIPTION:2027년 1월 4일(월) https://www.chaeumhome.com/g/pyeongtaek-godeok-ellist/
+SUMMARY:고덕엘리스트 A35 발표
+DESCRIPTION:1월 4일(월) https://www.chaeumhome.com/g/pyeongtaek-godeok-ellist/
 BEGIN:VALARM
 TRIGGER:-PT15H
 ACTION:DISPLAY
-DESCRIPTION:평택 고덕엘리스트 A35 당첨자 발표
+DESCRIPTION:고덕엘리스트 A35 발표
 END:VALARM
 END:VEVENT
 END:VCALENDAR
