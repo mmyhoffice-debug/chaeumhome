@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-18 09:52 UTC",
+ "updated": "2026-12-19 01:26 UTC",
  "items": [
-  {
-   "title": "구미황상3 영구임대주택 예비입주자 모집",
-   "type": "영구임대",
-   "region": "경상북도",
-   "status": "공고중",
-   "posted": "2026.12.03",
-   "close": "2026.12.18",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021165&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-   "id": "2015122300021165"
-  },
   {
    "title": "[토지리턴제] 대구연호 업무시설 및 상업시설용지 공급공고",
    "type": "토지",
@@ -410,6 +400,16 @@
    "close": "2026.12.18",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008224&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
    "id": "BN-0008224"
+  },
+  {
+   "title": "구미황상3 영구임대주택 예비입주자 모집",
+   "type": "영구임대",
+   "region": "경상북도",
+   "status": "접수마감",
+   "posted": "2026.12.03",
+   "close": "2026.12.18",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021165&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
+   "id": "2015122300021165"
   },
   {
    "title": "경산대임 이주자택지(점포겸용 단독주택용지) 최종(2차)공급 공고",
