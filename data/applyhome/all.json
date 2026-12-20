@@ -1,36 +1,8 @@
 {
- "updated": "2026-12-19 08:35 UTC",
- "since": "2026-10-20",
+ "updated": "2026-12-20 00:00 UTC",
+ "since": "2026-10-21",
  "errors": [],
  "items": [
-  {
-   "id": "h2026000497_2026000497",
-   "kind": "apt",
-   "name": "중화역 라온프라이빗 센트로",
-   "type": "민영",
-   "area": "서울",
-   "addr": "서울특별시 중랑구 중화동 303-9번지 일원",
-   "posted": "2026-11-06",
-   "start": "2026-11-16",
-   "end": "2026-11-19",
-   "spsply": [
-    "2026-11-16",
-    "2026-11-16"
-   ],
-   "rank1": "2026-11-17",
-   "ann": "2026-11-25",
-   "cntrct": [
-    "2026-12-07",
-    "2026-12-09"
-   ],
-   "units": 113,
-   "movein": "2029.02",
-   "home": "https://www.jh-raon.com",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
-   "company": "중화3재정비촉진구역 도시환경정비사업 토지등소유자",
-   "price": "6억 5,800만 원",
-   "priceNote": "부터 (45㎡) · 최고가 기준"
-  },
   {
    "id": "h2026910292_2026910292",
    "kind": "remndr",
