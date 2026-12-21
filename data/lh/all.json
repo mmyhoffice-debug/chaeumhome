@@ -1,76 +1,6 @@
 {
- "updated": "2026-12-21 01:23 UTC",
+ "updated": "2026-12-21 10:55 UTC",
  "items": [
-  {
-   "title": "평택안중2 단지내 어린이집 임차운영자 선정공고",
-   "type": "임대상가(추첨)",
-   "region": "경기도",
-   "status": "접수중",
-   "posted": "2026.12.15",
-   "close": "2026.12.21",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002922&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
-   "id": "LN-0002922"
-  },
-  {
-   "title": "서울우면단지 영구임대상가 입점자 모집공고(7701-104호)(장기미임대)",
-   "type": "임대상가(추첨)",
-   "region": "서울특별시",
-   "status": "접수중",
-   "posted": "2026.12.08",
-   "close": "2026.12.21",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002921&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
-   "id": "LN-0002921"
-  },
-  {
-   "title": "서울우면단지 영구임대상가 입점자 모집공고(7701-103호)",
-   "type": "임대상가(추첨)",
-   "region": "서울특별시",
-   "status": "접수중",
-   "posted": "2026.12.08",
-   "close": "2026.12.21",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002920&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
-   "id": "LN-0002920"
-  },
-  {
-   "title": "평택합정3단지 영구임대상가 입점자 모집공고",
-   "type": "임대상가(추첨)",
-   "region": "경기도",
-   "status": "접수중",
-   "posted": "2026.12.07",
-   "close": "2026.12.21",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002923&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
-   "id": "LN-0002923"
-  },
-  {
-   "title": "부산덕천2단지 임대상가 입점자 모집공고",
-   "type": "임대상가(추첨)",
-   "region": "부산광역시",
-   "status": "접수중",
-   "posted": "2026.12.07",
-   "close": "2026.12.21",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002925&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
-   "id": "LN-0002925"
-  },
-  {
-   "title": "여천무선1 임대상가 입점자 모집공고",
-   "type": "임대상가(추첨)",
-   "region": "전남광주통합특별시",
-   "status": "접수중",
-   "posted": "2026.11.25",
-   "close": "2026.12.21",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002912&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
-   "id": "LN-0002912"
-  },
-  {
-   "title": "남청주현도 B1BL 공동주택용지 공급 공고[1순위]",
-   "type": "토지",
-   "region": "충청북도",
-   "status": "접수중",
-   "posted": "2026.11.18",
-   "close": "2026.12.21",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008197&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-   "id": "BN-0008197"
-  },
   {
    "title": "[토지리턴제] 대구연호 업무시설 및 상업시설용지 공급공고",
    "type": "토지",
@@ -210,16 +140,6 @@
    "close": "2026.12.23",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008245&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
    "id": "BN-0008245"
-  },
-  {
-   "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
-   "type": "장기전세",
-   "region": "경기도",
-   "status": "접수중",
-   "posted": "2026.12.16",
-   "close": "2026.12.23",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021224&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
-   "id": "2015122300021224"
   },
   {
    "title": "[3년 무이자] 수원당수지구 도시지원시설용지(도시3) 공급 공고",
@@ -532,6 +452,26 @@
    "id": "BN-0008216"
   },
   {
+   "title": "[정정공고][경남지역본부]26년 4차 신혼·신생아매입임대Ⅰ 예비입주자 모집공고",
+   "type": "매입임대",
+   "region": "경상남도",
+   "status": "공고중",
+   "posted": "2026.12.21",
+   "close": "2026.12.30",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021231&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "id": "2015122300021231"
+  },
+  {
+   "title": "[정정공고]충주시지역 국민(매입)임대주택 자격완화 입주자 모집 공고('26.12.18)",
+   "type": "국민임대",
+   "region": "충청북도",
+   "status": "공고중",
+   "posted": "2026.12.21",
+   "close": "2026.12.30",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021233&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "id": "2015122300021233"
+  },
+  {
    "title": "양산사송 A-8BL 행복주택 입주자격완화 입주자 추가모집",
    "type": "행복주택",
    "region": "경상남도",
@@ -552,16 +492,6 @@
    "id": "0000061235"
   },
   {
-   "title": "충주시지역 국민(매입)임대주택 입주자 모집 공고('26.12.18)",
-   "type": "국민임대",
-   "region": "충청북도",
-   "status": "공고중",
-   "posted": "2026.12.18",
-   "close": "2026.12.30",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021229&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "id": "2015122300021229"
-  },
-  {
    "title": "[경남지역본부]26년 4차 청년매입임대 예비입주자 모집공고",
    "type": "매입임대",
    "region": "경상남도",
@@ -580,16 +510,6 @@
    "close": "2026.12.30",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021218&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
    "id": "2015122300021218"
-  },
-  {
-   "title": "[경남지역본부]26년 4차 신혼·신생아매입임대Ⅰ 예비입주자 모집공고",
-   "type": "매입임대",
-   "region": "경상남도",
-   "status": "공고중",
-   "posted": "2026.12.17",
-   "close": "2026.12.30",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021217&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "id": "2015122300021217"
   },
   {
    "title": "[경남지역본부] 기숙사형 청년주택(여성전용) 예비입주자 모집공고",
@@ -792,6 +712,16 @@
    "id": "2015122300021205"
   },
   {
+   "title": "제주지역본부 보유잔지 공급 공고",
+   "type": "토지",
+   "region": "제주특별자치도",
+   "status": "공고중",
+   "posted": "2026.12.21",
+   "close": "2027.01.11",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008263&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+   "id": "BN-0008263"
+  },
+  {
    "title": "나주용산1 영구임대주택 예비입주자 모집 (입주자모집공고일 : 2026.11.30.)",
    "type": "영구임대",
    "region": "전남광주통합특별시",
@@ -842,16 +772,6 @@
    "id": "2015122300021209"
   },
   {
-   "title": "LH희망상가 일반형 선착순 수의계약 입점자 모집공고(전주반월2,완주삼례A-1,익산인화,군산내흥3)",
-   "type": "임대상가(추첨)",
-   "region": "전북특별자치도",
-   "status": "공고중",
-   "posted": "2026.12.01",
-   "close": "2027.03.31",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021140&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
-   "id": "2015122300021140"
-  },
-  {
    "title": "LH희망상가 공공지원형 선착순 수의계약 입점자 모집공고(전주팔복,익산인화,군산내흥3,남원노암)",
    "type": "임대상가(추첨)",
    "region": "전북특별자치도",
@@ -860,6 +780,16 @@
    "close": "2027.03.31",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021096&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
    "id": "2015122300021096"
+  },
+  {
+   "title": "LH희망상가 일반형 선착순 수의계약 입점자 모집공고(전주반월2,완주삼례A-1,익산인화,군산내흥3)",
+   "type": "임대상가(추첨)",
+   "region": "전북특별자치도",
+   "status": "공고중",
+   "posted": "2026.12.01",
+   "close": "2027.03.31",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021140&ccrCnntSysDsCd=03&uppAisTpCd=22&aisTpCd=24&mi=1069",
+   "id": "2015122300021140"
   },
   {
    "title": "포항권 미분양매입 잔여세대 선착순 일반매각 공고",
@@ -2462,26 +2392,6 @@
    "id": "2015122300020928"
   },
   {
-   "title": "광주두암4 영구임대주택 예비입주자모집 공고(모집공고일 : 2026.10.27)",
-   "type": "영구임대",
-   "region": "전남광주통합특별시",
-   "status": "접수마감",
-   "posted": "2026.10.27",
-   "close": "2026.11.13",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020967&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-   "id": "2015122300020967"
-  },
-  {
-   "title": "광주우산3 영구임대주택 예비입주자 모집 공고(모집공고일: 2026.10.27)",
-   "type": "영구임대",
-   "region": "전남광주통합특별시",
-   "status": "접수마감",
-   "posted": "2026.10.27",
-   "close": "2026.11.13",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020966&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-   "id": "2015122300020966"
-  },
-  {
    "title": " 광주하남1 영구임대주택 그린리모델링 예비입주자 모집 공고(공고일 2026.10.27)",
    "type": "영구임대",
    "region": "전남광주통합특별시",
@@ -2520,6 +2430,26 @@
    "close": "2026.11.13",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020968&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
    "id": "2015122300020968"
+  },
+  {
+   "title": "광주두암4 영구임대주택 예비입주자모집 공고(모집공고일 : 2026.10.27)",
+   "type": "영구임대",
+   "region": "전남광주통합특별시",
+   "status": "접수마감",
+   "posted": "2026.10.27",
+   "close": "2026.11.13",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020967&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
+   "id": "2015122300020967"
+  },
+  {
+   "title": "광주우산3 영구임대주택 예비입주자 모집 공고(모집공고일: 2026.10.27)",
+   "type": "영구임대",
+   "region": "전남광주통합특별시",
+   "status": "접수마감",
+   "posted": "2026.10.27",
+   "close": "2026.11.13",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020966&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
+   "id": "2015122300020966"
   },
   {
    "title": "김제검산 영구임대주택 입주자격완화 예비입주자 모집",
@@ -2742,6 +2672,16 @@
    "id": "LN-0002894"
   },
   {
+   "title": "괴산미니복합타운 근린생활시설용지 재공급 공고",
+   "type": "토지",
+   "region": "충청북도",
+   "status": "접수마감",
+   "posted": "2026.11.10",
+   "close": "2026.11.18",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008170&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+   "id": "BN-0008170"
+  },
+  {
    "title": "충주호암 업무시설용지 공급 공고",
    "type": "토지",
    "region": "충청북도",
@@ -2760,16 +2700,6 @@
    "close": "2026.11.18",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008168&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
    "id": "BN-0008168"
-  },
-  {
-   "title": "괴산미니복합타운 근린생활시설용지 재공급 공고",
-   "type": "토지",
-   "region": "충청북도",
-   "status": "접수마감",
-   "posted": "2026.11.10",
-   "close": "2026.11.18",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008170&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-   "id": "BN-0008170"
   },
   {
    "title": "[정정공고]인천논현2단지 국임임대주택 예비입주자 모집 공고",
@@ -3442,26 +3372,6 @@
    "id": "2015122300021061"
   },
   {
-   "title": "장성군 국민임대주택 예비입주자 모집(2026.11.16.공고)",
-   "type": "국민임대",
-   "region": "전남광주통합특별시",
-   "status": "접수마감",
-   "posted": "2026.11.16",
-   "close": "2026.11.26",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021071&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "id": "2015122300021071"
-  },
-  {
-   "title": "[정정공고]순천시 국민임대주택 예비입주자 모집",
-   "type": "국민임대",
-   "region": "전남광주통합특별시",
-   "status": "접수마감",
-   "posted": "2026.11.16",
-   "close": "2026.11.26",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021064&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "id": "2015122300021064"
-  },
-  {
    "title": "창원시 지역 진해청안해오름, 진해청안그린빌 국민임대주택 예비입주자 모집 공고(26.11.16.)",
    "type": "국민임대",
    "region": "경상남도",
@@ -3480,6 +3390,26 @@
    "close": "2026.11.26",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021088&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "id": "2015122300021088"
+  },
+  {
+   "title": "장성군 국민임대주택 예비입주자 모집(2026.11.16.공고)",
+   "type": "국민임대",
+   "region": "전남광주통합특별시",
+   "status": "접수마감",
+   "posted": "2026.11.16",
+   "close": "2026.11.26",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021071&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "id": "2015122300021071"
+  },
+  {
+   "title": "[정정공고]순천시 국민임대주택 예비입주자 모집",
+   "type": "국민임대",
+   "region": "전남광주통합특별시",
+   "status": "접수마감",
+   "posted": "2026.11.16",
+   "close": "2026.11.26",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021064&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "id": "2015122300021064"
   },
   {
    "title": "괴산군지역 국민임대주택 예비입주자 모집 공고[2026.11.16]",
@@ -3582,16 +3512,6 @@
    "id": "BN-0008092"
   },
   {
-   "title": "구미도량2지구3단지 국민임대주택 예비입주자 모집(36,45형)",
-   "type": "국민임대",
-   "region": "경상북도",
-   "status": "접수마감",
-   "posted": "2026.11.16",
-   "close": "2026.11.27",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021065&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "id": "2015122300021065"
-  },
-  {
    "title": "칠곡왜관4 국민임대아파트 예비입주자 모집 (39형, 46형)",
    "type": "국민임대",
    "region": "경상북도",
@@ -3600,6 +3520,16 @@
    "close": "2026.11.27",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021087&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "id": "2015122300021087"
+  },
+  {
+   "title": "구미도량2지구3단지 국민임대주택 예비입주자 모집(36,45형)",
+   "type": "국민임대",
+   "region": "경상북도",
+   "status": "접수마감",
+   "posted": "2026.11.16",
+   "close": "2026.11.27",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021065&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "id": "2015122300021065"
   },
   {
    "title": "안산고잔16 단지내 어린이집 임차운영자 선정공고",
@@ -4042,26 +3972,6 @@
    "id": "2015122300021047"
   },
   {
-   "title": "청주시지역(청주율량9) 국민임대주택 예비입주자 모집공고[2026.11.16.]",
-   "type": "국민임대",
-   "region": "충청북도",
-   "status": "접수마감",
-   "posted": "2026.11.16",
-   "close": "2026.12.01",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021035&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "id": "2015122300021035"
-  },
-  {
-   "title": "원주무실5 국민임대주택 예비입주자 모집",
-   "type": "국민임대",
-   "region": "강원특별자치도",
-   "status": "접수마감",
-   "posted": "2026.11.16",
-   "close": "2026.12.01",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021020&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "id": "2015122300021020"
-  },
-  {
    "title": "증평군 송산5단지 국민임대주택 자격완화 예비입주자 모집[2026.11.16]",
    "type": "국민임대",
    "region": "충청북도",
@@ -4080,6 +3990,26 @@
    "close": "2026.12.01",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021076&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "id": "2015122300021076"
+  },
+  {
+   "title": "청주시지역(청주율량9) 국민임대주택 예비입주자 모집공고[2026.11.16.]",
+   "type": "국민임대",
+   "region": "충청북도",
+   "status": "접수마감",
+   "posted": "2026.11.16",
+   "close": "2026.12.01",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021035&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "id": "2015122300021035"
+  },
+  {
+   "title": "원주무실5 국민임대주택 예비입주자 모집",
+   "type": "국민임대",
+   "region": "강원특별자치도",
+   "status": "접수마감",
+   "posted": "2026.11.16",
+   "close": "2026.12.01",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021020&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "id": "2015122300021020"
   },
   {
    "title": "고양장항 상업시설용지 공급공고(1년 6개월 거치, 5년 무이자)",
@@ -4162,16 +4092,6 @@
    "id": "2015122300020998"
   },
   {
-   "title": "인천논현 LH16단지 (인천논현4 1블록) 창업지원주택 입주자 모집[인정업종 확대, 선착순동호지정, 선계약후검증](입주자모집공고일 : 2026.11.19.)",
-   "type": "행복주택",
-   "region": "인천광역시",
-   "status": "접수마감",
-   "posted": "2026.11.19",
-   "close": "2026.12.02",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021121&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-   "id": "2015122300021121"
-  },
-  {
    "title": "[정정공고]수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)",
    "type": "행복주택",
    "region": "경기도",
@@ -4180,6 +4100,16 @@
    "close": "2026.12.02",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021119&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
    "id": "2015122300021119"
+  },
+  {
+   "title": "인천논현 LH16단지 (인천논현4 1블록) 창업지원주택 입주자 모집[인정업종 확대, 선착순동호지정, 선계약후검증](입주자모집공고일 : 2026.11.19.)",
+   "type": "행복주택",
+   "region": "인천광역시",
+   "status": "접수마감",
+   "posted": "2026.11.19",
+   "close": "2026.12.02",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021121&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+   "id": "2015122300021121"
   },
   {
    "title": "수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)",
@@ -4232,16 +4162,6 @@
    "id": "2015122300021100"
   },
   {
-   "title": "양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
-   "type": "국민임대",
-   "region": "경상남도",
-   "status": "접수마감",
-   "posted": "2026.11.16",
-   "close": "2026.12.02",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021069&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "id": "2015122300021069"
-  },
-  {
    "title": "[정정공고]양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
    "type": "국민임대",
    "region": "경상남도",
@@ -4250,6 +4170,16 @@
    "close": "2026.12.02",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021094&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "id": "2015122300021094"
+  },
+  {
+   "title": "양산시 국민임대주택 예비입주자 완화 모집('26.11.16)_소득, 자산, 무주택 요건 완화 / 계약금 인하",
+   "type": "국민임대",
+   "region": "경상남도",
+   "status": "접수마감",
+   "posted": "2026.11.16",
+   "close": "2026.12.02",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021069&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "id": "2015122300021069"
   },
   {
    "title": "김해시 지역 국민임대주택 예비입주자 모집(2026.11.16.공고)",
@@ -5292,16 +5222,6 @@
    "id": "BN-0008264"
   },
   {
-   "title": "[잔금집중형 납부] 양주옥정 근린상업시설용지 입찰 공고",
-   "type": "토지",
-   "region": "경기도",
-   "status": "접수마감",
-   "posted": "2026.12.10",
-   "close": "2026.12.17",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008253&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-   "id": "BN-0008253"
-  },
-  {
    "title": "[토지리턴제] 남양주진접2 공공주택지구 의료시설용지 공급공고",
    "type": "토지",
    "region": "경기도",
@@ -5310,6 +5230,16 @@
    "close": "2026.12.17",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008233&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
    "id": "BN-0008233"
+  },
+  {
+   "title": "[잔금집중형 납부] 양주옥정 근린상업시설용지 입찰 공고",
+   "type": "토지",
+   "region": "경기도",
+   "status": "접수마감",
+   "posted": "2026.12.10",
+   "close": "2026.12.17",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008253&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+   "id": "BN-0008253"
   },
   {
    "title": "성남복정1지구 상업·준주거시설 용지 공급 공고(1순위)",
@@ -5632,6 +5562,76 @@
    "id": "BN-0008152"
   },
   {
+   "title": "평택안중2 단지내 어린이집 임차운영자 선정공고",
+   "type": "임대상가(추첨)",
+   "region": "경기도",
+   "status": "접수마감",
+   "posted": "2026.12.15",
+   "close": "2026.12.21",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002922&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+   "id": "LN-0002922"
+  },
+  {
+   "title": "서울우면단지 영구임대상가 입점자 모집공고(7701-104호)(장기미임대)",
+   "type": "임대상가(추첨)",
+   "region": "서울특별시",
+   "status": "접수마감",
+   "posted": "2026.12.08",
+   "close": "2026.12.21",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002921&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+   "id": "LN-0002921"
+  },
+  {
+   "title": "서울우면단지 영구임대상가 입점자 모집공고(7701-103호)",
+   "type": "임대상가(추첨)",
+   "region": "서울특별시",
+   "status": "접수마감",
+   "posted": "2026.12.08",
+   "close": "2026.12.21",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002920&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+   "id": "LN-0002920"
+  },
+  {
+   "title": "평택합정3단지 영구임대상가 입점자 모집공고",
+   "type": "임대상가(추첨)",
+   "region": "경기도",
+   "status": "접수마감",
+   "posted": "2026.12.07",
+   "close": "2026.12.21",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002923&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+   "id": "LN-0002923"
+  },
+  {
+   "title": "부산덕천2단지 임대상가 입점자 모집공고",
+   "type": "임대상가(추첨)",
+   "region": "부산광역시",
+   "status": "접수마감",
+   "posted": "2026.12.07",
+   "close": "2026.12.21",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002925&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+   "id": "LN-0002925"
+  },
+  {
+   "title": "여천무선1 임대상가 입점자 모집공고",
+   "type": "임대상가(추첨)",
+   "region": "전남광주통합특별시",
+   "status": "접수마감",
+   "posted": "2026.11.25",
+   "close": "2026.12.21",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=LN-0002912&ccrCnntSysDsCd=04&uppAisTpCd=22&aisTpCd=24&mi=1069",
+   "id": "LN-0002912"
+  },
+  {
+   "title": "남청주현도 B1BL 공동주택용지 공급 공고[1순위]",
+   "type": "토지",
+   "region": "충청북도",
+   "status": "접수마감",
+   "posted": "2026.11.18",
+   "close": "2026.12.21",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008197&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+   "id": "BN-0008197"
+  },
+  {
    "title": "경산대임 이주자택지(점포겸용 단독주택용지) 최종(2차)공급 공고",
    "type": "토지",
    "region": "경상북도",
@@ -5640,6 +5640,16 @@
    "close": "2026.12.23",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008234&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
    "id": "BN-0008234"
+  },
+  {
+   "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
+   "type": "장기전세",
+   "region": "경기도",
+   "status": "접수마감",
+   "posted": "2026.12.16",
+   "close": "2026.12.23",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021224&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
+   "id": "2015122300021224"
   },
   {
    "title": "20261207_부천시 행복주택 예비입주자 모집공고",
@@ -5660,6 +5670,26 @@
    "close": "2026.12.23",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008203&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
    "id": "BN-0008203"
+  },
+  {
+   "title": "충주시지역 국민(매입)임대주택 입주자 모집 공고('26.12.18)",
+   "type": "국민임대",
+   "region": "충청북도",
+   "status": "정정공고중",
+   "posted": "2026.12.18",
+   "close": "2026.12.30",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021229&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "id": "2015122300021229"
+  },
+  {
+   "title": "[경남지역본부]26년 4차 신혼·신생아매입임대Ⅰ 예비입주자 모집공고",
+   "type": "매입임대",
+   "region": "경상남도",
+   "status": "정정공고중",
+   "posted": "2026.12.17",
+   "close": "2026.12.30",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021217&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "id": "2015122300021217"
   },
   {
    "title": "[정정공고] [토지리턴제 및 거치식할부 중복 적용] 하남미사지구 자족시설용지(2필지) 선착순 수의계약 공급 공고",
