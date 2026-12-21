@@ -2,7 +2,7 @@
  "coord_ok": false,
  "slug": "dt7",
  "name": "동탄신도시 금강펜테리움 6차",
- "updated": "2026-12-21 00:28 UTC",
+ "updated": "2026-12-21 06:06 UTC",
  "lat": null,
  "lon": null,
  "trades": {
@@ -10,63 +10,63 @@
    80,
    86
   ],
-  "count_all": 769,
-  "new84_count": 128,
+  "count_all": 1157,
+  "new84_count": 184,
   "new84_median": 84800,
   "new84_recent": [
    {
-    "apt": "레이크힐 반도유보라 아이비파크 10.2",
+    "apt": "더레이크시티부영2단지",
     "umd": "산척동",
-    "area": 84.9991,
-    "floor": "12",
-    "price": 70000,
-    "built": 2018,
-    "date": "2026-12-17"
-   },
-   {
-    "apt": "동탄역더샵센트럴시티2차",
-    "umd": "여울동",
-    "area": 84.98,
+    "area": 84.52,
     "floor": "11",
-    "price": 105000,
+    "price": 99000,
     "built": 2018,
-    "date": "2026-12-15"
+    "date": "2026-11-30"
    },
    {
-    "apt": "엔에이치에프경남아너스빌",
-    "umd": "목동",
-    "area": 84.3,
-    "floor": "6",
-    "price": 48000,
-    "built": 2018,
-    "date": "2026-12-14"
-   },
-   {
-    "apt": "힐스테이트동탄",
-    "umd": "목동",
-    "area": 84.8479,
-    "floor": "22",
-    "price": 124500,
+    "apt": "동탄2아이파크1단지",
+    "umd": "장지동",
+    "area": 84.8688,
+    "floor": "3",
+    "price": 60000,
     "built": 2019,
-    "date": "2026-12-12"
+    "date": "2026-11-30"
    },
    {
-    "apt": "엔에이치에프경남아너스빌",
-    "umd": "목동",
-    "area": 84.3,
-    "floor": "5",
-    "price": 65000,
+    "apt": "동탄 더 레이크 팰리스",
+    "umd": "산척동",
+    "area": 84.52,
+    "floor": "10",
+    "price": 134500,
     "built": 2018,
-    "date": "2026-12-12"
+    "date": "2026-11-28"
    },
    {
-    "apt": "이편한세상동탄",
+    "apt": "동탄역예미지시그너스",
+    "umd": "여울동",
+    "area": 84.6748,
+    "floor": "38",
+    "price": 159500,
+    "built": 2021,
+    "date": "2026-11-27"
+   },
+   {
+    "apt": "호수공원역 센트럴시티",
+    "umd": "산척동",
+    "area": 84.52,
+    "floor": "1",
+    "price": 108000,
+    "built": 2019,
+    "date": "2026-11-27"
+   },
+   {
+    "apt": "한신더휴",
     "umd": "목동",
-    "area": 84.2,
-    "floor": "19",
-    "price": 79000,
+    "area": 83.7489,
+    "floor": "8",
+    "price": 89500,
     "built": 2018,
-    "date": "2026-12-12"
+    "date": "2026-11-27"
    }
   ],
   "months": 4,
@@ -83,105 +83,105 @@
     "median": 84000
    },
    {
+    "apt": "한화 포레나 동탄호수",
+    "umd": "장지동",
+    "built": 2020,
+    "n": 5,
+    "last": 101500,
+    "last_date": "2026-11-25",
+    "last_floor": "14",
+    "last_area": 84.03,
+    "median": 98500
+   },
+   {
     "apt": "동탄레이크자연앤푸르지오",
     "umd": "장지동",
     "built": 2020,
     "n": 4,
-    "last": 120500,
-    "last_date": "2026-12-03",
-    "last_floor": "16",
-    "last_area": 84.9338,
-    "median": 113000
+    "last": 110000,
+    "last_date": "2026-11-06",
+    "last_floor": "8",
+    "last_area": 84.7984,
+    "median": 110000
    },
    {
-    "apt": "한화 포레나 동탄호수",
+    "apt": "동탄2아이파크1단지",
     "umd": "장지동",
-    "built": 2020,
-    "n": 2,
-    "last": 98000,
-    "last_date": "2026-10-20",
-    "last_floor": "22",
-    "last_area": 84.03,
-    "median": 98000
-   },
-   {
-    "apt": "힐스테이트동탄",
-    "umd": "목동",
-    "built": 2019,
-    "n": 5,
-    "last": 124500,
-    "last_date": "2026-12-12",
-    "last_floor": "22",
-    "last_area": 84.8479,
-    "median": 117000
-   },
-   {
-    "apt": "금호어울림레이크2차",
-    "umd": "장지동",
-    "built": 2019,
-    "n": 5,
-    "last": 83700,
-    "last_date": "2026-12-11",
-    "last_floor": "4",
-    "last_area": 84.96,
-    "median": 83700
-   },
-   {
-    "apt": "중흥에스클래스에듀하이",
-    "umd": "산척동",
     "built": 2019,
     "n": 7,
-    "last": 90300,
-    "last_date": "2026-12-10",
-    "last_floor": "20",
-    "last_area": 83.1694,
-    "median": 84500
-   },
-   {
-    "apt": "동탄동원로얄듀크2차",
-    "umd": "목동",
-    "built": 2019,
-    "n": 6,
-    "last": 87000,
-    "last_date": "2026-12-09",
-    "last_floor": "8",
-    "last_area": 84.9889,
-    "median": 84700
-   },
-   {
-    "apt": "동탄 더샵 레이크에듀타운",
-    "umd": "산척동",
-    "built": 2019,
-    "n": 11,
-    "last": 125000,
-    "last_date": "2026-12-09",
-    "last_floor": "8",
-    "last_area": 84.9802,
-    "median": 117000
-   },
-   {
-    "apt": "풍림아이원THELAKE",
-    "umd": "장지동",
-    "built": 2019,
-    "n": 1,
-    "last": 80000,
-    "last_date": "2026-12-07",
-    "last_floor": "18",
-    "last_area": 84.99,
-    "median": 80000
+    "last": 60000,
+    "last_date": "2026-11-30",
+    "last_floor": "3",
+    "last_area": 84.8688,
+    "median": 62000
    },
    {
     "apt": "호수공원역 센트럴시티",
     "umd": "산척동",
     "built": 2019,
-    "n": 3,
-    "last": 115500,
-    "last_date": "2026-12-07",
-    "last_floor": "5",
-    "last_area": 84.5442,
+    "n": 5,
+    "last": 108000,
+    "last_date": "2026-11-27",
+    "last_floor": "1",
+    "last_area": 84.52,
     "median": 119000
+   },
+   {
+    "apt": "엔에이치에프엘크루",
+    "umd": "장지동",
+    "built": 2019,
+    "n": 3,
+    "last": 67800,
+    "last_date": "2026-11-25",
+    "last_floor": "8",
+    "last_area": 84.91,
+    "median": 67800
+   },
+   {
+    "apt": "중흥에스클래스에듀하이",
+    "umd": "산척동",
+    "built": 2019,
+    "n": 14,
+    "last": 85000,
+    "last_date": "2026-11-24",
+    "last_floor": "12",
+    "last_area": 83.0109,
+    "median": 84500
+   },
+   {
+    "apt": "힐스테이트동탄",
+    "umd": "목동",
+    "built": 2019,
+    "n": 6,
+    "last": 111000,
+    "last_date": "2026-11-23",
+    "last_floor": "7",
+    "last_area": 84.8479,
+    "median": 112500
+   },
+   {
+    "apt": "금호어울림레이크2차",
+    "umd": "장지동",
+    "built": 2019,
+    "n": 7,
+    "last": 82800,
+    "last_date": "2026-11-23",
+    "last_floor": "4",
+    "last_area": 84.96,
+    "median": 83500
+   },
+   {
+    "apt": "동탄2아이파크2단지",
+    "umd": "장지동",
+    "built": 2019,
+    "n": 10,
+    "last": 60000,
+    "last_date": "2026-11-23",
+    "last_floor": "13",
+    "last_area": 84.8688,
+    "median": 60000
    }
   ],
-  "near_count": 107
+  "near_count": 159
  }
 }

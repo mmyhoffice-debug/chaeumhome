@@ -1,0 +1,550 @@
+{
+ "coord_ok": false,
+ "slug": "gumi-songjeong",
+ "name": "구미송정",
+ "updated": "2026-12-21 06:06 UTC",
+ "lat": null,
+ "lon": null,
+ "trades": {
+  "area_rng": [
+   18,
+   85
+  ],
+  "count_all": 739,
+  "new84_count": 671,
+  "new84_median": 17800,
+  "new84_recent": [
+   {
+    "apt": "구평동영무예다음2차",
+    "umd": "구평동",
+    "area": 59.2081,
+    "floor": "5",
+    "price": 13700,
+    "built": 2013,
+    "date": "2026-11-30"
+   },
+   {
+    "apt": "부영7",
+    "umd": "구평동",
+    "area": 59.987,
+    "floor": "13",
+    "price": 11500,
+    "built": 2004,
+    "date": "2026-11-30"
+   },
+   {
+    "apt": "구미임은삼도뷰엔빌W",
+    "umd": "임은동",
+    "area": 59.9618,
+    "floor": "10",
+    "price": 17000,
+    "built": 2015,
+    "date": "2026-11-30"
+   },
+   {
+    "apt": "도량롯데캐슬골드파크",
+    "umd": "도량동",
+    "area": 84.9674,
+    "floor": "19",
+    "price": 42500,
+    "built": 2019,
+    "date": "2026-11-30"
+   },
+   {
+    "apt": "도량미소지움2단지",
+    "umd": "도량동",
+    "area": 53.1125,
+    "floor": "6",
+    "price": 12300,
+    "built": 2016,
+    "date": "2026-11-30"
+   },
+   {
+    "apt": "확장단지 우미린풀하우스",
+    "umd": "산동읍 인덕리",
+    "area": 84.9495,
+    "floor": "11",
+    "price": 30300,
+    "built": 2016,
+    "date": "2026-11-30"
+   }
+  ],
+  "months": 4,
+  "near": [
+   {
+    "apt": "구미아이파크더샵",
+    "umd": "원평동",
+    "built": 2023,
+    "n": 19,
+    "last": 60800,
+    "last_date": "2026-11-25",
+    "last_floor": "18",
+    "last_area": 84.8056,
+    "median": 58500
+   },
+   {
+    "apt": "프로그레스구미",
+    "umd": "원평동",
+    "built": 2023,
+    "n": 4,
+    "last": 25000,
+    "last_date": "2026-11-25",
+    "last_floor": "3",
+    "last_area": 59.9469,
+    "median": 35000
+   },
+   {
+    "apt": "힐스테이트송정1단지",
+    "umd": "송정동",
+    "built": 2020,
+    "n": 7,
+    "last": 37500,
+    "last_date": "2026-11-29",
+    "last_floor": "9",
+    "last_area": 74.9706,
+    "median": 30500
+   },
+   {
+    "apt": "힐스테이트송정2단지",
+    "umd": "송정동",
+    "built": 2020,
+    "n": 2,
+    "last": 41000,
+    "last_date": "2026-11-06",
+    "last_floor": "8",
+    "last_area": 84.9643,
+    "median": 41000
+   },
+   {
+    "apt": "구미송정미소지움",
+    "umd": "송정동",
+    "built": 2018,
+    "n": 7,
+    "last": 19900,
+    "last_date": "2026-11-25",
+    "last_floor": "3",
+    "last_area": 81.9608,
+    "median": 19900
+   },
+   {
+    "apt": "형곡금호어울림포레2차",
+    "umd": "형곡동",
+    "built": 2018,
+    "n": 3,
+    "last": 37000,
+    "last_date": "2026-11-17",
+    "last_floor": "19",
+    "last_area": 84.9863,
+    "median": 38000
+   },
+   {
+    "apt": "구미형곡금호어울림포레1차",
+    "umd": "형곡동",
+    "built": 2017,
+    "n": 2,
+    "last": 24600,
+    "last_date": "2026-11-27",
+    "last_floor": "2",
+    "last_area": 59.6495,
+    "median": 27400
+   },
+   {
+    "apt": "한라하우젠트송정",
+    "umd": "송정동",
+    "built": 2017,
+    "n": 2,
+    "last": 10200,
+    "last_date": "2026-11-02",
+    "last_floor": "7",
+    "last_area": 39.4058,
+    "median": 10200
+   },
+   {
+    "apt": "광평푸르지오1차",
+    "umd": "광평동",
+    "built": 2009,
+    "n": 3,
+    "last": 21300,
+    "last_date": "2026-11-22",
+    "last_floor": "17",
+    "last_area": 82.885,
+    "median": 17200
+   },
+   {
+    "apt": "푸르지오 캐슬C단지",
+    "umd": "송정동",
+    "built": 2007,
+    "n": 3,
+    "last": 19800,
+    "last_date": "2026-11-25",
+    "last_floor": "4",
+    "last_area": 59.9259,
+    "median": 22900
+   },
+   {
+    "apt": "푸르지오캐슬A단지",
+    "umd": "송정동",
+    "built": 2007,
+    "n": 18,
+    "last": 22000,
+    "last_date": "2026-11-11",
+    "last_floor": "12",
+    "last_area": 59.9259,
+    "median": 25000
+   },
+   {
+    "apt": "대웅솔랜드101",
+    "umd": "송정동",
+    "built": 2005,
+    "n": 2,
+    "last": 11700,
+    "last_date": "2026-11-07",
+    "last_floor": "5",
+    "last_area": 59.961,
+    "median": 11700
+   },
+   {
+    "apt": "대영파크에비앙",
+    "umd": "원평동",
+    "built": 2004,
+    "n": 1,
+    "last": 2700,
+    "last_date": "2026-10-26",
+    "last_floor": "15",
+    "last_area": 22.9173,
+    "median": 2700
+   },
+   {
+    "apt": "대림베스트빌201동",
+    "umd": "형곡동",
+    "built": 2004,
+    "n": 2,
+    "last": 17800,
+    "last_date": "2026-10-08",
+    "last_floor": "6",
+    "last_area": 72.9003,
+    "median": 21000
+   },
+   {
+    "apt": "미성빌라",
+    "umd": "형곡동",
+    "built": 2003,
+    "n": 1,
+    "last": 10500,
+    "last_date": "2026-11-26",
+    "last_floor": "6",
+    "last_area": 84.96,
+    "median": 10500
+   },
+   {
+    "apt": "신화오페라하우스(301)",
+    "umd": "형곡동",
+    "built": 2002,
+    "n": 1,
+    "last": 8500,
+    "last_date": "2026-10-05",
+    "last_floor": "2",
+    "last_area": 71.72,
+    "median": 8500
+   },
+   {
+    "apt": "대동빌라트",
+    "umd": "형곡동",
+    "built": 1997,
+    "n": 1,
+    "last": 7100,
+    "last_date": "2026-11-03",
+    "last_floor": "7",
+    "last_area": 59.78,
+    "median": 7100
+   },
+   {
+    "apt": "진주맨션2",
+    "umd": "형곡동",
+    "built": 1997,
+    "n": 1,
+    "last": 10600,
+    "last_date": "2026-10-05",
+    "last_floor": "3",
+    "last_area": 84.78,
+    "median": 10600
+   },
+   {
+    "apt": "동양한신",
+    "umd": "송정동",
+    "built": 1996,
+    "n": 3,
+    "last": 9500,
+    "last_date": "2026-11-27",
+    "last_floor": "1",
+    "last_area": 59.88,
+    "median": 10400
+   },
+   {
+    "apt": "대원로얄타운",
+    "umd": "형곡동",
+    "built": 1996,
+    "n": 1,
+    "last": 1850,
+    "last_date": "2026-11-02",
+    "last_floor": "18",
+    "last_area": 24.75,
+    "median": 1850
+   },
+   {
+    "apt": "두산1",
+    "umd": "형곡동",
+    "built": 1995,
+    "n": 1,
+    "last": 4250,
+    "last_date": "2026-11-12",
+    "last_floor": "11",
+    "last_area": 59.8,
+    "median": 4250
+   },
+   {
+    "apt": "삼우궁전맨션",
+    "umd": "원평동",
+    "built": 1994,
+    "n": 2,
+    "last": 5200,
+    "last_date": "2026-11-12",
+    "last_floor": "4",
+    "last_area": 57.42,
+    "median": 5200
+   },
+   {
+    "apt": "정우주택13",
+    "umd": "형곡동",
+    "built": 1994,
+    "n": 1,
+    "last": 4500,
+    "last_date": "2026-11-11",
+    "last_floor": "3",
+    "last_area": 59.63,
+    "median": 4500
+   },
+   {
+    "apt": "삼풍골드맨션",
+    "umd": "형곡동",
+    "built": 1994,
+    "n": 1,
+    "last": 6000,
+    "last_date": "2026-11-11",
+    "last_floor": "2",
+    "last_area": 84.92,
+    "median": 6000
+   },
+   {
+    "apt": "산맥타운나",
+    "umd": "형곡동",
+    "built": 1994,
+    "n": 1,
+    "last": 3750,
+    "last_date": "2026-11-10",
+    "last_floor": "4",
+    "last_area": 72.92,
+    "median": 3750
+   },
+   {
+    "apt": "송정삼우타운101",
+    "umd": "송정동",
+    "built": 1994,
+    "n": 1,
+    "last": 7000,
+    "last_date": "2026-10-31",
+    "last_floor": "16",
+    "last_area": 59.985,
+    "median": 7000
+   },
+   {
+    "apt": "대원공원타운",
+    "umd": "형곡동",
+    "built": 1994,
+    "n": 1,
+    "last": 4700,
+    "last_date": "2026-10-21",
+    "last_floor": "2",
+    "last_area": 66.18,
+    "median": 4700
+   },
+   {
+    "apt": "두산맨션",
+    "umd": "원평동",
+    "built": 1993,
+    "n": 1,
+    "last": 6000,
+    "last_date": "2026-11-05",
+    "last_floor": "7",
+    "last_area": 54.48,
+    "median": 6000
+   },
+   {
+    "apt": "이구로얄2",
+    "umd": "형곡동",
+    "built": 1993,
+    "n": 2,
+    "last": 7500,
+    "last_date": "2026-11-04",
+    "last_floor": "12",
+    "last_area": 59.1,
+    "median": 7500
+   },
+   {
+    "apt": "원평대동타운",
+    "umd": "원평동",
+    "built": 1993,
+    "n": 1,
+    "last": 10300,
+    "last_date": "2026-10-28",
+    "last_floor": "4",
+    "last_area": 59.975,
+    "median": 10300
+   },
+   {
+    "apt": "동우전원",
+    "umd": "광평동",
+    "built": 1993,
+    "n": 1,
+    "last": 6500,
+    "last_date": "2026-10-21",
+    "last_floor": "1",
+    "last_area": 59.9,
+    "median": 6500
+   },
+   {
+    "apt": "금마주택913",
+    "umd": "형곡동",
+    "built": 1992,
+    "n": 1,
+    "last": 5600,
+    "last_date": "2026-10-26",
+    "last_floor": "1",
+    "last_area": 82.38,
+    "median": 5600
+   },
+   {
+    "apt": "형곡시영",
+    "umd": "형곡동",
+    "built": 1992,
+    "n": 2,
+    "last": 4650,
+    "last_date": "2026-10-25",
+    "last_floor": "2",
+    "last_area": 50.04,
+    "median": 6050
+   },
+   {
+    "apt": "대동",
+    "umd": "형곡동",
+    "built": 1991,
+    "n": 1,
+    "last": 3550,
+    "last_date": "2026-11-30",
+    "last_floor": "4",
+    "last_area": 66.59,
+    "median": 3550
+   },
+   {
+    "apt": "삼우905",
+    "umd": "형곡동",
+    "built": 1991,
+    "n": 1,
+    "last": 5400,
+    "last_date": "2026-11-27",
+    "last_floor": "5",
+    "last_area": 80.4,
+    "median": 5400
+   },
+   {
+    "apt": "도시주택3차4동",
+    "umd": "형곡동",
+    "built": 1991,
+    "n": 1,
+    "last": 3000,
+    "last_date": "2026-10-20",
+    "last_floor": "6",
+    "last_area": 64.37,
+    "median": 3000
+   },
+   {
+    "apt": "도시주택3차5동",
+    "umd": "형곡동",
+    "built": 1991,
+    "n": 1,
+    "last": 2500,
+    "last_date": "2026-10-16",
+    "last_floor": "3",
+    "last_area": 54.09,
+    "median": 2500
+   },
+   {
+    "apt": "로얄맨션",
+    "umd": "송정동",
+    "built": 1990,
+    "n": 1,
+    "last": 6000,
+    "last_date": "2026-11-30",
+    "last_floor": "5",
+    "last_area": 50.36,
+    "median": 6000
+   },
+   {
+    "apt": "풍림1차",
+    "umd": "형곡동",
+    "built": 1990,
+    "n": 1,
+    "last": 11000,
+    "last_date": "2026-11-28",
+    "last_floor": "8",
+    "last_area": 76.21,
+    "median": 11000
+   },
+   {
+    "apt": "일산맨션",
+    "umd": "형곡동",
+    "built": 1990,
+    "n": 1,
+    "last": 8100,
+    "last_date": "2026-10-23",
+    "last_floor": "3",
+    "last_area": 84.83,
+    "median": 8100
+   },
+   {
+    "apt": "형곡주공4",
+    "umd": "형곡동",
+    "built": 1988,
+    "n": 2,
+    "last": 15300,
+    "last_date": "2026-11-02",
+    "last_floor": "4",
+    "last_area": 59.12,
+    "median": 15300
+   },
+   {
+    "apt": "우방타운1",
+    "umd": "송정동",
+    "built": 1988,
+    "n": 1,
+    "last": 9000,
+    "last_date": "2026-10-16",
+    "last_floor": "4",
+    "last_area": 66.01,
+    "median": 9000
+   },
+   {
+    "apt": "한우2",
+    "umd": "송정동",
+    "built": 1982,
+    "n": 1,
+    "last": 2800,
+    "last_date": "2026-10-16",
+    "last_floor": "1",
+    "last_area": 31.4663,
+    "median": 2800
+   }
+  ],
+  "near_count": 110
+ }
+}

@@ -1,0 +1,363 @@
+{
+ "coord_ok": false,
+ "slug": "daejeon-youth",
+ "name": "대전 자양동",
+ "updated": "2026-12-21 06:06 UTC",
+ "lat": null,
+ "lon": null,
+ "trades": {
+  "area_rng": [
+   10,
+   85
+  ],
+  "count_all": 359,
+  "new84_count": 345,
+  "new84_median": 27800,
+  "new84_recent": [
+   {
+    "apt": "은어송하늘채리버뷰",
+    "umd": "대성동",
+    "area": 84.9598,
+    "floor": "7",
+    "price": 47000,
+    "built": 2024,
+    "date": "2026-12-18"
+   },
+   {
+    "apt": "신흥마을주공",
+    "umd": "신흥동",
+    "area": 59.44,
+    "floor": "22",
+    "price": 23000,
+    "built": 2006,
+    "date": "2026-12-17"
+   },
+   {
+    "apt": "대동펜타뷰",
+    "umd": "대동",
+    "area": 59.64,
+    "floor": "12",
+    "price": 30000,
+    "built": 2011,
+    "date": "2026-12-17"
+   },
+   {
+    "apt": "대주파크빌",
+    "umd": "가양동",
+    "area": 84.8236,
+    "floor": "9",
+    "price": 29000,
+    "built": 2006,
+    "date": "2026-12-16"
+   },
+   {
+    "apt": "한밭자이",
+    "umd": "삼성동",
+    "area": 59.9929,
+    "floor": "25",
+    "price": 31000,
+    "built": 2006,
+    "date": "2026-12-16"
+   },
+   {
+    "apt": "스마트뷰",
+    "umd": "성남동",
+    "area": 84.87,
+    "floor": "18",
+    "price": 39000,
+    "built": 2011,
+    "date": "2026-12-16"
+   }
+  ],
+  "months": 4,
+  "near": [
+   {
+    "apt": "힐스테이트가양더와이즈",
+    "umd": "가양동",
+    "built": 2024,
+    "n": 2,
+    "last": 52500,
+    "last_date": "2026-10-01",
+    "last_floor": "10",
+    "last_area": 84.952,
+    "median": 52800
+   },
+   {
+    "apt": "고운하이플러스",
+    "umd": "가양동",
+    "built": 2023,
+    "n": 7,
+    "last": 29000,
+    "last_date": "2026-12-08",
+    "last_floor": "8",
+    "last_area": 59.592,
+    "median": 29500
+   },
+   {
+    "apt": "신흥SKVIEW",
+    "umd": "신흥동",
+    "built": 2022,
+    "n": 27,
+    "last": 58800,
+    "last_date": "2026-12-10",
+    "last_floor": "8",
+    "last_area": 84.9717,
+    "median": 42000
+   },
+   {
+    "apt": "e편한세상 대전에코포레",
+    "umd": "용운동",
+    "built": 2020,
+    "n": 29,
+    "last": 31600,
+    "last_date": "2026-12-02",
+    "last_floor": "25",
+    "last_area": 59.8825,
+    "median": 35500
+   },
+   {
+    "apt": "이스트시티1단지",
+    "umd": "대동",
+    "built": 2018,
+    "n": 11,
+    "last": 36500,
+    "last_date": "2026-12-12",
+    "last_floor": "19",
+    "last_area": 59.95,
+    "median": 51000
+   },
+   {
+    "apt": "이스트시티2단지",
+    "umd": "신흥동",
+    "built": 2018,
+    "n": 5,
+    "last": 19200,
+    "last_date": "2026-10-29",
+    "last_floor": "21",
+    "last_area": 39.9,
+    "median": 33000
+   },
+   {
+    "apt": "드림팰리스아파트",
+    "umd": "가양동",
+    "built": 2018,
+    "n": 1,
+    "last": 16800,
+    "last_date": "2026-09-06",
+    "last_floor": "3",
+    "last_area": 49.1764,
+    "median": 16800
+   },
+   {
+    "apt": "대동펜타뷰",
+    "umd": "대동",
+    "built": 2011,
+    "n": 7,
+    "last": 30000,
+    "last_date": "2026-12-17",
+    "last_floor": "12",
+    "last_area": 59.64,
+    "median": 38000
+   },
+   {
+    "apt": "아침마을",
+    "umd": "가양동",
+    "built": 2011,
+    "n": 7,
+    "last": 37300,
+    "last_date": "2026-12-11",
+    "last_floor": "12",
+    "last_area": 84.76,
+    "median": 37000
+   },
+   {
+    "apt": "대신새들뫼1단지",
+    "umd": "대동",
+    "built": 2010,
+    "n": 3,
+    "last": 39500,
+    "last_date": "2026-12-11",
+    "last_floor": "1",
+    "last_area": 84.98,
+    "median": 40000
+   },
+   {
+    "apt": "신흥마을주공",
+    "umd": "신흥동",
+    "built": 2006,
+    "n": 7,
+    "last": 23000,
+    "last_date": "2026-12-17",
+    "last_floor": "22",
+    "last_area": 59.44,
+    "median": 24500
+   },
+   {
+    "apt": "대주파크빌",
+    "umd": "가양동",
+    "built": 2006,
+    "n": 7,
+    "last": 29000,
+    "last_date": "2026-12-16",
+    "last_floor": "9",
+    "last_area": 84.8236,
+    "median": 25800
+   },
+   {
+    "apt": "마젤란21",
+    "umd": "용운동",
+    "built": 2006,
+    "n": 3,
+    "last": 24300,
+    "last_date": "2026-12-07",
+    "last_floor": "9",
+    "last_area": 84.9328,
+    "median": 24000
+   },
+   {
+    "apt": "한화꿈에그린",
+    "umd": "용운동",
+    "built": 2006,
+    "n": 4,
+    "last": 25800,
+    "last_date": "2026-12-07",
+    "last_floor": "15",
+    "last_area": 84.4963,
+    "median": 26000
+   },
+   {
+    "apt": "용방마을",
+    "umd": "용운동",
+    "built": 2003,
+    "n": 9,
+    "last": 14350,
+    "last_date": "2026-12-04",
+    "last_floor": "14",
+    "last_area": 49.98,
+    "median": 16500
+   },
+   {
+    "apt": "큰솔3차",
+    "umd": "가양동",
+    "built": 2002,
+    "n": 2,
+    "last": 6000,
+    "last_date": "2026-09-15",
+    "last_floor": "7",
+    "last_area": 33.9914,
+    "median": 7200
+   },
+   {
+    "apt": "모리",
+    "umd": "용운동",
+    "built": 1998,
+    "n": 1,
+    "last": 12600,
+    "last_date": "2026-10-09",
+    "last_floor": "5",
+    "last_area": 59.66,
+    "median": 12600
+   },
+   {
+    "apt": "부성",
+    "umd": "가양동",
+    "built": 1991,
+    "n": 1,
+    "last": 15700,
+    "last_date": "2026-10-29",
+    "last_floor": "7",
+    "last_area": 73.98,
+    "median": 15700
+   },
+   {
+    "apt": "삼정하이츠",
+    "umd": "용운동",
+    "built": 1990,
+    "n": 1,
+    "last": 9000,
+    "last_date": "2026-12-15",
+    "last_floor": "4",
+    "last_area": 55.62,
+    "median": 9000
+   },
+   {
+    "apt": "동아아파트(201)",
+    "umd": "자양동",
+    "built": 1990,
+    "n": 1,
+    "last": 21500,
+    "last_date": "2026-12-14",
+    "last_floor": "6",
+    "last_area": 84.89,
+    "median": 21500
+   },
+   {
+    "apt": "옥수맨션",
+    "umd": "가양동",
+    "built": 1989,
+    "n": 2,
+    "last": 12300,
+    "last_date": "2026-12-14",
+    "last_floor": "4",
+    "last_area": 71.44,
+    "median": 12300
+   },
+   {
+    "apt": "경원",
+    "umd": "가양동",
+    "built": 1989,
+    "n": 1,
+    "last": 13000,
+    "last_date": "2026-10-08",
+    "last_floor": "3",
+    "last_area": 80.99,
+    "median": 13000
+   },
+   {
+    "apt": "평화",
+    "umd": "자양동",
+    "built": 1989,
+    "n": 2,
+    "last": 10250,
+    "last_date": "2026-09-08",
+    "last_floor": "3",
+    "last_area": 69.51,
+    "median": 20000
+   },
+   {
+    "apt": "용운주공2단지",
+    "umd": "용운동",
+    "built": 1987,
+    "n": 5,
+    "last": 6750,
+    "last_date": "2026-12-03",
+    "last_floor": "10",
+    "last_area": 32.39,
+    "median": 9300
+   },
+   {
+    "apt": "한성잉꼬",
+    "umd": "가양동",
+    "built": 1987,
+    "n": 1,
+    "last": 4700,
+    "last_date": "2026-10-14",
+    "last_floor": "1",
+    "last_area": 36.81,
+    "median": 4700
+   },
+   {
+    "apt": "한밭빌라",
+    "umd": "가양동",
+    "built": 1986,
+    "n": 1,
+    "last": 6700,
+    "last_date": "2026-12-12",
+    "last_floor": "3",
+    "last_area": 81.18,
+    "median": 6700
+   }
+  ],
+  "near_count": 147
+ }
+}

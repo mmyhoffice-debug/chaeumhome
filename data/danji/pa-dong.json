@@ -1,0 +1,385 @@
+{
+ "coord_ok": false,
+ "slug": "pa-dong",
+ "name": "대구 수성구 파동",
+ "updated": "2026-12-21 06:06 UTC",
+ "lat": null,
+ "lon": null,
+ "trades": {
+  "area_rng": [
+   80,
+   210
+  ],
+  "count_all": 962,
+  "new84_count": 682,
+  "new84_median": 60000,
+  "new84_recent": [
+   {
+    "apt": "시지동서타운",
+    "umd": "신매동",
+    "area": 134.79,
+    "floor": "10",
+    "price": 32000,
+    "built": 1995,
+    "date": "2026-12-17"
+   },
+   {
+    "apt": "신세계타운",
+    "umd": "수성동1가",
+    "area": 116.91,
+    "floor": "14",
+    "price": 49800,
+    "built": 1989,
+    "date": "2026-12-16"
+   },
+   {
+    "apt": "수성동일하이빌레이크시티",
+    "umd": "상동",
+    "area": 84.9967,
+    "floor": "7",
+    "price": 57700,
+    "built": 2009,
+    "date": "2026-12-15"
+   },
+   {
+    "apt": "시지반도유보라",
+    "umd": "신매동",
+    "area": 84.9806,
+    "floor": "12",
+    "price": 48000,
+    "built": 2012,
+    "date": "2026-12-14"
+   },
+   {
+    "apt": "사월보성",
+    "umd": "사월동",
+    "area": 84.99,
+    "floor": "5",
+    "price": 26500,
+    "built": 1996,
+    "date": "2026-12-14"
+   },
+   {
+    "apt": "수성효성해링턴플레이스",
+    "umd": "중동",
+    "area": 84.9971,
+    "floor": "8",
+    "price": 63000,
+    "built": 2020,
+    "date": "2026-12-14"
+   }
+  ],
+  "months": 4,
+  "near": [
+   {
+    "apt": "수성더팰리스푸르지오더샵",
+    "umd": "파동",
+    "built": 2025,
+    "n": 3,
+    "last": 57500,
+    "last_date": "2026-11-20",
+    "last_floor": "21",
+    "last_area": 84.9516,
+    "median": 55000
+   },
+   {
+    "apt": "더샵수성라크에르",
+    "umd": "지산동",
+    "built": 2024,
+    "n": 3,
+    "last": 98500,
+    "last_date": "2026-12-08",
+    "last_floor": "19",
+    "last_area": 113.995,
+    "median": 98500
+   },
+   {
+    "apt": "호반써밋수성",
+    "umd": "두산동",
+    "built": 2024,
+    "n": 3,
+    "last": 72000,
+    "last_date": "2026-11-27",
+    "last_floor": "29",
+    "last_area": 84.0347,
+    "median": 73000
+   },
+   {
+    "apt": "수성해모로하이엔",
+    "umd": "파동",
+    "built": 2024,
+    "n": 1,
+    "last": 41500,
+    "last_date": "2026-10-21",
+    "last_floor": "14",
+    "last_area": 84.8387,
+    "median": 41500
+   },
+   {
+    "apt": "수성레이크푸르지오",
+    "umd": "두산동",
+    "built": 2022,
+    "n": 5,
+    "last": 76000,
+    "last_date": "2026-11-14",
+    "last_floor": "24",
+    "last_area": 84.9717,
+    "median": 76000
+   },
+   {
+    "apt": "드림팰리스101동",
+    "umd": "파동",
+    "built": 2015,
+    "n": 1,
+    "last": 22500,
+    "last_date": "2026-10-17",
+    "last_floor": "4",
+    "last_area": 84.6953,
+    "median": 22500
+   },
+   {
+    "apt": "수성못코오롱하늘채",
+    "umd": "파동",
+    "built": 2013,
+    "n": 5,
+    "last": 34500,
+    "last_date": "2026-11-15",
+    "last_floor": "4",
+    "last_area": 84.952,
+    "median": 37000
+   },
+   {
+    "apt": "수성SK리더스뷰",
+    "umd": "두산동",
+    "built": 2010,
+    "n": 4,
+    "last": 164700,
+    "last_date": "2026-10-29",
+    "last_floor": "40",
+    "last_area": 154.7158,
+    "median": 118000
+   },
+   {
+    "apt": "수성동일하이빌레이크시티",
+    "umd": "상동",
+    "built": 2009,
+    "n": 13,
+    "last": 57700,
+    "last_date": "2026-12-15",
+    "last_floor": "7",
+    "last_area": 84.9967,
+    "median": 65000
+   },
+   {
+    "apt": "수성화성파크드림",
+    "umd": "두산동",
+    "built": 2009,
+    "n": 1,
+    "last": 42500,
+    "last_date": "2026-10-24",
+    "last_floor": "15",
+    "last_area": 84.8227,
+    "median": 42500
+   },
+   {
+    "apt": "대우트럼프월드수성",
+    "umd": "두산동",
+    "built": 2007,
+    "n": 11,
+    "last": 95500,
+    "last_date": "2026-11-26",
+    "last_floor": "36",
+    "last_area": 125.0,
+    "median": 71000
+   },
+   {
+    "apt": "지산화성파크드림",
+    "umd": "지산동",
+    "built": 2006,
+    "n": 3,
+    "last": 30500,
+    "last_date": "2026-10-21",
+    "last_floor": "12",
+    "last_area": 84.9807,
+    "median": 30000
+   },
+   {
+    "apt": "화성파크뷰",
+    "umd": "파동",
+    "built": 2004,
+    "n": 2,
+    "last": 25500,
+    "last_date": "2026-10-20",
+    "last_floor": "5",
+    "last_area": 84.9848,
+    "median": 26800
+   },
+   {
+    "apt": "동서무학",
+    "umd": "지산동",
+    "built": 1994,
+    "n": 3,
+    "last": 25000,
+    "last_date": "2026-12-05",
+    "last_floor": "1",
+    "last_area": 131.27,
+    "median": 20000
+   },
+   {
+    "apt": "협화맨션",
+    "umd": "지산동",
+    "built": 1991,
+    "n": 3,
+    "last": 22800,
+    "last_date": "2026-12-07",
+    "last_floor": "12",
+    "last_area": 84.76,
+    "median": 22000
+   },
+   {
+    "apt": "보성맨션",
+    "umd": "지산동",
+    "built": 1991,
+    "n": 3,
+    "last": 22000,
+    "last_date": "2026-12-01",
+    "last_floor": "4",
+    "last_area": 84.99,
+    "median": 24000
+   },
+   {
+    "apt": "우방타운",
+    "umd": "지산동",
+    "built": 1991,
+    "n": 6,
+    "last": 29500,
+    "last_date": "2026-11-25",
+    "last_floor": "9",
+    "last_area": 120.24,
+    "median": 29500
+   },
+   {
+    "apt": "화성맨션",
+    "umd": "지산동",
+    "built": 1991,
+    "n": 2,
+    "last": 29300,
+    "last_date": "2026-11-21",
+    "last_floor": "11",
+    "last_area": 84.97,
+    "median": 29300
+   },
+   {
+    "apt": "현대맨션",
+    "umd": "지산동",
+    "built": 1991,
+    "n": 3,
+    "last": 21200,
+    "last_date": "2026-11-16",
+    "last_floor": "3",
+    "last_area": 84.87,
+    "median": 21700
+   },
+   {
+    "apt": "청구타운",
+    "umd": "지산동",
+    "built": 1991,
+    "n": 5,
+    "last": 26500,
+    "last_date": "2026-11-15",
+    "last_floor": "9",
+    "last_area": 84.9,
+    "median": 24800
+   },
+   {
+    "apt": "서한청산맨션",
+    "umd": "지산동",
+    "built": 1991,
+    "n": 3,
+    "last": 22500,
+    "last_date": "2026-10-26",
+    "last_floor": "5",
+    "last_area": 84.9,
+    "median": 22500
+   },
+   {
+    "apt": "동서맨션",
+    "umd": "지산동",
+    "built": 1991,
+    "n": 3,
+    "last": 27800,
+    "last_date": "2026-10-23",
+    "last_floor": "9",
+    "last_area": 117.91,
+    "median": 25500
+   },
+   {
+    "apt": "영남맨션",
+    "umd": "지산동",
+    "built": 1991,
+    "n": 1,
+    "last": 24000,
+    "last_date": "2026-10-04",
+    "last_floor": "9",
+    "last_area": 84.9,
+    "median": 24000
+   },
+   {
+    "apt": "청구호반맨션",
+    "umd": "지산동",
+    "built": 1990,
+    "n": 1,
+    "last": 35000,
+    "last_date": "2026-09-19",
+    "last_floor": "12",
+    "last_area": 134.87,
+    "median": 35000
+   },
+   {
+    "apt": "송원맨션",
+    "umd": "파동",
+    "built": 1989,
+    "n": 2,
+    "last": 21600,
+    "last_date": "2026-11-26",
+    "last_floor": "3",
+    "last_area": 84.99,
+    "median": 22000
+   },
+   {
+    "apt": "녹원맨션",
+    "umd": "지산동",
+    "built": 1989,
+    "n": 3,
+    "last": 30000,
+    "last_date": "2026-09-29",
+    "last_floor": "4",
+    "last_area": 84.96,
+    "median": 38000
+   },
+   {
+    "apt": "대자연맨션2차",
+    "umd": "파동",
+    "built": 1988,
+    "n": 1,
+    "last": 15400,
+    "last_date": "2026-10-14",
+    "last_floor": "3",
+    "last_area": 84.925,
+    "median": 15400
+   },
+   {
+    "apt": "대자연맨션1차",
+    "umd": "파동",
+    "built": 1987,
+    "n": 1,
+    "last": 15000,
+    "last_date": "2026-10-27",
+    "last_floor": "1",
+    "last_area": 84.9,
+    "median": 15000
+   }
+  ],
+  "near_count": 95
+ }
+}
