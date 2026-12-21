@@ -89,7 +89,7 @@ def trades(c):
         res=list({tuple(r.items()):r for r in res}.values())
     # 비교용: 2018년 이후 준공 · 전용 80~86㎡
     lo, hi = c.get('area_rng', [80, 86])
-    near = [r for r in res if (c.get('all_years') or r['built'] >= 2018) and lo <= r['area'] <= hi]
+    near = [r for r in res if r['built'] >= 2018 and lo <= r['area'] <= hi]
     near.sort(key=lambda r: r['date'], reverse=True)
     prices = sorted(r['price'] for r in near)
     med = prices[len(prices) // 2] if prices else None
@@ -103,7 +103,7 @@ def trades(c):
             rs.sort(key=lambda r: r['date'], reverse=True); ps = sorted(r['price'] for r in rs)
             rows.append({'apt': apt, 'umd': rs[0]['umd'], 'built': rs[0]['built'], 'n': len(rs), 'last': rs[0]['price'], 'last_date': rs[0]['date'], 'last_floor': rs[0]['floor'], 'last_area': rs[0]['area'], 'median': ps[len(ps) // 2]})
         rows.sort(key=lambda r: -r['built'])
-        out['near'] = rows if c.get('all_years') else rows[:10]; out['near_count'] = len(nb)
+        out['near'] = rows[:10]; out['near_count'] = len(nb)
     return out
 for slug, c in CFG.items():
     print('▶', slug)
