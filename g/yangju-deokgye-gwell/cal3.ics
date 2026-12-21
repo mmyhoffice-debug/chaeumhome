@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//chaeumhome//KR
+BEGIN:VEVENT
+UID:yangju-deokgye-gwell-3@chaeumhome.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:양주 덕계역 지웰 엘리움 당첨자 발표
+DESCRIPTION:1월 6일(수) https://www.chaeumhome.com/g/yangju-deokgye-gwell/
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:양주 덕계역 지웰 엘리움 당첨자 발표
+END:VALARM
+END:VEVENT
+END:VCALENDAR

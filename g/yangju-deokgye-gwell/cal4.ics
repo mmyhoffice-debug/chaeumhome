@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//chaeumhome//KR
+BEGIN:VEVENT
+UID:yangju-deokgye-gwell-4@chaeumhome.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:양주 덕계역 지웰 엘리움 서류 접수
+DESCRIPTION:1월 15일(금)~16일(토) https://www.chaeumhome.com/g/yangju-deokgye-gwell/
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:양주 덕계역 지웰 엘리움 서류 접수
+END:VALARM
+END:VEVENT
+END:VCALENDAR
