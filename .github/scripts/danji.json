@@ -103,5 +103,140 @@
    "41597",
    "41590"
   ]
+ },
+ "pa-dong": {
+  "name": "대구 수성구 파동",
+  "lawd": "27260",
+  "umd_near": [
+   "파동",
+   "지산동",
+   "두산동",
+   "상동"
+  ],
+  "area_rng": [
+   80,
+   210
+  ],
+  "trades_only": true,
+  "all_years": true
+ },
+ "daejeon-youth": {
+  "name": "대전 자양동",
+  "lawd": "30110",
+  "umd_near": [
+   "자양동",
+   "가양동",
+   "용운동",
+   "대동",
+   "신흥동"
+  ],
+  "area_rng": [
+   10,
+   85
+  ],
+  "trades_only": true,
+  "all_years": true
+ },
+ "gumi-songjeong": {
+  "name": "구미송정",
+  "lawd": "47190",
+  "umd_near": [
+   "송정동",
+   "원평동",
+   "형곡동",
+   "광평동"
+  ],
+  "area_rng": [
+   18,
+   85
+  ],
+  "trades_only": true,
+  "all_years": true
+ },
+ "gimcheon-peace": {
+  "name": "김천평화",
+  "lawd": "47150",
+  "umd_near": [
+   "평화동",
+   "부곡동",
+   "남산동",
+   "신음동"
+  ],
+  "area_rng": [
+   18,
+   85
+  ],
+  "trades_only": true,
+  "all_years": true
+ },
+ "gimcheon-samrak": {
+  "name": "김천삼락",
+  "lawd": "47150",
+  "umd_near": [
+   "삼락동",
+   "교동",
+   "부곡동",
+   "신음동"
+  ],
+  "area_rng": [
+   15,
+   85
+  ],
+  "trades_only": true,
+  "all_years": true
+ },
+ "gc2": {
+  "name": "과천주암",
+  "lawd": "41290",
+  "umd_near": [
+   "주암동",
+   "과천동",
+   "별양동",
+   "원문동",
+   "중앙동",
+   "갈현동",
+   "부림동"
+  ],
+  "area_rng": [
+   40,
+   85
+  ],
+  "trades_only": true,
+  "all_years": true
+ },
+ "gg77": {
+  "name": "경기북부",
+  "lawd": "41250",
+  "umd_near": [
+   "보산동",
+   "생연동",
+   "향동동",
+   "식사동",
+   "갈매동",
+   "교문동",
+   "수택동",
+   "진접읍",
+   "덕풍동",
+   "금촌동",
+   "구래동",
+   "운양동",
+   "풍무동"
+  ],
+  "area_rng": [
+   10,
+   60
+  ],
+  "trades_only": true,
+  "all_years": true,
+  "lawds": [
+   "41250",
+   "41281",
+   "41285",
+   "41310",
+   "41360",
+   "41450",
+   "41480",
+   "41570"
+  ]
  }
 }
