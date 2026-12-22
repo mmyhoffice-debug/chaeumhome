@@ -2,7 +2,7 @@
  "coord_ok": false,
  "slug": "daejeon-youth",
  "name": "대전 자양동",
- "updated": "2026-12-21 06:06 UTC",
+ "updated": "2026-12-22 02:44 UTC",
  "lat": null,
  "lon": null,
  "trades": {
@@ -10,63 +10,63 @@
    10,
    85
   ],
-  "count_all": 359,
-  "new84_count": 345,
-  "new84_median": 27800,
+  "count_all": 372,
+  "new84_count": 356,
+  "new84_median": 28000,
   "new84_recent": [
    {
-    "apt": "은어송하늘채리버뷰",
-    "umd": "대성동",
-    "area": 84.9598,
+    "apt": "신동아파밀리에1단지",
+    "umd": "홍도동",
+    "area": 84.8391,
+    "floor": "6",
+    "price": 30500,
+    "built": 2007,
+    "date": "2026-12-20"
+   },
+   {
+    "apt": "신동아파밀리에2단지",
+    "umd": "홍도동",
+    "area": 84.8391,
     "floor": "7",
-    "price": 47000,
-    "built": 2024,
-    "date": "2026-12-18"
+    "price": 28000,
+    "built": 2007,
+    "date": "2026-12-20"
    },
    {
-    "apt": "신흥마을주공",
+    "apt": "신흥SKVIEW",
     "umd": "신흥동",
-    "area": 59.44,
-    "floor": "22",
-    "price": 23000,
-    "built": 2006,
-    "date": "2026-12-17"
+    "area": 59.9649,
+    "floor": "16",
+    "price": 42300,
+    "built": 2022,
+    "date": "2026-12-19"
    },
    {
-    "apt": "대동펜타뷰",
-    "umd": "대동",
-    "area": 59.64,
-    "floor": "12",
-    "price": 30000,
-    "built": 2011,
-    "date": "2026-12-17"
+    "apt": "은어송마을6단지(풍림2차)",
+    "umd": "가오동",
+    "area": 84.49,
+    "floor": "17",
+    "price": 28000,
+    "built": 2007,
+    "date": "2026-12-19"
    },
    {
-    "apt": "대주파크빌",
-    "umd": "가양동",
-    "area": 84.8236,
-    "floor": "9",
-    "price": 29000,
-    "built": 2006,
-    "date": "2026-12-16"
-   },
-   {
-    "apt": "한밭자이",
-    "umd": "삼성동",
-    "area": 59.9929,
-    "floor": "25",
-    "price": 31000,
-    "built": 2006,
-    "date": "2026-12-16"
+    "apt": "신동아",
+    "umd": "용전동",
+    "area": 67.64,
+    "floor": "14",
+    "price": 16500,
+    "built": 1990,
+    "date": "2026-12-18"
    },
    {
     "apt": "스마트뷰",
     "umd": "성남동",
     "area": 84.87,
-    "floor": "18",
-    "price": 39000,
+    "floor": "5",
+    "price": 34200,
     "built": 2011,
-    "date": "2026-12-16"
+    "date": "2026-12-18"
    }
   ],
   "months": 4,
@@ -97,12 +97,12 @@
     "apt": "신흥SKVIEW",
     "umd": "신흥동",
     "built": 2022,
-    "n": 27,
-    "last": 58800,
-    "last_date": "2026-12-10",
-    "last_floor": "8",
-    "last_area": 84.9717,
-    "median": 42000
+    "n": 28,
+    "last": 42300,
+    "last_date": "2026-12-19",
+    "last_floor": "16",
+    "last_area": 59.9649,
+    "median": 42200
    },
    {
     "apt": "e편한세상 대전에코포레",
@@ -152,12 +152,12 @@
     "apt": "대동펜타뷰",
     "umd": "대동",
     "built": 2011,
-    "n": 7,
-    "last": 30000,
+    "n": 9,
+    "last": 37500,
     "last_date": "2026-12-17",
-    "last_floor": "12",
-    "last_area": 59.64,
-    "median": 38000
+    "last_floor": "9",
+    "last_area": 84.88,
+    "median": 37500
    },
    {
     "apt": "아침마을",
@@ -358,6 +358,6 @@
     "median": 6700
    }
   ],
-  "near_count": 147
+  "near_count": 150
  }
 }

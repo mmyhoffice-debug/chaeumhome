@@ -2,7 +2,7 @@
  "coord_ok": false,
  "slug": "gc2",
  "name": "과천주암",
- "updated": "2026-12-21 06:07 UTC",
+ "updated": "2026-12-22 02:44 UTC",
  "lat": null,
  "lon": null,
  "trades": {
@@ -10,10 +10,19 @@
    40,
    85
   ],
-  "count_all": 61,
-  "new84_count": 50,
+  "count_all": 36,
+  "new84_count": 29,
   "new84_median": 215000,
   "new84_recent": [
+   {
+    "apt": "과천위버필드",
+    "umd": "원문동",
+    "area": 84.57,
+    "floor": "9",
+    "price": 236000,
+    "built": 2021,
+    "date": "2026-12-17"
+   },
    {
     "apt": "과천자이",
     "umd": "별양동",
@@ -58,15 +67,6 @@
     "price": 219000,
     "built": 2008,
     "date": "2026-11-14"
-   },
-   {
-    "apt": "과천위버필드",
-    "umd": "원문동",
-    "area": 84.98,
-    "floor": "11",
-    "price": 252000,
-    "built": 2021,
-    "date": "2026-11-11"
    }
   ],
   "months": 4,
@@ -86,21 +86,21 @@
     "apt": "과천자이",
     "umd": "별양동",
     "built": 2022,
-    "n": 7,
+    "n": 4,
     "last": 248000,
     "last_date": "2026-11-29",
     "last_floor": "8",
     "last_area": 84.93,
-    "median": 245000
+    "median": 248000
    },
    {
     "apt": "과천푸르지오벨라르테",
     "umd": "갈현동",
     "built": 2022,
-    "n": 3,
+    "n": 1,
     "last": 190000,
-    "last_date": "2026-10-30",
-    "last_floor": "6",
+    "last_date": "2026-09-02",
+    "last_floor": "14",
     "last_area": 84.9763,
     "median": 190000
    },
@@ -108,12 +108,12 @@
     "apt": "과천위버필드",
     "umd": "원문동",
     "built": 2021,
-    "n": 5,
-    "last": 252000,
-    "last_date": "2026-11-11",
-    "last_floor": "11",
-    "last_area": 84.98,
-    "median": 215000
+    "n": 4,
+    "last": 236000,
+    "last_date": "2026-12-17",
+    "last_floor": "9",
+    "last_area": 84.57,
+    "median": 240000
    },
    {
     "apt": "과천푸르지오라비엔오",
@@ -130,34 +130,34 @@
     "apt": "센트럴파크푸르지오써밋",
     "umd": "부림동",
     "built": 2020,
-    "n": 12,
+    "n": 4,
     "last": 245500,
     "last_date": "2026-11-14",
     "last_floor": "3",
     "last_area": 84.99,
-    "median": 245500
+    "median": 247000
    },
    {
     "apt": "과천푸르지오써밋",
     "umd": "중앙동",
     "built": 2020,
-    "n": 3,
+    "n": 2,
     "last": 266000,
     "last_date": "2026-11-11",
     "last_floor": "15",
     "last_area": 84.9836,
-    "median": 266000
+    "median": 273000
    },
    {
     "apt": "래미안슈르",
     "umd": "원문동",
     "built": 2008,
-    "n": 14,
+    "n": 9,
     "last": 228000,
     "last_date": "2026-11-20",
     "last_floor": "18",
     "last_area": 84.961,
-    "median": 189500
+    "median": 188500
    },
    {
     "apt": "래미안에코팰리스",
@@ -169,19 +169,8 @@
     "last_floor": "14",
     "last_area": 84.947,
     "median": 215000
-   },
-   {
-    "apt": "주공8",
-    "umd": "부림동",
-    "built": 1983,
-    "n": 1,
-    "last": 280000,
-    "last_date": "2026-10-28",
-    "last_floor": "11",
-    "last_area": 83.2,
-    "median": 280000
    }
   ],
-  "near_count": 50
+  "near_count": 29
  }
 }
