@@ -40,7 +40,7 @@ for page in range(1, 61):
     rows += it
     if not it or page * 100 >= total: full = True; break
 print('받은 줄', len(rows), '전부 받음' if full else '일부만 받음')
-if not rows: raise SystemExit('마이홈 공고를 하나도 못 받음 — 지난 파일 유지')
+if not rows: print('마이홈을 못 받음 — 지난 목록 이어 쓰고 SH·GH만 새로 받음')
 G = {}
 for o in rows:
     org = str(o.get('suplyInsttNm') or '')
