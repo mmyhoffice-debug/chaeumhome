@@ -54,12 +54,14 @@ for o in rows:
                          'ann': ymd(o.get('przwnerPresnatnDe')), 'dep': [], 'rent': [], 'addr': o.get('fullAdres') or '', 'name': o.get('hsmpNm') or '',
                          'url': (o.get('url') if pan else '') or o.get('pcUrl') or o.get('url') or '', '_n': 0})
     g['_n'] += 1
+    if o.get('brtcNm') and g['region'] != o['brtcNm']: g['region'] = '전국'   # 여러 시·도에 걸친 공고(전세임대 수시모집 등)는 모든 지역에서 보이게
     if o.get('signguNm') and o['signguNm'] not in g['sgg']: g['sgg'].append(o['signguNm'])
     if num(o.get('rentGtn')): g['dep'].append(num(o['rentGtn']))
     if num(o.get('mtRntchrg')): g['rent'].append(num(o['mtRntchrg']))
 for g in G.values():
     for k in ('dep', 'rent'): g[k] = [min(g[k]), max(g[k])] if g[k] else []
     if g.pop('_n') > 1: g['addr'] = ''; g['name'] = ''
+    if g['region'] == '전국': g['sgg'] = []
 prev = {x['id']: x for x in json.load(open(OUT, encoding='utf-8')).get('items', [])} if os.path.exists(OUT) else {}
 if not full:
     for i, x in prev.items():

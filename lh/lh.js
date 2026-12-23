@@ -17,8 +17,11 @@
   function ended(r){ return r.status==='접수마감' || ymd(r.close)<today(); }
   function pan(u){ var m=String(u||'').match(/panId=([^&]+)/); return m?m[1]:''; }
   function md2(x){ return x?x.slice(5).replace('-','.'):''; }
-  function man(x){ return x>=10000 ? Math.round(x/10000).toLocaleString('ko-KR')+'만 원' : x.toLocaleString('ko-KR')+'원'; }
-  function rng(a){ return !a||!a.length ? '' : a[0]===a[1] ? man(a[0]) : man(a[0])+'~'+man(a[1]); }
+  function won(x){   // 1억 9,960만 · 1,377만 · 10.4만 (단위 '원'은 rng가 붙임)
+    if(x<10000) return x.toLocaleString('ko-KR');
+    if(x<1000000) return (Math.round(x/1000)/10)+'만';
+    var m=Math.round(x/10000), e=Math.floor(m/10000), r=m%10000; return (e?e+'억':'')+(e&&r?' ':'')+(r?r.toLocaleString('ko-KR')+'만':''); }
+  function rng(a){ if(!a||!a.length) return ''; var x=won(a[0]), y=won(a[1]); return (x===y?x:x+'~'+y)+' 원'; }
   function tabOf(t){ return /분양|매각/.test(t)&&!/임대/.test(t) ? '분양' : '임대'; }
   function idOf(x){ return String(x).replace(/[^0-9A-Za-z]/g,''); }
   // 마이홈 공고에서 접수일·보증금·월세·위치를 채운다
@@ -43,7 +46,10 @@
         closed:r.status==='접수마감', pre:/공고중/.test(r.status||''), notice:r.url, sched:[['공고',String(r.posted||'')],['마감',String(r.close||'')]],
         src:'LH 분양임대공고(공공데이터포털) 자동 수집 · '+(r.status||''), copyname:r.title};
       out.push(byPan[r.id]?fill(it,byPan[r.id]):it); });
-    (mh||[]).forEach(function(m){ if(!m.end||seen['l'+m.id]) return; if(m.pan&&(seen['p'+m.pan]||old[m.pan])) return; if(m.pan) seen['p'+m.pan]=1;
+    // 마이홈에 같은 공고가 번호만 다르게 두 번 올라온 것(정정 등)은 나중 것 하나만
+    var last={}; function same(m){ return [m.org,key(m.title),m.region,m.end].join('|'); }
+    (mh||[]).forEach(function(m){ var k=same(m), o=last[k]; if(!o||String(m.posted)+m.id>String(o.posted)+o.id) last[k]=m; });
+    (mh||[]).forEach(function(m){ if(!m.pan||!old[m.pan]){ if(last[same(m)]!==m) return; } if(!m.end||seen['l'+m.id]) return; if(m.pan&&(seen['p'+m.pan]||old[m.pan])) return; if(m.pan) seen['p'+m.pan]=1;
       out.push(fill({id:'mh'+idOf(m.id), tab:tabOf(m.type||''), badge:(m.org+' '+m.type).trim(), name:m.title, region:region(m.region), posted:m.posted, end:m.end,
         notice:m.url||'https://www.myhome.go.kr', src:m.org+' 공고(마이홈포털) 자동 수집', copyname:m.title},m)); });
     return out;
