@@ -1,6 +1,6 @@
-# SH(서울주택도시개발공사)·GH(경기주택도시공사) 임대 공고를 각 공사 공고 게시판에서 직접 읽는다.
-# 두 공사는 마이홈포털에 안 올리는 공고가 많아서 따로 받는다. myhome.py가 불러 쓰고, 같은 공고가 마이홈에 있으면 마이홈 것을 쓴다.
-import datetime, html, re, time, urllib.request
+# SH·GH와 각 지방공사의 임대 공고를 공사 공고 게시판에서 직접 읽는다.
+# 공사들은 마이홈포털에 안 올리는 공고가 많아서 따로 받는다. myhome.py가 불러 쓰고, 같은 공고가 마이홈에 있으면 마이홈 것을 쓴다.
+import datetime, html, re, time, urllib.parse, urllib.request
 SH = 'https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/'
 GH = 'https://apply.gh.or.kr/sb/sr/sr7150/selectPbancRentHouseList.do'
 
@@ -30,7 +30,7 @@ def item(i, title, typ, org, region, sgg, posted, start, end, url, nodate=False)
 def period(t, posted):
     """본문에서 접수 기간. 확실하지 않으면 ('','')"""
     best = []
-    for m in re.finditer(r'(?:접수|신청|청약)[^~]{0,40}?(20\d\d)\s*[.년]\s*(\d{1,2})\s*[.월]\s*(\d{1,2})[^~0-9]{0,12}(?:\d{1,2}\s*[:시]\s*\d{0,2}[^~0-9]{0,6})?~\s*(?:(20\d\d)\s*[.년]\s*)?(\d{1,2})\s*[.월]\s*(\d{1,2})', t):
+    for m in re.finditer(r'(?:접수|신청|청약|모집 ?기간)[^~]{0,40}?(20\d\d)\s*[.년]\s*(\d{1,2})\s*[.월]\s*(\d{1,2})[^~0-9]{0,12}(?:\d{1,2}\s*[:시]\s*\d{0,2}[^~0-9]{0,6})?~\s*(?:(20\d\d)\s*[.년]\s*)?(\d{1,2})\s*[.월]\s*(\d{1,2})', t):
         if re.search('서류|발표|계약|열람', t[max(0, m.start() - 12):m.start(1)]): continue
         y, a, b, y2, c, d = m.groups()
         s, e = iso(y, a, b), iso(y2 or y, c, d)
@@ -89,4 +89,40 @@ def gh(known):
             out.append(item('gh' + m.group(1), title, typ, 'GH', '경기도', [c.group(1)] if c else [], ds[0], '', ds[1], GH))
         if page == 1 and not rows: raise RuntimeError('GH 게시판 모양이 바뀜')
         if not fresh or not live: break
+    return out
+
+
+# 모양이 비슷한 공사 게시판: (기관, 시·도, 목록 주소({p}=쪽), 상세 링크 안의 글번호, 임대 전용 게시판인가)
+BOARDS = {
+    'dudc': ('대구도시개발공사', '대구광역시', 'https://www.dudc.or.kr/ko/page.do?mnu_uid=101&appId=sale&pageNo={p}', r'board_idx=(\d+)', False),
+    'dcco': ('대전도시공사', '대전광역시', 'https://www.dcco.kr/web/board/list.do?mId=43&page={p}', r'brdIdx=(\d+)', True),
+    'umca': ('울산도시공사', '울산광역시', 'https://www.umca.co.kr/umca/bbs/list.do?bbsId=BBS_0000000000000004&mId=001001004000000000&pageIndex={p}', r'dataId=(\d+)', True),
+    'cbdc': ('충북개발공사', '충청북도', 'https://www.cbdc.co.kr/zboard/list.do?lmCode=BBSMSTR_000000000028&pageIndex={p}', r'pd_pkid=(\d+)', False),
+    'gdco': ('강원개발공사', '강원특별자치도', 'https://www.gdco.co.kr/customer/notice_list.php?strBoardID=NOTI&page={p}', r'intSeq=(\d+)', False),
+}
+SKIP = '발표|경쟁률|결과|당첨|선정|상가|취소|순번|돌보미|채용|직원|위탁|용지|평가위원|모니터|수행기관|대행|완료|종료|매입 ?공고|감독|협약'
+
+
+def board(nm, known):
+    org, region, url, idre, only = BOARDS[nm]
+    today = datetime.date.today(); since = (today - datetime.timedelta(days=60)).isoformat(); out, seen = [], set()
+    for page in range(1, 7):
+        u = url.format(p=page); h = get(u); rows = fresh = 0; new = False
+        for tr in re.findall(r'(?is)<tr[^>]*>(.*?)</tr>', h):
+            a = re.search(r'(?is)<a[^>]*href=["\']([^"\']*' + idre + r'[^"\']*)["\'][^>]*>(.*?)</a>', tr); dt = re.search(r'20\d\d[-.]\d\d[-.]\d\d', text(tr))
+            if not (a and dt): continue
+            rows += 1; no = a.group(2); posted = dt.group(0).replace('.', '-')
+            if no in seen: continue
+            seen.add(no); fresh += 1; new = new or posted >= since
+            title = re.sub(r'^(\[(모집공고|주택임대|공고결과)\]\s*)+', '', text(a.group(3))); row = text(tr)
+            if posted < since or '모집' not in title or re.search(SKIP, title) or '모집종료' in row or '[공고결과]' in row: continue
+            if not only and not re.search('임대|주택|아파트', title): continue
+            i = nm + no
+            if i in known and not known[i].get('nodate') and known[i]['end'] < today.isoformat(): out.append(known[i]); continue
+            link = urllib.parse.urljoin(u, html.unescape(a.group(1)))
+            s, e = period(text(get(link)), posted); nd = not e
+            if nd: e = (datetime.date.fromisoformat(posted) + datetime.timedelta(days=21)).isoformat()
+            out.append(item(i, title, kind(title), org, region, [], posted, s, e, link, nd))
+        if page == 1 and not rows: raise RuntimeError(org + ' 게시판 모양이 바뀜')
+        if not fresh or not new: break
     return out
