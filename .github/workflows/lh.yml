@@ -1,4 +1,4 @@
-name: LH 공고 수집(전국)
+name: 공공임대 공고 수집(전국 LH + 지방공사)
 on:
   schedule:
     - cron: '13 21,0,3,6,9,12 * * *'   # 06:13 · 09:13 · 12:13 · 15:13 · 18:13 · 21:13 KST (GitHub 예약은 늦거나 빠질 때가 있어 여섯 번으로 늘림, 12/23)
@@ -10,7 +10,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 .github/scripts/lh.py
+      - id: lh
+        continue-on-error: true
+        run: python3 .github/scripts/lh.py
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+      - id: myhome
+        continue-on-error: true
+        run: python3 .github/scripts/myhome.py
         env:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
       - run: |
@@ -19,3 +26,5 @@ jobs:
             git config user.email "chaeumhome-bot@users.noreply.github.com"
             git add data && git commit -m "LH 공고 자동 수집" && git pull --rebase origin main && git push
           fi
+      - if: steps.lh.outcome == 'failure' || steps.myhome.outcome == 'failure'   # 저장은 하되 실패로 표시 → GitHub가 메일로 알림
+        run: exit 1
