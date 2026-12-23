@@ -3,6 +3,7 @@
 import json, os, re, sys, time, urllib.request, urllib.parse, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import agencies
+from concurrent.futures import ThreadPoolExecutor
 KEY = os.environ.get('DATA_GO_KR_KEY', '')
 sk = KEY if '%' in KEY else urllib.parse.quote(KEY, safe='')
 OUT = 'data/myhome/all.json'
@@ -40,7 +41,7 @@ for page in range(1, 61):
     rows += it
     if not it or page * 100 >= total: full = True; break
 print('받은 줄', len(rows), '전부 받음' if full else '일부만 받음')
-if not rows: print('마이홈을 못 받음 — 지난 목록 이어 쓰고 SH·GH만 새로 받음')
+if not rows: print('마이홈을 못 받음 — 지난 목록 이어 쓰고 공사 게시판만 새로 받음')
 G = {}
 for o in rows:
     org = str(o.get('suplyInsttNm') or '')
@@ -62,27 +63,38 @@ for g in G.values():
     for k in ('dep', 'rent'): g[k] = [min(g[k]), max(g[k])] if g[k] else []
     if g.pop('_n') > 1: g['addr'] = ''; g['name'] = ''
     if g['region'] == '전국': g['sgg'] = []
-prev = {x['id']: x for x in json.load(open(OUT, encoding='utf-8')).get('items', [])} if os.path.exists(OUT) else {}
+old = json.load(open(OUT, encoding='utf-8')) if os.path.exists(OUT) else {}
+prev = {x['id']: x for x in old.get('items', [])}
 if not full:
     for i, x in prev.items():
-        if i not in G and x['end'] >= keep_from and not re.match('sh|gh', i): G[i] = x
+        if i not in G and x['end'] >= keep_from and not re.match('(?:' + '|'.join(agencies.ALL) + r')\d', i): G[i] = x
 
 
 def norm(t): return re.sub(r'\[[^\]]*\]|\([^)]*\)|\s|예비|입주자|모집|공고|및', '', t)
 
 
-bad = []
-for nm, fn, org in (('sh', agencies.sh, '서울'), ('gh', agencies.gh, '경기')):
-    try: got = fn(prev); print(nm.upper(), len(got))
-    except Exception as e:
-        bad.append(nm.upper()); print(nm.upper(), '못 받음, 지난 목록 이어 씀', str(e)[:200]); got = [x for i, x in prev.items() if i.startswith(nm)]
+def read(nm):
+    try: return agencies.ALL[nm][0](prev), ''
+    except Exception as e: return [x for i, x in prev.items() if re.match(nm + r'\d', i)], str(e)[:200]
+
+
+# 기관마다 마지막으로 잘 받은 때(ok)를 남긴다. 잠깐 못 받은 건 지난 목록으로 넘기고, 24시간 넘게 못 받으면 실행을 실패로 표시한다
+now = datetime.datetime.now(datetime.timezone.utc); stamp = lambda d: d.strftime('%Y-%m-%d %H:%M')
+ok, bad = dict(old.get('ok') or {}), []
+with ThreadPoolExecutor(5) as ex: done = dict(zip(agencies.ALL, ex.map(read, agencies.ALL)))
+for nm, (got, err) in done.items():
+    org = agencies.ALL[nm][1]
+    if err:
+        print(nm.upper(), '못 받음, 지난 목록 이어 씀:', err)
+        if ok.setdefault(nm, stamp(now)) < stamp(now - datetime.timedelta(hours=24)): bad.append(nm.upper())
+    else: ok[nm] = stamp(now); print(nm.upper(), len(got))
     mine = [norm(x['title']) for x in G.values() if org in x['org']]
     for x in got:
         n = norm(x['title'])
         if x['end'] >= keep_from and not (n and any(n == k for k in mine)): G[x['id']] = x
 res = sorted(G.values(), key=lambda x: (x['end'], x['id']))
 os.makedirs('data/myhome', exist_ok=True)
-json.dump({'updated': datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'), 'complete': full, 'items': res}, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+json.dump({'updated': datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'), 'complete': full, 'ok': ok, 'items': res}, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 op = [x for x in res if x['end'] >= today.isoformat()]
 cnt = {}
 for x in op: cnt[x['org']] = cnt.get(x['org'], 0) + 1
