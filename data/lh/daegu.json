@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-23 02:38 UTC",
+ "updated": "2026-12-23 09:06 UTC",
  "items": [
-  {
-   "title": "[토지리턴제] 대구연호 자족시설용지(자2-1~2) 일괄공급 공고",
-   "type": "토지",
-   "region": "대구광역시",
-   "status": "접수중",
-   "posted": "2026.12.09",
-   "close": "2026.12.23",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008238&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
-   "id": "BN-0008238"
-  },
   {
    "title": "[잔금집중형·토지리턴제] 경산하양 근린생활 및 상업시설용지 공급공고",
    "type": "토지",
@@ -202,16 +192,6 @@
    "id": "BN-0008159"
   },
   {
-   "title": "칠곡왜관4 국민임대아파트 예비입주자 모집 (39형, 46형)",
-   "type": "국민임대",
-   "region": "경상북도",
-   "status": "접수마감",
-   "posted": "2026.11.16",
-   "close": "2026.11.27",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021087&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "id": "2015122300021087"
-  },
-  {
    "title": "구미도량2지구3단지 국민임대주택 예비입주자 모집(36,45형)",
    "type": "국민임대",
    "region": "경상북도",
@@ -220,6 +200,16 @@
    "close": "2026.11.27",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021065&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
    "id": "2015122300021065"
+  },
+  {
+   "title": "칠곡왜관4 국민임대아파트 예비입주자 모집 (39형, 46형)",
+   "type": "국민임대",
+   "region": "경상북도",
+   "status": "접수마감",
+   "posted": "2026.11.16",
+   "close": "2026.11.27",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021087&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+   "id": "2015122300021087"
   },
   {
    "title": "대구안심3 임대상가 입점자 모집공고",
@@ -360,6 +350,16 @@
    "close": "2026.12.22",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021164&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
    "id": "2015122300021164"
+  },
+  {
+   "title": "[토지리턴제] 대구연호 자족시설용지(자2-1~2) 일괄공급 공고",
+   "type": "토지",
+   "region": "대구광역시",
+   "status": "접수마감",
+   "posted": "2026.12.09",
+   "close": "2026.12.23",
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008238&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062",
+   "id": "BN-0008238"
   },
   {
    "title": "경산대임 이주자택지(점포겸용 단독주택용지) 최종(2차)공급 공고",
