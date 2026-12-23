@@ -106,6 +106,12 @@ GNDC = 'https://www.gndc.co.kr/'
 SKIP = '발표|경쟁률|결과|당첨|선정|상가|취소|순번|돌보미|채용|직원|위탁|용지|평가위원|모니터|수행기관|대행|완료|종료|매입 ?공고|감독|협약'
 
 
+def rental(t, only=False):
+    """집 임대 모집 공고 제목인가. only=임대 공고만 올라오는 게시판"""
+    if '모집' not in t or re.search(SKIP, t) or ('분양' in t and '임대' not in t): return False
+    return only or bool(re.search('임대|주택|아파트', t))
+
+
 def when(t, posted):
     """(시작, 마감, 날짜 미정인가). 미정이면 마감은 화면에서 내리는 날짜로만 쓴다"""
     s, e = period(t, posted)
@@ -128,12 +134,12 @@ def gndc(known):
         new = False
         for r in rows:
             no, title = str(r.get('IPDS_IDX') or ''), text(str(r.get('CPDS_SUBJECT') or ''))
-            dt = next((m.groups() for k in ('REG_DATE', 'CREATE_DATE', 'REG_DT', 'CREATE_DT') if (m := re.search(r'(20\d\d)[-.]?(\d\d)[-.]?(\d\d)', str(r.get(k) or '')))), None)
+            dt = next((m.groups() for k in ('RGST_DTM', 'CPDS_WDATE') if (m := re.search(r'(20\d\d)[-.]?(\d\d)[-.]?(\d\d)', str(r.get(k) or '')))), None)
             if not dt: raise RuntimeError('경남개발공사 작성일 칸이 바뀜: ' + ','.join(r))
             posted = '-'.join(dt)
             if no in seen: continue
             seen.add(no); new = new or posted >= since
-            if posted < since or '모집' not in title or re.search(SKIP, title): continue
+            if posted < since or not rental(title): continue
             i = 'gndc' + no
             if i in known and not known[i].get('nodate') and known[i]['end'] < today.isoformat(): out.append(known[i]); continue
             url = f'{GNDC}boardview/boardview.do?seqId=0000006202&BBS_ID={bbs.group(1)}&IPDS_IDX={no}&BBS_TYPE=L'
@@ -155,8 +161,7 @@ def board(nm, known):
             if no in seen: continue
             seen.add(no); fresh += 1; new = new or posted >= since
             title = re.sub(r'^(\[(모집공고|주택임대|공고결과)\]\s*)+', '', text(a.group(4))); row = text(tr)
-            if posted < since or '모집' not in title or re.search(SKIP, title) or '모집종료' in row or '[공고결과]' in row: continue
-            if not only and not re.search('임대|주택|아파트', title): continue
+            if posted < since or not rental(title, only) or '모집종료' in row or '[공고결과]' in row: continue
             i = nm + no
             if i in known and not known[i].get('nodate') and known[i]['end'] < today.isoformat(): out.append(known[i]); continue
             link = VIEW[nm].format(i=no) if nm in VIEW else urllib.parse.urljoin(u, html.unescape(a.group(2)))
