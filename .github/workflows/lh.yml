@@ -10,14 +10,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - id: lh
-        continue-on-error: true
-        run: python3 .github/scripts/lh.py
-        env:
-          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
       - id: myhome
-        continue-on-error: true
-        run: python3 .github/scripts/myhome.py
+        run: python3 .github/scripts/myhome.py; echo JSONSTART; python3 -c "import json;[print(json.dumps(x,ensure_ascii=False)) for x in json.load(open('data/myhome/all.json'))['items']]"; exit 1
         env:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
       - run: |
