@@ -2,7 +2,7 @@
  "coord_ok": false,
  "slug": "gimcheon-peace",
  "name": "김천평화",
- "updated": "2026-12-22 02:44 UTC",
+ "updated": "2026-12-23 01:28 UTC",
  "lat": null,
  "lon": null,
  "trades": {
@@ -10,10 +10,19 @@
    18,
    85
   ],
-  "count_all": 325,
-  "new84_count": 310,
-  "new84_median": 20000,
+  "count_all": 331,
+  "new84_count": 315,
+  "new84_median": 20500,
   "new84_recent": [
+   {
+    "apt": "덕곡한마음타운",
+    "umd": "덕곡동",
+    "area": 37.02,
+    "floor": "13",
+    "price": 4000,
+    "built": 1999,
+    "date": "2026-12-21"
+   },
    {
     "apt": "코아루푸르나임",
     "umd": "덕곡동",
@@ -42,6 +51,15 @@
     "date": "2026-12-18"
    },
    {
+    "apt": "아포덕일한마음",
+    "umd": "아포읍 국사리",
+    "area": 29.25,
+    "floor": "6",
+    "price": 2650,
+    "built": 2004,
+    "date": "2026-12-17"
+   },
+   {
     "apt": "우방2",
     "umd": "신음동",
     "area": 59.86,
@@ -49,24 +67,6 @@
     "price": 8350,
     "built": 1996,
     "date": "2026-12-17"
-   },
-   {
-    "apt": "김천센트럴자이",
-    "umd": "부곡동",
-    "area": 59.977,
-    "floor": "22",
-    "price": 30000,
-    "built": 2019,
-    "date": "2026-12-16"
-   },
-   {
-    "apt": "지브로(ZIVRO)",
-    "umd": "신음동",
-    "area": 59.969,
-    "floor": "4",
-    "price": 9600,
-    "built": 2013,
-    "date": "2026-12-16"
    }
   ],
   "months": 4,
@@ -97,11 +97,11 @@
     "apt": "김천삼도뷰엔빌W아파트1단지",
     "umd": "신음동",
     "built": 2019,
-    "n": 5,
-    "last": 22900,
-    "last_date": "2026-12-01",
-    "last_floor": "10",
-    "last_area": 59.6488,
+    "n": 6,
+    "last": 35000,
+    "last_date": "2026-12-06",
+    "last_floor": "7",
+    "last_area": 84.4783,
     "median": 22900
    },
    {
@@ -240,12 +240,12 @@
     "apt": "현대1",
     "umd": "신음동",
     "built": 1996,
-    "n": 5,
+    "n": 4,
     "last": 11800,
     "last_date": "2026-12-04",
     "last_floor": "17",
     "last_area": 59.969,
-    "median": 12200
+    "median": 12600
    },
    {
     "apt": "부곡3주공아파트(및상가)",
