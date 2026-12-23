@@ -1,7 +1,7 @@
-name: LH 공고 수집(대구)
+name: LH 공고 수집(전국)
 on:
   schedule:
-    - cron: '23 22,3,8 * * *'   # 07:23 · 12:23 · 17:23 KST
+    - cron: '13 21,0,3,6,9,12 * * *'   # 06:13 · 09:13 · 12:13 · 15:13 · 18:13 · 21:13 KST (GitHub 예약은 늦거나 빠질 때가 있어 여섯 번으로 늘림, 12/23)
   workflow_dispatch:
 permissions:
   contents: write

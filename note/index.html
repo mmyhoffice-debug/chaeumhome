@@ -239,6 +239,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 </div>
 <div class="toast" id="toast" hidden></div>
 
+<script src="/lh/lh.js"></script>
 <script>
 // ── 데이터: Claude가 매일 시트('아침 부동산 데이터')에서 옮겨 넣는다. 범위: 전국 + LH(대표 결정 11/23). 날짜는 한국시간.
 var UPDATED = '2026-11-26T12:50:00+09:00';
@@ -344,7 +345,7 @@ function status(it,today){
   var s = it.start ? d(it.start) : null;
   if (s && today<s){ var n=diff(today,s); return {open:false,key:it.start,label: n===0?'오늘 접수 시작':'접수 D-'+n,hot:n<=1,what:'접수 시작'}; }
   var left=diff(today,e);
-  return {open:true,key:it.end,label: it.stLabel||(left===0?'오늘 마감':'접수 중 · 마감 D-'+left),hot:left<=1,what:'마감', far:left>60};
+  return {open:true,key:it.end,label: it.stLabel||(left===0?'오늘 마감':(it.pre?'공고 중':'접수 중')+' · 마감 D-'+left),hot:left<=1,what:'마감', far:left>60};
 }
 function isNew(it,today){ return it.posted && diff(d(it.posted),today)<=3; }
 function q(it){ if(it.mapq) return it.mapq; if(it.addr) return it.addr.replace(/\(.*?\)/g,'').replace(/\s*일원.*$/,'').replace(/,.*$/,'').trim(); return ''; }
@@ -832,20 +833,18 @@ try{fetch('/videos.json',{cache:'no-store'}).then(function(r){return r.ok?r.json
 (function(){ var h=decodeURIComponent((location.hash||'').slice(1)); if(!h) return; var it=byId(h); if(!it) return;
   tab='전체'; region='전국'; render(); var el=document.getElementById(h); if(el){ el.scrollIntoView({block:'start'}); el.classList.add('flash'); setTimeout(function(){el.classList.remove('flash');},2600); } })();
 document.addEventListener('click',function(e){ var b=e.target.closest&&e.target.closest('[data-lhk]'); if(!b) return; lhk=b.getAttribute('data-lhk'); store('note.lhk',lhk); render(); });
-// 2) LH 공고 자동 수집분 합치기 (GitHub Actions가 하루 3번 /data/lh/all.json 갱신)
+// 2) LH 공고 자동 수집분 합치기 (GitHub Actions가 하루 여러 번 /data/lh/all.json 갱신 · 지역 이름과 정정공고 정리는 /lh/lh.js)
 (function(){
-  var RM={'서울특별시':'서울','부산광역시':'부산','대구광역시':'대구','인천광역시':'인천','광주광역시':'광주·전남','대전광역시':'대전','울산광역시':'울산','세종특별자치시':'세종','경기도':'경기','강원도':'강원','강원특별자치도':'강원','충청북도':'충북','충청남도':'충남','전라북도':'전북','전북특별자치도':'전북','전라남도':'광주·전남','경상북도':'경북','경상남도':'경남','제주특별자치도':'제주'};
-  function nm(x){ return String(x||'').replace(/\[[^\]]*\]|\([^)]*\)|\s|입주자|모집|공고/g,''); }
-  function ymd(x){ return String(x||'').replace(/\./g,'-').slice(0,10); }
+  function pan(u){ var m=String(u||'').match(/panId=([^&]+)/); return m?m[1]:''; }
+  if(!window.LHD) return;
   fetch('/data/lh/all.json',{cache:'no-store'}).then(function(r){ return r.ok?r.json():null; }).then(function(j){ if(!j) return;
-    var have=ITEMS.filter(function(it){ return !it.fb; }).map(function(it){ return nm(it.name); }), add=0;
-    (j.items||[]).forEach(function(r){ var ty=r.type||''; if(/토지|상가/.test(ty)) return; if(!r.close) return;
-      var n=nm(r.title); if(!n) return; for(var i=0;i<have.length;i++){ if(have[i] && (have[i].indexOf(n.slice(0,10))>=0 || n.indexOf(have[i].slice(0,10))>=0)) return; }
-      var reg=RM[r.region]||r.region||'전국';
-      ITEMS.push({id:'lh'+String(r.id||n).replace(/[^0-9A-Za-z]/g,''), tab:(/분양|매각/.test(ty+r.title)&&!/임대/.test(ty))?'분양':'임대', badge:'LH '+ty, name:r.title, region:reg,
-        posted:ymd(r.posted), end:ymd(r.close), notice:r.url, sched:[['공고',String(r.posted||'')],['마감',String(r.close||'')]],
+    // 같은 공고 판단은 LH 공고번호로만 한다. (12/23: 이름 앞 10글자로 비교하던 때 '청년 매입임대' 새 공고가 옛 공고와 같다고 빠졌음)
+    var have={}, add=0; ITEMS.forEach(function(it){ if(/^l/.test(it.id)){ var p=pan(it.notice); if(p) have[p]=1; } });
+    LHD.clean(j.items).forEach(function(r){ var ty=r.type||''; if(!r.id||have[r.id]) return; have[r.id]=1;
+      ITEMS.push({id:'lh'+String(r.id).replace(/[^0-9A-Za-z]/g,''), tab:(/분양|매각/.test(ty+r.title)&&!/임대/.test(ty))?'분양':'임대', badge:'LH '+ty, name:r.title, region:LHD.region(r.region),
+        posted:LHD.ymd(r.posted), end:LHD.ymd(r.close), closed:r.status==='접수마감', pre:/공고중/.test(r.status||''), notice:r.url, sched:[['공고',String(r.posted||'')],['마감',String(r.close||'')]],
         src:'LH 분양임대공고(공공데이터포털) 자동 수집 · '+(r.status||''), copyname:r.title});
-      have.push(n); add++; });
+      add++; });
     if(add){ var up=new Date(j.updated.replace(' UTC','Z').replace(' ','T')); if(up>new Date(UPDATED)){ UPDATED=up.toISOString(); document.getElementById('upd').textContent='업데이트 '+up.toLocaleString('ko-KR',{timeZone:'Asia/Seoul',month:'numeric',day:'numeric',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}); }
       updNew(); render(); }
   }).catch(function(){});
@@ -857,7 +856,7 @@ document.addEventListener('click',function(e){ var b=e.target.closest&&e.target.
   function nm(x){ return String(x||'').replace(/\[[^\]]*\]|\([^)]*\)|\s|입주자|모집|공고/g,''); }
   function md2(x){ return x?x.slice(5).replace('-','.'):''; }
   fetch('/data/applyhome/all.json',{cache:'no-store'}).then(function(r){ return r.ok?r.json():null; }).then(function(j){ if(!j) return;
-    var have=ITEMS.filter(function(it){ return !it.fb; }).map(function(it){ return nm(it.name); }), ids={}, add=0; ITEMS.forEach(function(it){ ids[it.id]=1; });
+    var td=kstToday(), have=ITEMS.filter(function(it){ return !it.fb && !status(it,td).past; }).map(function(it){ return nm(it.name); }), ids={}, add=0; ITEMS.forEach(function(it){ ids[it.id]=1; });
     (j.items||[]).forEach(function(r){ if(!r.end||ids[r.id]) return; var n=nm(r.name); if(!n) return;
       for(var i=0;i<have.length;i++){ if(have[i] && (have[i].indexOf(n.slice(0,10))>=0 || n.indexOf(have[i].slice(0,10))>=0)) return; }
       var rm=r.kind==='remndr', sc=[];
@@ -870,7 +869,7 @@ document.addEventListener('click',function(e){ var b=e.target.closest&&e.target.
         addr:r.addr||'', posted:r.posted||'', start:r.start||'', end:r.end, price:r.price||(r.units?r.units+'세대':''), priceNote:r.price?(r.priceNote||''):'',
         sched:sc, meta:((r.price&&r.units)?r.units+'세대':'')+(r.movein?((r.price&&r.units)?' · ':'')+'입주 예정 '+r.movein:''), notice:r.url||'https://www.applyhome.co.kr', home:r.home||'',
         src:'청약홈 분양정보(공공데이터포털) 자동 수집', copyname:r.name});
-      have.push(n); ids[r.id]=1; add++; });
+      if(d(r.end)>=td) have.push(n); ids[r.id]=1; add++; });
     if(add){ var up=new Date(j.updated.replace(' UTC','Z').replace(' ','T')); if(up>new Date(UPDATED)){ UPDATED=up.toISOString(); document.getElementById('upd').textContent='업데이트 '+up.toLocaleString('ko-KR',{timeZone:'Asia/Seoul',month:'numeric',day:'numeric',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}); }
       updNew(); render(); }
   }).catch(function(){});
