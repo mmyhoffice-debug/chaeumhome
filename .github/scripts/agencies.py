@@ -34,6 +34,10 @@ def period(t, posted):
         if re.search('서류|발표|계약|열람', t[max(0, m.start() - 12):m.start(1)]): continue
         y, a, b, y2, c, d = m.groups()
         s, e = iso(y, a, b), iso(y2 or y, c, d)
+        # 순위별로 하루씩 받는 경우(예: 2순위 1.18, 3순위 1.19)까지 마감일에 넣는다
+        rest = re.split('■|서류|발표|계약|경쟁률', t[m.end():m.end() + 500])[0]
+        if e and '순위' in rest:
+            for q in re.finditer(r'(20\d\d)\s*[.년]\s*(\d{1,2})\s*[.월]\s*(\d{1,2})', rest): e = max(e, iso(*q.groups()))
         if s and e and posted <= s <= e and (datetime.date.fromisoformat(e) - datetime.date.fromisoformat(s)).days <= 60: best.append((s, e))
     return (min(x[0] for x in best), max(x[1] for x in best)) if best else ('', '')
 
@@ -58,7 +62,7 @@ def sh(known):
             seen.add(seq); fresh += 1
             if posted < since or not re.search(r'모집', title) or re.search(r'발표|경쟁률|결과|당첨|선정|계약|상가|취소|변경 ?안내|순번|돌보미|채용|직원|위탁|운영기관 모집', title): continue
             i = 'sh' + seq
-            if i in known and not known[i].get('nodate'): out.append(known[i]); continue
+            if i in known and not known[i].get('nodate') and known[i]['end'] < datetime.date.today().isoformat(): out.append(known[i]); continue
             url = f'{SH}view.do?multi_itm_seq=2&seq={seq}'
             s, e = period(text(get(url)), posted); nd = not e
             if nd: e = (datetime.date.fromisoformat(posted) + datetime.timedelta(days=21)).isoformat()   # 화면에서 내리는 날짜로만 씀
