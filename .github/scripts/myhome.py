@@ -22,7 +22,7 @@ def get(page):
     u = f'https://apis.data.go.kr/1613000/HWSPR02/rsdtRcritNtcList?serviceKey={sk}&pageNo={page}&numOfRows=100'
     for tr in range(4):
         try:
-            t = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'chaeumhome-bot'}), timeout=40).read().decode('utf-8', 'replace')
+            t = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'chaeumhome-bot'}), timeout=25).read().decode('utf-8', 'replace')
             j = json.loads(t); j = j.get('response', j); b = j.get('body') or {}
             if str((j.get('header') or {}).get('resultCode', '0')).strip('0'): raise ValueError(str(j.get('header')))
             it = b.get('item') or b.get('items') or []

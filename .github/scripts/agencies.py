@@ -56,7 +56,7 @@ def sh(known):
             rows += 1; seq, posted, title = m.group(1), dt.group(0), re.sub(r'\s*NEW\s*$|^NEW\s+', '', text(a.group(1))); oldest = min(oldest, posted)
             if seq in seen: continue
             seen.add(seq); fresh += 1
-            if posted < since or not re.search(r'모집', title) or re.search(r'발표|경쟁률|결과|당첨|선정|계약|상가|취소|변경 ?안내|순번', title): continue
+            if posted < since or not re.search(r'모집', title) or re.search(r'발표|경쟁률|결과|당첨|선정|계약|상가|취소|변경 ?안내|순번|돌보미|채용|직원|위탁|운영기관 모집', title): continue
             i = 'sh' + seq
             if i in known and not known[i].get('nodate'): out.append(known[i]); continue
             url = f'{SH}view.do?multi_itm_seq=2&seq={seq}'
