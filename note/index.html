@@ -309,7 +309,7 @@ var HELP = {
   '예약':'방문·상담 예약을 받는 현장이에요. 예약하기를 누르면 카카오톡 채널로 바로 연결돼요.',
   '전체':'청약·임대·분양을 모두 날짜순으로 보여 드려요.',
   '청약':'청약홈에서 신청하는 아파트예요. 1·2순위, 특별공급, 무순위(남은 집 다시 공급)까지.',
-  '임대':'LH 국민임대·행복주택·매입임대처럼 빌려 사는 집이에요.',
+  '임대':'LH와 지방공사(SH·GH 등)의 국민임대·행복주택·매입임대처럼 빌려 사는 집이에요. 전국 공고가 매일 자동으로 올라와요.',
   '분양':'청약통장 없이 사는 집이에요. 선착순 분양, LH 빈집 매각 등.',
   '찜':'직접 ☆를 누른 공고와 관심 지역 공고가 자동으로 모여요. 이 휴대폰에만 저장돼요.',
   '혜택':'집 구할 때 받을 수 있는 지원(월세·전세대출·이자·보증료·세금)만 모았어요. 대구·경북 지역 혜택은 지역을 고르면 같이 보여요.',
@@ -336,7 +336,7 @@ function md(s){ var x=d(s); return (x.getMonth()+1)+'월 '+x.getDate()+'일 ('+W
 function inRegion(it){
   if (region==='전국') return true;
   if (region==='대구·경북') return it.region==='대구'||it.region==='경북';
-  return it.region===region;
+  return it.region===region||it.region==='전국';
 }
 function status(it,today){
   if (it.closed) return {past:true};
@@ -827,28 +827,17 @@ function updNew(){ var today=kstToday(), n=0, t=0, w=0; ITEMS.forEach(function(i
   document.getElementById('newbar').innerHTML = watch.length ? '📍 관심 지역 새 공고 '+w+'건 · 전국 이번 주 '+n+'건 <small>모아 보기 ›</small>'
     : (t?'🆕 어제·오늘 새 공고 '+t+'건 · 이번 주 '+n+'건':'🆕 이번 주 새 공고 '+n+'건')+' <small>전국 보기 ›</small>'; }
 updNew();
-try{var _u=new URLSearchParams(location.search);if(_u.get('r')){region=_u.get('r');tab='전체';}if(_u.get('q')){query=_u.get('q').replace(/\s/g,'');tab='전체';var _qi=document.getElementById('q');if(_qi)_qi.value=_u.get('q');}}catch(e){}
+try{var _u=new URLSearchParams(location.search);if(REGIONS.indexOf(_u.get('r'))>=0){region=_u.get('r');tab='전체';}if(_u.get('t')&&HELP[_u.get('t')]){tab=_u.get('t');}if(_u.get('q')){query=_u.get('q').replace(/\s/g,'');tab='전체';var _qi=document.getElementById('q');if(_qi)_qi.value=_u.get('q');}}catch(e){}
 render();
 try{fetch('/videos.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():{};}).then(function(v){window.VIDS=v||{};render();}).catch(function(){});}catch(e){}
 (function(){ var h=decodeURIComponent((location.hash||'').slice(1)); if(!h) return; var it=byId(h); if(!it) return;
   tab='전체'; region='전국'; render(); var el=document.getElementById(h); if(el){ el.scrollIntoView({block:'start'}); el.classList.add('flash'); setTimeout(function(){el.classList.remove('flash');},2600); } })();
 document.addEventListener('click',function(e){ var b=e.target.closest&&e.target.closest('[data-lhk]'); if(!b) return; lhk=b.getAttribute('data-lhk'); store('note.lhk',lhk); render(); });
-// 2) LH 공고 자동 수집분 합치기 (GitHub Actions가 하루 여러 번 /data/lh/all.json 갱신 · 지역 이름과 정정공고 정리는 /lh/lh.js)
-(function(){
-  function pan(u){ var m=String(u||'').match(/panId=([^&]+)/); return m?m[1]:''; }
-  if(!window.LHD) return;
-  fetch('/data/lh/all.json',{cache:'no-store'}).then(function(r){ return r.ok?r.json():null; }).then(function(j){ if(!j) return;
-    // 같은 공고 판단은 LH 공고번호로만 한다. (12/23: 이름 앞 10글자로 비교하던 때 '청년 매입임대' 새 공고가 옛 공고와 같다고 빠졌음)
-    var have={}, add=0; ITEMS.forEach(function(it){ if(/^l/.test(it.id)){ var p=pan(it.notice); if(p) have[p]=1; } });
-    LHD.clean(j.items).forEach(function(r){ var ty=r.type||''; if(!r.id||have[r.id]) return; have[r.id]=1;
-      ITEMS.push({id:'lh'+String(r.id).replace(/[^0-9A-Za-z]/g,''), tab:(/분양|매각/.test(ty+r.title)&&!/임대/.test(ty))?'분양':'임대', badge:'LH '+ty, name:r.title, region:LHD.region(r.region),
-        posted:LHD.ymd(r.posted), end:LHD.ymd(r.close), closed:r.status==='접수마감', pre:/공고중/.test(r.status||''), notice:r.url, sched:[['공고',String(r.posted||'')],['마감',String(r.close||'')]],
-        src:'LH 분양임대공고(공공데이터포털) 자동 수집 · '+(r.status||''), copyname:r.title});
-      add++; });
-    if(add){ var up=new Date(j.updated.replace(' UTC','Z').replace(' ','T')); if(up>new Date(UPDATED)){ UPDATED=up.toISOString(); document.getElementById('upd').textContent='업데이트 '+up.toLocaleString('ko-KR',{timeZone:'Asia/Seoul',month:'numeric',day:'numeric',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}); }
-      updNew(); render(); }
-  }).catch(function(){});
-})();
+// 2) 공공임대 자동 수집분 합치기: LH + SH·GH·지방공사 (자료는 /data/lh, /data/myhome · 합치는 규칙은 /lh/lh.js 에만 있음)
+if(window.LHD) LHD.load(ITEMS,function(list,up){
+  if(!list.length) return; ITEMS=ITEMS.concat(list);
+  if(up>new Date(UPDATED)){ UPDATED=up.toISOString(); document.getElementById('upd').textContent='업데이트 '+up.toLocaleString('ko-KR',{timeZone:'Asia/Seoul',month:'numeric',day:'numeric',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}); }
+  updNew(); render(); });
 // 3) 청약홈 아파트 청약 자동 수집분 합치기 (12/18 추가 · GitHub Actions가 하루 3번 /data/applyhome/all.json 갱신)
 (function(){
   var SD=[['서울','서울'],['부산','부산'],['대구','대구'],['인천','인천'],['광주','광주·전남'],['대전','대전'],['울산','울산'],['세종','세종'],['경기','경기'],['강원','강원'],['충청북','충북'],['충북','충북'],['충청남','충남'],['충남','충남'],['전라북','전북'],['전북','전북'],['전라남','광주·전남'],['전남','광주·전남'],['경상북','경북'],['경북','경북'],['경상남','경남'],['경남','경남'],['제주','제주']];
