@@ -1,10 +1,11 @@
 {
- "coord_ok": false,
+ "coord_ok": true,
  "slug": "myeongdeok-firstmark",
  "name": "e편한세상 명덕역 퍼스트마크",
- "updated": "2026-12-23 01:27 UTC",
- "lat": null,
- "lon": null,
+ "updated": "2026-12-24 01:31 UTC",
+ "lat": 35.8578,
+ "lon": 128.59124,
+ "bus": null,
  "schools": [
   {
    "name": "대구남명초등학교",
