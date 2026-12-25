@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 10:22 UTC",
+ "updated": "2026-12-25 18:43 UTC",
  "complete": true,
  "items": [
   {
@@ -551,16 +551,6 @@
    "close": "2027.11.30",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061234&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
    "id": "0000061234"
-  },
-  {
-   "title": "인천가정2 B2블록 공공분양 잔여세대 입주자모집공고(순번추첨 동호지정)",
-   "type": "분양주택",
-   "region": "인천광역시",
-   "status": "접수마감",
-   "posted": "2026.10.30",
-   "close": "2026.11.10",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061198&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
-   "id": "0000061198"
   },
   {
    "title": "광주선운 3블록 10년 공공임대주택 리츠 예비입주자 모집 공고",
