@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 09:50 UTC",
+ "updated": "2026-12-26 17:40 UTC",
  "complete": true,
  "items": [
   {
@@ -551,36 +551,6 @@
    "close": "2027.11.30",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061234&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
    "id": "0000061234"
-  },
-  {
-   "title": "광주선운 3블록 10년 공공임대주택 리츠 예비입주자 모집 공고",
-   "type": "공공임대",
-   "region": "전남광주통합특별시",
-   "status": "접수마감",
-   "posted": "2026.10.27",
-   "close": "2026.11.11",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061188&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
-   "id": "0000061188"
-  },
-  {
-   "title": "도청이전신도시 RH10-2BL 국민임대주택 자격완화 추가모집(2026.10.27)",
-   "type": "국민임대",
-   "region": "충청남도",
-   "status": "접수마감",
-   "posted": "2026.10.27",
-   "close": "2026.11.11",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020932&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-   "id": "2015122300020932"
-  },
-  {
-   "title": "청주시 다자녀 매입임대주택 예비입주자 모집(261029공고)",
-   "type": "매입임대",
-   "region": "충청북도",
-   "status": "접수마감",
-   "posted": "2026.10.29",
-   "close": "2026.11.11",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020965&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "id": "2015122300020965"
   },
   {
    "title": "남양주왕숙 A-2블록 신혼희망타운[공공분양] 잔여세대 추가입주자모집공고",
