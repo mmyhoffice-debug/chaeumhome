@@ -1,36 +1,8 @@
 {
- "updated": "2026-12-26 09:04 UTC",
- "since": "2026-10-27",
+ "updated": "2026-12-27 01:01 UTC",
+ "since": "2026-10-28",
  "errors": [],
  "items": [
-  {
-   "id": "h2026000560_2026000560",
-   "kind": "apt",
-   "name": "해링턴 플레이스 문래",
-   "type": "민영",
-   "area": "서울",
-   "addr": "서울특별시 영등포구 문래동3가 27-1번지 일원",
-   "posted": "2026-11-13",
-   "start": "2026-11-23",
-   "end": "2026-11-26",
-   "spsply": [
-    "2026-11-23",
-    "2026-11-23"
-   ],
-   "rank1": "2026-11-24",
-   "ann": "2026-12-02",
-   "cntrct": [
-    "2026-12-14",
-    "2026-12-16"
-   ],
-   "units": 218,
-   "movein": "2030.03",
-   "home": "https://www.해링턴플레이스문래.com",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000560&pblancNo=2026000560",
-   "company": "우리자산신탁 주식회사",
-   "price": "17억 7,500만 원",
-   "priceNote": "부터 (84㎡) · 최고가 기준"
-  },
   {
    "id": "h2026820015_2026820015",
    "kind": "apt",
