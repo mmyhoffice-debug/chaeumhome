@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 10:09 UTC",
+ "updated": "2026-12-27 18:02 UTC",
  "complete": true,
  "items": [
   {
@@ -116,7 +116,7 @@
    "title": "[충북지역본부]신혼·신생아 매입임대주택Ⅰ 예비입주자 모집공고(261215)",
    "type": "매입임대",
    "region": "충청북도",
-   "status": "공고중",
+   "status": "접수중",
    "posted": "2026.12.15",
    "close": "2026.12.30",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021202&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
@@ -126,7 +126,7 @@
    "title": "[충북지역본부]신혼·신생아 매입임대주택Ⅱ(전세형) 예비입주자 모집공고(261215)",
    "type": "매입임대",
    "region": "충청북도",
-   "status": "공고중",
+   "status": "접수중",
    "posted": "2026.12.15",
    "close": "2026.12.30",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021204&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
@@ -156,7 +156,7 @@
    "title": "[충북지역본부]청년 매입임대주택 예비입주자 모집 공고(261215)",
    "type": "매입임대",
    "region": "충청북도",
-   "status": "공고중",
+   "status": "접수중",
    "posted": "2026.12.15",
    "close": "2026.12.30",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021212&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
@@ -551,86 +551,6 @@
    "close": "2027.11.30",
    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061234&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
    "id": "0000061234"
-  },
-  {
-   "title": "남양주왕숙 A-2블록 신혼희망타운[공공분양] 잔여세대 추가입주자모집공고",
-   "type": "공공분양(신혼희망)",
-   "region": "경기도",
-   "status": "접수마감",
-   "posted": "2026.11.03",
-   "close": "2026.11.12",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061192&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
-   "id": "0000061192"
-  },
-  {
-   "title": "익산제3일반산단 행복주택 입주자격완화 추가모집(동호지정,선계약후검증)",
-   "type": "행복주택",
-   "region": "전북특별자치도",
-   "status": "접수마감",
-   "posted": "2026.10.02",
-   "close": "2026.11.12",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020850&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-   "id": "2015122300020850"
-  },
-  {
-   "title": "여수미평1 영구임대주택 예비입주자 모집공고(모집공고일 : 2026.10.20.)",
-   "type": "영구임대",
-   "region": "전남광주통합특별시",
-   "status": "접수마감",
-   "posted": "2026.10.20",
-   "close": "2026.11.12",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020897&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-   "id": "2015122300020897"
-  },
-  {
-   "title": "구리갈매역세권 A-1BL 신혼희망타운 행복주택 최초 입주자 모집공고('26.10.27)",
-   "type": "행복주택(신혼희망)",
-   "region": "경기도",
-   "status": "접수마감",
-   "posted": "2026.10.27",
-   "close": "2026.11.12",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020936&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
-   "id": "2015122300020936"
-  },
-  {
-   "title": "화성시 동탄지역 행복주택 입주자 모집 공고[입주자격완화/선계약후검증]('26.10.27.)",
-   "type": "행복주택",
-   "region": "경기도",
-   "status": "접수마감",
-   "posted": "2026.10.27",
-   "close": "2026.11.12",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020958&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-   "id": "2015122300020958"
-  },
-  {
-   "title": "과천지식정보타운 S12블록 행복주택 입주자 모집공고",
-   "type": "행복주택",
-   "region": "경기도",
-   "status": "접수마감",
-   "posted": "2026.10.28",
-   "close": "2026.11.12",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020960&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-   "id": "2015122300020960"
-  },
-  {
-   "title": "[부산] 2026년 2차 일반 매입임대주택 입주자 모집 공고",
-   "type": "매입임대",
-   "region": "부산광역시",
-   "status": "접수마감",
-   "posted": "2026.10.29",
-   "close": "2026.11.12",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020972&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-   "id": "2015122300020972"
-  },
-  {
-   "title": "[정정공고]익산제3일반산단 행복주택 입주자격완화 추가모집(동호지정,선계약후검증)",
-   "type": "행복주택",
-   "region": "전북특별자치도",
-   "status": "접수마감",
-   "posted": "2026.11.10",
-   "close": "2026.11.12",
-   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021045&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-   "id": "2015122300021045"
   },
   {
    "title": "고양장항 A-2, A-4, A-5블록 신혼희망타운(공공분양) 잔여세대 추가입주자모집공고",
