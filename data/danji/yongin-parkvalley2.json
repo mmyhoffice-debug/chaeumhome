@@ -1,10 +1,11 @@
 {
- "coord_ok": false,
+ "coord_ok": true,
  "slug": "yongin-parkvalley2",
  "name": "용인 파크밸리 2단지",
- "updated": "2026-12-26 01:14 UTC",
- "lat": 37.1622,
- "lon": 127.3373,
+ "updated": "2026-12-27 00:52 UTC",
+ "lat": 37.1626667,
+ "lon": 127.3157167,
+ "bus": [],
  "schools": [
   {
    "name": "두창초등학교",

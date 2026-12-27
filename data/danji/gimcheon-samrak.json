@@ -2,7 +2,7 @@
  "coord_ok": false,
  "slug": "gimcheon-samrak",
  "name": "김천삼락",
- "updated": "2026-12-26 01:27 UTC",
+ "updated": "2026-12-27 00:56 UTC",
  "lat": null,
  "lon": null,
  "trades": {
@@ -86,12 +86,12 @@
     "apt": "김천센트럴자이",
     "umd": "부곡동",
     "built": 2019,
-    "n": 9,
-    "last": 30000,
-    "last_date": "2026-12-16",
+    "n": 10,
+    "last": 37300,
+    "last_date": "2026-12-19",
     "last_floor": "22",
-    "last_area": 59.977,
-    "median": 30000
+    "last_area": 74.9719,
+    "median": 37000
    },
    {
     "apt": "김천삼도뷰엔빌W아파트1단지",
@@ -424,6 +424,6 @@
     "median": 6000
    }
   ],
-  "near_count": 124
+  "near_count": 125
  }
 }
