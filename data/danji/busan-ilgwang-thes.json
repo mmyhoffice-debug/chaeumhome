@@ -2,7 +2,7 @@
  "coord_ok": false,
  "slug": "busan-ilgwang-thes",
  "name": "부산 일광 THE S",
- "updated": "2026-12-27 00:53 UTC",
+ "updated": "2026-12-28 01:11 UTC",
  "lat": null,
  "lon": null,
  "schools": [
@@ -36,10 +36,28 @@
    80,
    86
   ],
-  "count_all": 455,
-  "new84_count": 45,
+  "count_all": 462,
+  "new84_count": 47,
   "new84_median": 50000,
   "new84_recent": [
+   {
+    "apt": "일광한신더휴센트럴포레1단지",
+    "umd": "일광읍 삼성리",
+    "area": 84.9616,
+    "floor": "11",
+    "price": 45000,
+    "built": 2020,
+    "date": "2026-12-24"
+   },
+   {
+    "apt": "일광자이푸르지오2단지",
+    "umd": "일광읍 삼성리",
+    "area": 84.9718,
+    "floor": "21",
+    "price": 55500,
+    "built": 2020,
+    "date": "2026-12-24"
+   },
    {
     "apt": "일광한신더휴센트럴포레1단지",
     "umd": "일광읍 삼성리",
@@ -75,24 +93,6 @@
     "price": 50000,
     "built": 2020,
     "date": "2026-12-11"
-   },
-   {
-    "apt": "두산위브더테라스",
-    "umd": "정관읍 달산리",
-    "area": 84.974,
-    "floor": "1",
-    "price": 29000,
-    "built": 2018,
-    "date": "2026-12-05"
-   },
-   {
-    "apt": "일광한신더휴센트럴포레2단지",
-    "umd": "일광읍 삼성리",
-    "area": 84.9371,
-    "floor": "12",
-    "price": 45700,
-    "built": 2020,
-    "date": "2026-12-04"
    }
   ],
   "months": 4
