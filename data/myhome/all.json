@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-28 01:02 UTC",
- "complete": true,
+ "updated": "2026-12-28 11:21 UTC",
+ "complete": false,
  "ok": {
-  "sh": "2026-12-28 01:02",
-  "gh": "2026-12-28 01:02",
-  "gndc": "2026-12-28 01:02",
-  "dudc": "2026-12-28 01:02",
-  "dcco": "2026-12-28 01:02",
-  "umca": "2026-12-28 01:02",
-  "cbdc": "2026-12-28 01:02",
-  "jbdc": "2026-12-28 01:02",
-  "gdco": "2026-12-28 01:02"
+  "sh": "2026-12-28 11:21",
+  "gh": "2026-12-28 11:21",
+  "gndc": "2026-12-28 11:21",
+  "dudc": "2026-12-28 11:21",
+  "dcco": "2026-12-28 11:21",
+  "umca": "2026-12-28 11:21",
+  "cbdc": "2026-12-28 11:21",
+  "jbdc": "2026-12-28 11:21",
+  "gdco": "2026-12-28 11:21"
  },
  "items": [
   {
@@ -2177,6 +2177,26 @@
    "nodate": false
   },
   {
+   "id": "sh315686",
+   "title": "2026년 2차 청년 매입임대주택 입주자 모집공고(2026. 12. 28.)",
+   "type": "매입임대",
+   "org": "SH",
+   "pan": "",
+   "region": "서울특별시",
+   "sgg": [],
+   "status": "",
+   "posted": "2026-12-28",
+   "start": "2027-01-18",
+   "end": "2027-01-20",
+   "ann": "",
+   "dep": [],
+   "rent": [],
+   "addr": "",
+   "name": "",
+   "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?multi_itm_seq=2&seq=315686",
+   "nodate": false
+  },
+  {
    "id": "21689",
    "title": "정읍수성1 영구임대주택 모집공고",
    "type": "영구임대",
@@ -2221,6 +2241,26 @@
    "addr": "",
    "name": "",
    "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?multi_itm_seq=2&seq=315491",
+   "nodate": false
+  },
+  {
+   "id": "sh315688",
+   "title": "2026년 3차 청년안심주택(공공임대) 입주자 모집공고",
+   "type": "청년안심주택",
+   "org": "SH",
+   "pan": "",
+   "region": "서울특별시",
+   "sgg": [],
+   "status": "",
+   "posted": "2026-12-28",
+   "start": "2027-01-25",
+   "end": "2027-01-27",
+   "ann": "",
+   "dep": [],
+   "rent": [],
+   "addr": "",
+   "name": "",
+   "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?multi_itm_seq=2&seq=315688",
    "nodate": false
   },
   {
