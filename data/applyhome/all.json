@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 10:22 UTC",
- "since": "2026-10-29",
+ "updated": "2026-12-29 03:59 UTC",
+ "since": "2026-10-30",
  "errors": [],
  "items": [
   {
@@ -2160,6 +2160,34 @@
    "priceNote": "부터 (84㎡) · 최고가 기준"
   },
   {
+   "id": "h2026910329_2026910329",
+   "kind": "remndr",
+   "name": "구미 파크원 데시앙",
+   "type": "무순위",
+   "area": "경북",
+   "addr": "경상북도 구미시 도량동 산40-4번지 일원",
+   "posted": "2026-12-28",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2027-01-07",
+   "cntrct": [
+    "2027-01-14",
+    "2027-01-14"
+   ],
+   "units": 217,
+   "movein": "2030.02",
+   "home": "https://구미파크원데시앙.com",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910329&pblancNo=2026910329",
+   "company": "지엠파크 주식회사",
+   "price": "5억 9,800만 원",
+   "priceNote": "부터 (98㎡) · 최고가 기준"
+  },
+  {
    "id": "h2026000644_2026000644",
    "kind": "apt",
    "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
@@ -2186,6 +2214,34 @@
    "company": "한국토지주택공사 경기남부지역본부",
    "price": "4억 534만 원",
    "priceNote": "부터 (51㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910322_2026910322",
+   "kind": "remndr",
+   "name": "청계 노르웨이숲(15차)",
+   "type": "무순위",
+   "area": "서울",
+   "addr": "서울특별시 중구 황학동 1756번지 일원",
+   "posted": "2026-12-28",
+   "start": "2027-01-04",
+   "end": "2027-01-05",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2027-01-08",
+   "cntrct": [
+    "2027-01-14",
+    "2027-01-17"
+   ],
+   "units": 10,
+   "movein": "2028.07",
+   "home": "https://청계노르웨이숲.com",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322",
+   "company": "황학동청계지역주택조합",
+   "price": "7억 4,826만 원",
+   "priceNote": "부터 (39㎡) · 최고가 기준"
   },
   {
    "id": "h2026000651_2026000651",
@@ -2298,6 +2354,34 @@
    "company": "홍은동322의1일원 가로주택정비사업조합",
    "price": "5억 3,900만 원",
    "priceNote": "부터 (36㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026000636_2026000636",
+   "kind": "apt",
+   "name": "진위역 서희스타힐스 더 파크뷰(조합원 취소분)",
+   "type": "민영",
+   "area": "경기",
+   "addr": "경기도 평택시 진위면 갈곶리 239-60번지 일원",
+   "posted": "2026-12-28",
+   "start": "2027-01-07",
+   "end": "2027-01-11",
+   "spsply": [
+    "2027-01-07",
+    "2027-01-07"
+   ],
+   "rank1": "2027-01-08",
+   "ann": "2027-01-18",
+   "cntrct": [
+    "2027-02-04",
+    "2027-02-06"
+   ],
+   "units": 52,
+   "movein": "2027.02",
+   "home": "https://starhills-jinwi.com",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636",
+   "company": "엘지로 지역 주택조합",
+   "price": "4억 9,300만 원",
+   "priceNote": "부터 (59㎡) · 최고가 기준"
   },
   {
    "id": "h2026000534_2026000534",
