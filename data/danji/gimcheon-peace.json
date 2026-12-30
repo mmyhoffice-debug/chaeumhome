@@ -2,7 +2,7 @@
  "coord_ok": false,
  "slug": "gimcheon-peace",
  "name": "김천평화",
- "updated": "2026-12-29 03:46 UTC",
+ "updated": "2026-12-30 01:56 UTC",
  "lat": null,
  "lon": null,
  "trades": {
@@ -10,10 +10,19 @@
    18,
    85
   ],
-  "count_all": 355,
-  "new84_count": 338,
-  "new84_median": 20900,
+  "count_all": 290,
+  "new84_count": 275,
+  "new84_median": 20700,
   "new84_recent": [
+   {
+    "apt": "김천혁신도시영무예다음1차",
+    "umd": "율곡동",
+    "area": 84.6182,
+    "floor": "10",
+    "price": 30300,
+    "built": 2014,
+    "date": "2026-12-29"
+   },
    {
     "apt": "사랑으로부영1단지",
     "umd": "율곡동",
@@ -58,15 +67,6 @@
     "price": 41900,
     "built": 2015,
     "date": "2026-12-24"
-   },
-   {
-    "apt": "동보수정맨션",
-    "umd": "황금동",
-    "area": 84.74,
-    "floor": "7",
-    "price": 7100,
-    "built": 1993,
-    "date": "2026-12-24"
    }
   ],
   "months": 4,
@@ -86,34 +86,23 @@
     "apt": "김천센트럴자이",
     "umd": "부곡동",
     "built": 2019,
-    "n": 10,
+    "n": 7,
     "last": 37300,
     "last_date": "2026-12-19",
     "last_floor": "22",
     "last_area": 74.9719,
-    "median": 37000
+    "median": 30000
    },
    {
     "apt": "김천삼도뷰엔빌W아파트1단지",
     "umd": "신음동",
     "built": 2019,
-    "n": 6,
+    "n": 5,
     "last": 35000,
     "last_date": "2026-12-06",
     "last_floor": "7",
     "last_area": 84.4783,
     "median": 22900
-   },
-   {
-    "apt": "김천삼도뷰엔빌W아파트2단지",
-    "umd": "신음동",
-    "built": 2019,
-    "n": 3,
-    "last": 31000,
-    "last_date": "2026-09-08",
-    "last_floor": "1",
-    "last_area": 77.0185,
-    "median": 25000
    },
    {
     "apt": "지브로(ZIVRO)",
@@ -163,18 +152,18 @@
     "apt": "김천주공해돋이타운",
     "umd": "신음동",
     "built": 2002,
-    "n": 9,
+    "n": 7,
     "last": 16000,
     "last_date": "2026-12-02",
     "last_floor": "6",
     "last_area": 59.89,
-    "median": 13000
+    "median": 13600
    },
    {
     "apt": "아주아트빌",
     "umd": "부곡동",
     "built": 2002,
-    "n": 3,
+    "n": 2,
     "last": 9000,
     "last_date": "2026-10-31",
     "last_floor": "13",
@@ -185,23 +174,23 @@
     "apt": "부곡우방",
     "umd": "부곡동",
     "built": 1999,
-    "n": 9,
+    "n": 8,
     "last": 15500,
     "last_date": "2026-12-15",
     "last_floor": "8",
     "last_area": 78.15,
-    "median": 15700
+    "median": 16900
    },
    {
     "apt": "부곡화성",
     "umd": "부곡동",
     "built": 1999,
-    "n": 9,
+    "n": 7,
     "last": 13500,
     "last_date": "2026-12-14",
     "last_floor": "2",
     "last_area": 59.96,
-    "median": 18000
+    "median": 19000
    },
    {
     "apt": "현대2",
@@ -230,7 +219,7 @@
     "umd": "신음동",
     "built": 1996,
     "n": 5,
-    "last": 12200,
+    "last": 14500,
     "last_date": "2026-12-23",
     "last_floor": "5",
     "last_area": 59.969,
@@ -240,12 +229,12 @@
     "apt": "우방2",
     "umd": "신음동",
     "built": 1996,
-    "n": 3,
+    "n": 2,
     "last": 8350,
     "last_date": "2026-12-17",
     "last_floor": "20",
     "last_area": 59.86,
-    "median": 8350
+    "median": 15000
    },
    {
     "apt": "부곡3주공아파트(및상가)",
@@ -301,17 +290,6 @@
     "last_floor": "6",
     "last_area": 77.73,
     "median": 6800
-   },
-   {
-    "apt": "덕일",
-    "umd": "신음동",
-    "built": 1993,
-    "n": 2,
-    "last": 6600,
-    "last_date": "2026-09-30",
-    "last_floor": "6",
-    "last_area": 59.94,
-    "median": 7450
    },
    {
     "apt": "한일목련",
@@ -380,26 +358,15 @@
     "median": 8500
    },
    {
-    "apt": "신한양",
-    "umd": "부곡동",
-    "built": 1990,
-    "n": 2,
-    "last": 3600,
-    "last_date": "2026-09-02",
-    "last_floor": "3",
-    "last_area": 82.02,
-    "median": 3600
-   },
-   {
     "apt": "미주1",
     "umd": "부곡동",
     "built": 1989,
-    "n": 2,
+    "n": 1,
     "last": 3700,
     "last_date": "2026-10-22",
     "last_floor": "1",
     "last_area": 59.98,
-    "median": 4200
+    "median": 3700
    },
    {
     "apt": "한일",
@@ -424,6 +391,6 @@
     "median": 6000
    }
   ],
-  "near_count": 116
+  "near_count": 97
  }
 }

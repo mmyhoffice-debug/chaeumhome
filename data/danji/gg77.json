@@ -2,7 +2,7 @@
  "coord_ok": false,
  "slug": "gg77",
  "name": "경기북부",
- "updated": "2026-12-29 03:46 UTC",
+ "updated": "2026-12-30 01:56 UTC",
  "lat": null,
  "lon": null,
  "trades": {
@@ -10,17 +10,53 @@
    10,
    60
   ],
-  "count_all": 8120,
-  "new84_count": 2574,
-  "new84_median": 34500,
+  "count_all": 6376,
+  "new84_count": 2000,
+  "new84_median": 34700,
   "new84_recent": [
    {
-    "apt": "소만마을(대명)7",
-    "umd": "행신동",
-    "area": 59.04,
+    "apt": "화성아파트3차",
+    "umd": "생연동",
+    "area": 59.94,
+    "floor": "6",
+    "price": 3750,
+    "built": 1991,
+    "date": "2026-12-29"
+   },
+   {
+    "apt": "지행주공2단지",
+    "umd": "지행동",
+    "area": 59.99,
+    "floor": "17",
+    "price": 12000,
+    "built": 1999,
+    "date": "2026-12-29"
+   },
+   {
+    "apt": "산내마을2단지센트럴리움(공공임대)",
+    "umd": "목동동",
+    "area": 59.93,
     "floor": "4",
-    "price": 36000,
-    "built": 1995,
+    "price": 31000,
+    "built": 2017,
+    "date": "2026-12-29"
+   },
+   {
+    "apt": "진접스타힐스",
+    "umd": "진접읍 부평리",
+    "area": 59.9754,
+    "floor": "2",
+    "price": 32000,
+    "built": 2022,
+    "date": "2026-12-28"
+   },
+   {
+    "apt": "다산자연앤e편한세상3차",
+    "umd": "다산동",
+    "area": 59.9925,
+    "floor": "6",
+    "price": 90000,
+    "built": 2019,
     "date": "2026-12-28"
    },
    {
@@ -31,42 +67,6 @@
     "price": 21700,
     "built": 1998,
     "date": "2026-12-28"
-   },
-   {
-    "apt": "보광그랑베르",
-    "umd": "금촌동",
-    "area": 17.8919,
-    "floor": "10",
-    "price": 6500,
-    "built": 2013,
-    "date": "2026-12-28"
-   },
-   {
-    "apt": "보산주공아파트",
-    "umd": "보산동",
-    "area": 39.69,
-    "floor": "2",
-    "price": 7000,
-    "built": 1990,
-    "date": "2026-12-26"
-   },
-   {
-    "apt": "달빛(라이프)2",
-    "umd": "화정동",
-    "area": 49.95,
-    "floor": "5",
-    "price": 26500,
-    "built": 1996,
-    "date": "2026-12-26"
-   },
-   {
-    "apt": "진접스타힐스",
-    "umd": "진접읍 부평리",
-    "area": 59.9754,
-    "floor": "24",
-    "price": 35000,
-    "built": 2022,
-    "date": "2026-12-26"
    }
   ],
   "months": 4,
@@ -75,7 +75,7 @@
     "apt": "더트루엘센트리지",
     "umd": "금촌동",
     "built": 2025,
-    "n": 5,
+    "n": 4,
     "last": 34016,
     "last_date": "2026-12-01",
     "last_floor": "9",
@@ -86,12 +86,12 @@
     "apt": "더샵하남에디피스",
     "umd": "덕풍동",
     "built": 2024,
-    "n": 5,
-    "last": 128500,
-    "last_date": "2026-11-28",
-    "last_floor": "8",
-    "last_area": 59.882,
-    "median": 129000
+    "n": 4,
+    "last": 129000,
+    "last_date": "2026-10-31",
+    "last_floor": "7",
+    "last_area": 59.98,
+    "median": 130000
    },
    {
     "apt": "하우스원",
@@ -108,7 +108,7 @@
     "apt": "진접삼부르네상스더퍼스트",
     "umd": "진접읍 금곡리",
     "built": 2023,
-    "n": 11,
+    "n": 8,
     "last": 37200,
     "last_date": "2026-12-20",
     "last_floor": "8",
@@ -119,10 +119,10 @@
     "apt": "진접스타힐스",
     "umd": "진접읍 부평리",
     "built": 2022,
-    "n": 17,
-    "last": 35000,
-    "last_date": "2026-12-26",
-    "last_floor": "24",
+    "n": 15,
+    "last": 32000,
+    "last_date": "2026-12-28",
+    "last_floor": "2",
     "last_area": 59.9754,
     "median": 34000
    },
@@ -174,23 +174,12 @@
     "apt": "DMC두산위브더퍼스트",
     "umd": "향동동",
     "built": 2020,
-    "n": 22,
-    "last": 68500,
-    "last_date": "2026-12-05",
-    "last_floor": "20",
-    "last_area": 59.94,
+    "n": 21,
+    "last": 65000,
+    "last_date": "2026-11-27",
+    "last_floor": "13",
+    "last_area": 59.92,
     "median": 65000
-   },
-   {
-    "apt": "일산자이센트리지",
-    "umd": "식사동",
-    "built": 2020,
-    "n": 2,
-    "last": 50000,
-    "last_date": "2026-12-01",
-    "last_floor": "5",
-    "last_area": 59.4905,
-    "median": 54000
    },
    {
     "apt": "DMC중흥S-클래스더센트럴",
@@ -207,40 +196,62 @@
     "apt": "동두천센트레빌",
     "umd": "생연동",
     "built": 2020,
-    "n": 3,
+    "n": 2,
     "last": 22200,
     "last_date": "2026-11-17",
     "last_floor": "11",
     "last_area": 59.8401,
-    "median": 21000
+    "median": 22200
+   },
+   {
+    "apt": "일산자이센트리지",
+    "umd": "식사동",
+    "built": 2020,
+    "n": 1,
+    "last": 54000,
+    "last_date": "2026-09-21",
+    "last_floor": "24",
+    "last_area": 59.4905,
+    "median": 54000
    },
    {
     "apt": "디엠씨해링턴플레이스엔에이치에프(임대)",
     "umd": "향동동",
     "built": 2019,
-    "n": 24,
-    "last": 63000,
-    "last_date": "2026-12-23",
-    "last_floor": "1",
-    "last_area": 59.92,
-    "median": 59400
+    "n": 20,
+    "last": 59000,
+    "last_date": "2026-11-27",
+    "last_floor": "14",
+    "last_area": 51.96,
+    "median": 59000
    },
    {
     "apt": "하남덕풍역파크어울림",
     "umd": "덕풍동",
     "built": 2019,
-    "n": 4,
-    "last": 74000,
-    "last_date": "2026-11-28",
-    "last_floor": "11",
+    "n": 2,
+    "last": 71000,
+    "last_date": "2026-10-17",
+    "last_floor": "3",
     "last_area": 59.9634,
-    "median": 74000
+    "median": 71000
+   },
+   {
+    "apt": "풍무센트럴푸르지오",
+    "umd": "풍무동",
+    "built": 2018,
+    "n": 5,
+    "last": 60000,
+    "last_date": "2026-12-19",
+    "last_floor": "17",
+    "last_area": 59.9801,
+    "median": 63500
    },
    {
     "apt": "김포풍무꿈에그린더포레듀4단지",
     "umd": "풍무동",
     "built": 2018,
-    "n": 10,
+    "n": 6,
     "last": 41300,
     "last_date": "2026-11-27",
     "last_floor": "13",
@@ -259,26 +270,15 @@
     "median": 71000
    },
    {
-    "apt": "풍무센트럴푸르지오",
-    "umd": "풍무동",
-    "built": 2018,
-    "n": 5,
-    "last": 65500,
-    "last_date": "2026-11-24",
-    "last_floor": "7",
-    "last_area": 59.9487,
-    "median": 65000
-   },
-   {
     "apt": "풍무꿈에그린더포레듀5단지",
     "umd": "풍무동",
     "built": 2018,
-    "n": 2,
+    "n": 1,
     "last": 35000,
     "last_date": "2026-11-18",
     "last_floor": "9",
     "last_area": 59.95,
-    "median": 39000
+    "median": 35000
    },
    {
     "apt": "이룸넘버원리치안",
@@ -295,7 +295,7 @@
     "apt": "한강신도시3차푸르지오",
     "umd": "구래동",
     "built": 2017,
-    "n": 21,
+    "n": 14,
     "last": 35800,
     "last_date": "2026-11-30",
     "last_floor": "13",
@@ -306,12 +306,23 @@
     "apt": "김포한강신도시모아엘가2차아파트",
     "umd": "구래동",
     "built": 2017,
-    "n": 3,
+    "n": 1,
     "last": 34400,
     "last_date": "2026-10-10",
     "last_floor": "19",
     "last_area": 59.97,
     "median": 34400
+   },
+   {
+    "apt": "엘에이치이스트힐",
+    "umd": "갈매동",
+    "built": 2016,
+    "n": 10,
+    "last": 70200,
+    "last_date": "2026-12-26",
+    "last_floor": "17",
+    "last_area": 59.68,
+    "median": 70000
    },
    {
     "apt": "풍무푸르지오센트레빌",
@@ -323,28 +334,6 @@
     "last_floor": "14",
     "last_area": 59.9935,
     "median": 60000
-   },
-   {
-    "apt": "엘에이치이스트힐",
-    "umd": "갈매동",
-    "built": 2016,
-    "n": 14,
-    "last": 71800,
-    "last_date": "2026-12-15",
-    "last_floor": "21",
-    "last_area": 59.8,
-    "median": 65000
-   },
-   {
-    "apt": "브라운스톤동두천",
-    "umd": "생연동",
-    "built": 2014,
-    "n": 1,
-    "last": 19500,
-    "last_date": "2026-09-17",
-    "last_floor": "17",
-    "last_area": 59.9,
-    "median": 19500
    },
    {
     "apt": "보광그랑베르",
@@ -361,23 +350,23 @@
     "apt": "김포한강신도시반도유보라2차",
     "umd": "운양동",
     "built": 2013,
-    "n": 21,
+    "n": 17,
     "last": 41000,
     "last_date": "2026-12-12",
     "last_floor": "2",
     "last_area": 59.1119,
-    "median": 44900
+    "median": 44500
    },
    {
     "apt": "한강신도시푸르지오",
     "umd": "운양동",
     "built": 2013,
-    "n": 14,
+    "n": 10,
     "last": 36100,
     "last_date": "2026-12-09",
     "last_floor": "6",
     "last_area": 59.9427,
-    "median": 36100
+    "median": 36200
    },
    {
     "apt": "그린",
@@ -416,7 +405,7 @@
     "apt": "월드메르디앙",
     "umd": "생연동",
     "built": 2009,
-    "n": 2,
+    "n": 1,
     "last": 17000,
     "last_date": "2026-11-09",
     "last_floor": "4",
@@ -449,12 +438,23 @@
     "apt": "벽산블루밍",
     "umd": "덕풍동",
     "built": 2007,
-    "n": 3,
-    "last": 86500,
-    "last_date": "2026-10-27",
-    "last_floor": "6",
+    "n": 4,
+    "last": 88000,
+    "last_date": "2026-12-02",
+    "last_floor": "8",
     "last_area": 59.91,
-    "median": 86500
+    "median": 87000
+   },
+   {
+    "apt": "한솔리치빌(5단지)",
+    "umd": "덕풍동",
+    "built": 2006,
+    "n": 1,
+    "last": 70000,
+    "last_date": "2026-12-04",
+    "last_floor": "11",
+    "last_area": 59.99,
+    "median": 70000
    },
    {
     "apt": "하남자이",
@@ -471,40 +471,40 @@
     "apt": "대동피렌체",
     "umd": "덕풍동",
     "built": 2005,
-    "n": 2,
-    "last": 18000,
-    "last_date": "2026-10-27",
-    "last_floor": "5",
+    "n": 3,
+    "last": 17800,
+    "last_date": "2026-12-10",
+    "last_floor": "7",
     "last_area": 32.004,
-    "median": 18000
+    "median": 17800
    },
    {
     "apt": "후곡마을6단지주공",
     "umd": "금촌동",
     "built": 2004,
-    "n": 17,
+    "n": 11,
     "last": 20900,
     "last_date": "2026-12-26",
     "last_floor": "1",
     "last_area": 59.56,
-    "median": 23800
+    "median": 22000
    },
    {
     "apt": "부영아파트(5단지)",
     "umd": "생연동",
     "built": 2004,
-    "n": 7,
+    "n": 5,
     "last": 17500,
     "last_date": "2026-12-22",
     "last_floor": "5",
     "last_area": 59.8404,
-    "median": 16000
+    "median": 15700
    },
    {
     "apt": "쇠재마을5단지뜨란채주공",
     "umd": "금촌동",
     "built": 2004,
-    "n": 31,
+    "n": 24,
     "last": 22900,
     "last_date": "2026-12-19",
     "last_floor": "16",
@@ -515,12 +515,12 @@
     "apt": "새꽃마을1단지뜨란채(972-0)",
     "umd": "금촌동",
     "built": 2004,
-    "n": 21,
+    "n": 14,
     "last": 21700,
     "last_date": "2026-12-05",
     "last_floor": "15",
     "last_area": 59.99,
-    "median": 21850
+    "median": 21900
    },
    {
     "apt": "부영아파트(1단지)",
@@ -548,7 +548,7 @@
     "apt": "부영아파트(6단지)",
     "umd": "생연동",
     "built": 2003,
-    "n": 6,
+    "n": 4,
     "last": 11500,
     "last_date": "2026-11-16",
     "last_floor": "10",
@@ -581,45 +581,45 @@
     "apt": "토평주공",
     "umd": "수택동",
     "built": 2002,
-    "n": 5,
+    "n": 3,
     "last": 76000,
     "last_date": "2026-12-14",
     "last_floor": "15",
     "last_area": 59.92,
-    "median": 72200
-   },
-   {
-    "apt": "당곡마을(월드메르디앙)",
-    "umd": "풍무동",
-    "built": 2002,
-    "n": 4,
-    "last": 28500,
-    "last_date": "2026-12-08",
-    "last_floor": "9",
-    "last_area": 55.7447,
-    "median": 29000
+    "median": 72500
    },
    {
     "apt": "장릉마을(삼성쉐르빌)",
     "umd": "풍무동",
     "built": 2002,
-    "n": 6,
-    "last": 21400,
-    "last_date": "2026-12-06",
-    "last_floor": "3",
-    "last_area": 59.83,
+    "n": 7,
+    "last": 9000,
+    "last_date": "2026-12-12",
+    "last_floor": "5",
+    "last_area": 27.45,
     "median": 8700
+   },
+   {
+    "apt": "당곡마을(월드메르디앙)",
+    "umd": "풍무동",
+    "built": 2002,
+    "n": 1,
+    "last": 28500,
+    "last_date": "2026-12-08",
+    "last_floor": "9",
+    "last_area": 55.7447,
+    "median": 28500
    },
    {
     "apt": "장자마을금호1-1",
     "umd": "교문동",
     "built": 2001,
-    "n": 2,
+    "n": 1,
     "last": 98000,
     "last_date": "2026-12-01",
     "last_floor": "25",
     "last_area": 54.556,
-    "median": 101000
+    "median": 98000
    },
    {
     "apt": "장자마을금호1-2",
@@ -647,12 +647,12 @@
     "apt": "수택주공",
     "umd": "수택동",
     "built": 2000,
-    "n": 1,
+    "n": 2,
     "last": 57000,
     "last_date": "2026-12-19",
     "last_floor": "4",
     "last_area": 59.89,
-    "median": 57000
+    "median": 61300
    },
    {
     "apt": "전원마을(월드4차2단지)",
@@ -669,12 +669,12 @@
     "apt": "대방노블랜드1차",
     "umd": "생연동",
     "built": 2000,
-    "n": 2,
+    "n": 1,
     "last": 8000,
     "last_date": "2026-11-12",
     "last_floor": "3",
     "last_area": 49.9175,
-    "median": 9900
+    "median": 8000
    },
    {
     "apt": "진접한일",
@@ -688,10 +688,21 @@
     "median": 19800
    },
    {
+    "apt": "일성",
+    "umd": "교문동",
+    "built": 1999,
+    "n": 2,
+    "last": 61500,
+    "last_date": "2026-12-27",
+    "last_floor": "20",
+    "last_area": 59.8,
+    "median": 61500
+   },
+   {
     "apt": "장현주공",
     "umd": "진접읍 장현리",
     "built": 1999,
-    "n": 6,
+    "n": 4,
     "last": 24000,
     "last_date": "2026-12-26",
     "last_floor": "2",
@@ -702,62 +713,29 @@
     "apt": "전원마을(월드3차1단지)",
     "umd": "운양동",
     "built": 1999,
-    "n": 13,
+    "n": 8,
     "last": 25000,
     "last_date": "2026-12-05",
     "last_floor": "10",
     "last_area": 59.478,
-    "median": 26300
-   },
-   {
-    "apt": "원일에이플러스",
-    "umd": "진접읍 장현리",
-    "built": 1999,
-    "n": 1,
-    "last": 20450,
-    "last_date": "2026-11-24",
-    "last_floor": "10",
-    "last_area": 59.955,
-    "median": 20450
+    "median": 26000
    },
    {
     "apt": "경신그린아파트",
     "umd": "금촌동",
     "built": 1999,
-    "n": 4,
+    "n": 3,
     "last": 12000,
     "last_date": "2026-11-22",
     "last_floor": "4",
     "last_area": 53.79,
-    "median": 14500
-   },
-   {
-    "apt": "일성",
-    "umd": "교문동",
-    "built": 1999,
-    "n": 2,
-    "last": 60000,
-    "last_date": "2026-11-19",
-    "last_floor": "21",
-    "last_area": 59.8,
-    "median": 60000
-   },
-   {
-    "apt": "한신",
-    "umd": "진접읍 내각리",
-    "built": 1999,
-    "n": 3,
-    "last": 19800,
-    "last_date": "2026-11-07",
-    "last_floor": "6",
-    "last_area": 59.98,
-    "median": 19800
+    "median": 14000
    },
    {
     "apt": "유현마을(신동아)",
     "umd": "풍무동",
     "built": 1999,
-    "n": 2,
+    "n": 1,
     "last": 27000,
     "last_date": "2026-11-05",
     "last_floor": "3",
@@ -776,6 +754,17 @@
     "median": 22000
    },
    {
+    "apt": "한신",
+    "umd": "진접읍 내각리",
+    "built": 1999,
+    "n": 2,
+    "last": 17000,
+    "last_date": "2026-09-28",
+    "last_floor": "3",
+    "last_area": 59.98,
+    "median": 20700
+   },
+   {
     "apt": "건일장미5차",
     "umd": "금촌동",
     "built": 1998,
@@ -790,12 +779,12 @@
     "apt": "당곡마을(범양)",
     "umd": "풍무동",
     "built": 1998,
-    "n": 4,
+    "n": 1,
     "last": 26500,
     "last_date": "2026-11-01",
     "last_floor": "2",
     "last_area": 59.794,
-    "median": 26300
+    "median": 26500
    },
    {
     "apt": "동방",
@@ -823,18 +812,18 @@
     "apt": "주공(922-0)",
     "umd": "금촌동",
     "built": 1997,
-    "n": 10,
-    "last": 11700,
-    "last_date": "2026-12-08",
-    "last_floor": "15",
-    "last_area": 39.99,
-    "median": 14000
+    "n": 8,
+    "last": 13000,
+    "last_date": "2026-12-23",
+    "last_floor": "6",
+    "last_area": 49.97,
+    "median": 13000
    },
    {
     "apt": "신안",
     "umd": "풍무동",
     "built": 1997,
-    "n": 2,
+    "n": 1,
     "last": 24000,
     "last_date": "2026-12-08",
     "last_floor": "19",
@@ -864,17 +853,6 @@
     "median": 15000
    },
    {
-    "apt": "신동아",
-    "umd": "진접읍 장현리",
-    "built": 1997,
-    "n": 4,
-    "last": 18000,
-    "last_date": "2026-11-04",
-    "last_floor": "12",
-    "last_area": 59.535,
-    "median": 18000
-   },
-   {
     "apt": "삼용",
     "umd": "풍무동",
     "built": 1997,
@@ -897,15 +875,26 @@
     "median": 59700
    },
    {
+    "apt": "신동아",
+    "umd": "진접읍 장현리",
+    "built": 1997,
+    "n": 3,
+    "last": 16200,
+    "last_date": "2026-09-18",
+    "last_floor": "1",
+    "last_area": 59.535,
+    "median": 16800
+   },
+   {
     "apt": "장미2(230-2)",
     "umd": "금촌동",
     "built": 1996,
-    "n": 5,
+    "n": 2,
     "last": 14800,
     "last_date": "2026-12-19",
     "last_floor": "13",
     "last_area": 59.96,
-    "median": 15000
+    "median": 14800
    },
    {
     "apt": "두보2(234-20)",
@@ -922,7 +911,7 @@
     "apt": "생연주공아파트(1단지)",
     "umd": "생연동",
     "built": 1996,
-    "n": 4,
+    "n": 3,
     "last": 9200,
     "last_date": "2026-12-08",
     "last_floor": "14",
@@ -944,7 +933,7 @@
     "apt": "에이스아파트(4차)",
     "umd": "생연동",
     "built": 1995,
-    "n": 4,
+    "n": 3,
     "last": 12500,
     "last_date": "2026-12-21",
     "last_floor": "11",
@@ -966,62 +955,29 @@
     "apt": "대림한숲",
     "umd": "수택동",
     "built": 1995,
-    "n": 3,
+    "n": 1,
     "last": 82500,
     "last_date": "2026-11-28",
     "last_floor": "6",
     "last_area": 51.66,
-    "median": 82000
-   },
-   {
-    "apt": "대명",
-    "umd": "진접읍 장현리",
-    "built": 1995,
-    "n": 7,
-    "last": 14000,
-    "last_date": "2026-11-24",
-    "last_floor": "5",
-    "last_area": 59.91,
-    "median": 19000
+    "median": 82500
    },
    {
     "apt": "엘지원앙",
     "umd": "수택동",
     "built": 1995,
-    "n": 3,
+    "n": 2,
     "last": 84500,
     "last_date": "2026-11-10",
     "last_floor": "8",
     "last_area": 49.83,
-    "median": 83500
-   },
-   {
-    "apt": "동문2차아파트301동",
-    "umd": "금촌동",
-    "built": 1995,
-    "n": 1,
-    "last": 12600,
-    "last_date": "2026-10-30",
-    "last_floor": "8",
-    "last_area": 59.76,
-    "median": 12600
-   },
-   {
-    "apt": "동문2차아파트501동",
-    "umd": "금촌동",
-    "built": 1995,
-    "n": 1,
-    "last": 14400,
-    "last_date": "2026-10-15",
-    "last_floor": "3",
-    "last_area": 59.34,
-    "median": 14400
+    "median": 84500
    },
    {
     "apt": "건영아파트",
     "umd": "생연동",
     "built": 1995,
-    "n": 3,
+    "n": 1,
     "last": 10800,
     "last_date": "2026-10-09",
     "last_floor": "11",
@@ -1029,10 +985,21 @@
     "median": 10800
    },
    {
+    "apt": "대명",
+    "umd": "진접읍 장현리",
+    "built": 1995,
+    "n": 4,
+    "last": 19500,
+    "last_date": "2026-09-29",
+    "last_floor": "3",
+    "last_area": 59.91,
+    "median": 19500
+   },
+   {
     "apt": "두보1(234-8)",
     "umd": "금촌동",
     "built": 1994,
-    "n": 3,
+    "n": 2,
     "last": 13800,
     "last_date": "2026-12-18",
     "last_floor": "3",
@@ -1043,7 +1010,7 @@
     "apt": "정광산호",
     "umd": "진접읍 장현리",
     "built": 1994,
-    "n": 5,
+    "n": 3,
     "last": 18000,
     "last_date": "2026-12-05",
     "last_floor": "17",
@@ -1065,56 +1032,56 @@
     "apt": "길훈",
     "umd": "풍무동",
     "built": 1993,
-    "n": 2,
+    "n": 1,
     "last": 17900,
     "last_date": "2026-11-14",
     "last_floor": "11",
     "last_area": 59.625,
-    "median": 18000
+    "median": 17900
    },
    {
     "apt": "에이스아파트(3차)",
     "umd": "생연동",
     "built": 1993,
-    "n": 2,
+    "n": 1,
     "last": 8900,
     "last_date": "2026-10-29",
     "last_floor": "7",
     "last_area": 59.4,
-    "median": 12000
+    "median": 8900
    },
    {
     "apt": "장미",
     "umd": "진접읍 장현리",
     "built": 1992,
-    "n": 2,
+    "n": 1,
     "last": 12500,
     "last_date": "2026-12-08",
     "last_floor": "1",
     "last_area": 50.58,
-    "median": 12800
+    "median": 12500
    },
    {
     "apt": "삼신",
     "umd": "진접읍 장현리",
     "built": 1992,
-    "n": 9,
+    "n": 8,
     "last": 16600,
     "last_date": "2026-12-08",
     "last_floor": "14",
     "last_area": 57.555,
-    "median": 15500
+    "median": 15900
    },
    {
     "apt": "럭키",
     "umd": "수택동",
     "built": 1992,
-    "n": 3,
+    "n": 1,
     "last": 46000,
     "last_date": "2026-11-19",
     "last_floor": "4",
     "last_area": 33.06,
-    "median": 73400
+    "median": 46000
    },
    {
     "apt": "우성아파트",
@@ -1131,23 +1098,23 @@
     "apt": "에이스아파트(1차)",
     "umd": "생연동",
     "built": 1992,
-    "n": 3,
+    "n": 2,
     "last": 8800,
     "last_date": "2026-10-31",
     "last_floor": "6",
     "last_area": 59.4,
-    "median": 8000
+    "median": 8800
    },
    {
-    "apt": "광명",
-    "umd": "수택동",
-    "built": 1992,
+    "apt": "화성아파트3차",
+    "umd": "생연동",
+    "built": 1991,
     "n": 1,
-    "last": 32000,
-    "last_date": "2026-10-23",
-    "last_floor": "5",
-    "last_area": 54.82,
-    "median": 32000
+    "last": 3750,
+    "last_date": "2026-12-29",
+    "last_floor": "6",
+    "last_area": 59.94,
+    "median": 3750
    },
    {
     "apt": "구리두산",
@@ -1186,23 +1153,12 @@
     "apt": "동현(781-2)",
     "umd": "금촌동",
     "built": 1990,
-    "n": 3,
+    "n": 2,
     "last": 13000,
     "last_date": "2026-11-30",
     "last_floor": "11",
     "last_area": 53.51,
     "median": 13000
-   },
-   {
-    "apt": "홍우(768-1)",
-    "umd": "금촌동",
-    "built": 1990,
-    "n": 1,
-    "last": 5500,
-    "last_date": "2026-10-13",
-    "last_floor": "5",
-    "last_area": 49.14,
-    "median": 5500
    },
    {
     "apt": "조흥아파트",
@@ -1247,19 +1203,8 @@
     "last_floor": "5",
     "last_area": 42.36,
     "median": 28000
-   },
-   {
-    "apt": "범우",
-    "umd": "수택동",
-    "built": 1988,
-    "n": 1,
-    "last": 50000,
-    "last_date": "2026-10-24",
-    "last_floor": "1",
-    "last_area": 51.53,
-    "median": 50000
    }
   ],
-  "near_count": 514
+  "near_count": 398
  }
 }

@@ -2,7 +2,7 @@
  "coord_ok": false,
  "slug": "gimcheon-samrak",
  "name": "김천삼락",
- "updated": "2026-12-29 03:46 UTC",
+ "updated": "2026-12-30 01:56 UTC",
  "lat": null,
  "lon": null,
  "trades": {
@@ -10,10 +10,19 @@
    15,
    85
   ],
-  "count_all": 355,
-  "new84_count": 338,
+  "count_all": 359,
+  "new84_count": 340,
   "new84_median": 20900,
   "new84_recent": [
+   {
+    "apt": "김천혁신도시영무예다음1차",
+    "umd": "율곡동",
+    "area": 84.6182,
+    "floor": "10",
+    "price": 30300,
+    "built": 2014,
+    "date": "2026-12-29"
+   },
    {
     "apt": "사랑으로부영1단지",
     "umd": "율곡동",
@@ -57,15 +66,6 @@
     "floor": "10",
     "price": 41900,
     "built": 2015,
-    "date": "2026-12-24"
-   },
-   {
-    "apt": "동보수정맨션",
-    "umd": "황금동",
-    "area": 84.74,
-    "floor": "7",
-    "price": 7100,
-    "built": 1993,
     "date": "2026-12-24"
    }
   ],
@@ -262,12 +262,12 @@
     "apt": "현대1",
     "umd": "신음동",
     "built": 1996,
-    "n": 5,
-    "last": 12200,
+    "n": 6,
+    "last": 14500,
     "last_date": "2026-12-23",
     "last_floor": "5",
     "last_area": 59.969,
-    "median": 12200
+    "median": 12600
    },
    {
     "apt": "우방2",
@@ -424,6 +424,6 @@
     "median": 6000
    }
   ],
-  "near_count": 127
+  "near_count": 128
  }
 }

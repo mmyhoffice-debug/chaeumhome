@@ -2,7 +2,7 @@
  "coord_ok": false,
  "slug": "gc2",
  "name": "과천주암",
- "updated": "2026-12-29 03:46 UTC",
+ "updated": "2026-12-30 01:56 UTC",
  "lat": null,
  "lon": null,
  "trades": {
@@ -10,8 +10,8 @@
    40,
    85
   ],
-  "count_all": 50,
-  "new84_count": 41,
+  "count_all": 52,
+  "new84_count": 43,
   "new84_median": 219000,
   "new84_recent": [
    {
@@ -22,6 +22,24 @@
     "price": 236000,
     "built": 2021,
     "date": "2026-12-17"
+   },
+   {
+    "apt": "래미안슈르",
+    "umd": "원문동",
+    "area": 59.973,
+    "floor": "8",
+    "price": 190000,
+    "built": 2008,
+    "date": "2026-12-12"
+   },
+   {
+    "apt": "래미안센트럴스위트",
+    "umd": "별양동",
+    "area": 84.93,
+    "floor": "16",
+    "price": 220000,
+    "built": 2018,
+    "date": "2026-12-11"
    },
    {
     "apt": "과천위버필드",
@@ -49,24 +67,6 @@
     "price": 248000,
     "built": 2022,
     "date": "2026-11-29"
-   },
-   {
-    "apt": "과천린파밀리에",
-    "umd": "갈현동",
-    "area": 84.81,
-    "floor": "25",
-    "price": 183000,
-    "built": 2024,
-    "date": "2026-11-23"
-   },
-   {
-    "apt": "래미안슈르",
-    "umd": "원문동",
-    "area": 84.961,
-    "floor": "18",
-    "price": 228000,
-    "built": 2008,
-    "date": "2026-11-20"
    }
   ],
   "months": 4,
@@ -160,15 +160,26 @@
     "median": 266000
    },
    {
+    "apt": "래미안센트럴스위트",
+    "umd": "별양동",
+    "built": 2018,
+    "n": 1,
+    "last": 220000,
+    "last_date": "2026-12-11",
+    "last_floor": "16",
+    "last_area": 84.93,
+    "median": 220000
+   },
+   {
     "apt": "래미안슈르",
     "umd": "원문동",
     "built": 2008,
-    "n": 10,
-    "last": 228000,
-    "last_date": "2026-11-20",
-    "last_floor": "18",
-    "last_area": 84.961,
-    "median": 210000
+    "n": 11,
+    "last": 190000,
+    "last_date": "2026-12-12",
+    "last_floor": "8",
+    "last_area": 59.973,
+    "median": 190000
    },
    {
     "apt": "래미안에코팰리스",
@@ -193,6 +204,6 @@
     "median": 280000
    }
   ],
-  "near_count": 41
+  "near_count": 43
  }
 }
