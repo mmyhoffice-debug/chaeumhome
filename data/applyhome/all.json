@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 15:57 UTC",
+ "updated": "2026-12-30 02:14 UTC",
  "since": "2026-10-31",
  "errors": [],
  "items": [
@@ -30,6 +30,258 @@
    "company": "한국투자부동산신탁 주식회사",
    "price": "11억 8,241만 원",
    "priceNote": "부터 (39㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910304_2026910304",
+   "kind": "remndr",
+   "name": "더샵 분당하이스트(2차)",
+   "type": "무순위",
+   "area": "경기",
+   "addr": "경기도 성남시 분당구 정자동 90번지",
+   "posted": "2026-11-23",
+   "start": "2026-11-30",
+   "end": "2026-11-30",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-03",
+   "cntrct": [
+    "2026-12-05",
+    "2026-12-05"
+   ],
+   "units": 34,
+   "movein": "2027.12",
+   "home": "https://더샵분당하이스트.kr",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910304&pblancNo=2026910304",
+   "company": "느티마을4단지 리모델링주택조합",
+   "price": "23억 200만 원",
+   "priceNote": "부터 (74㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026930048_2026930048",
+   "kind": "remndr",
+   "name": "동탄신도시 금강펜테리움 7차 센트럴파크 불법행위재공급",
+   "type": "불법행위 재공급",
+   "area": "경기",
+   "addr": "경기도 화성시 신동 동탄2택지개발지구(A57-2블럭)",
+   "posted": "2026-11-23",
+   "start": "2026-11-30",
+   "end": "2026-11-30",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-03",
+   "cntrct": [
+    "2026-12-10",
+    "2026-12-10"
+   ],
+   "units": 1,
+   "movein": "2027.01",
+   "home": "https://blog.naver.com/kkvista",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930048&pblancNo=2026930048",
+   "company": "주식회사 하이아트이앤씨",
+   "price": "5억 5,320만 원",
+   "priceNote": "부터 (84㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910303_2026910303",
+   "kind": "remndr",
+   "name": "동탄신도시 금강펜테리움 7차 센트럴파크(2차)",
+   "type": "무순위",
+   "area": "경기",
+   "addr": "경기도 화성시 동탄구 동탄신리천로8길 17, 동탄신도시 금강펜테리움 7차 센트럴파크",
+   "posted": "2026-11-23",
+   "start": "2026-11-30",
+   "end": "2026-11-30",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-03",
+   "cntrct": [
+    "2026-12-10",
+    "2026-12-10"
+   ],
+   "units": 4,
+   "movein": "2027.01",
+   "home": "https://blog.naver.com/kkvista",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910303&pblancNo=2026910303",
+   "company": "주식회사 하이아트이앤씨",
+   "price": "5억 5,320만 원",
+   "priceNote": "부터 (84㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910294_2026910294",
+   "kind": "remndr",
+   "name": "신분평 에피트 더웨이시티",
+   "type": "무순위",
+   "area": "충북",
+   "addr": "충청북도 청주시 서원구 장성동 135번지 일원(장성지구 A2블럭)",
+   "posted": "2026-11-25",
+   "start": "2026-11-30",
+   "end": "2026-11-30",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-03",
+   "cntrct": [
+    "2026-12-04",
+    "2026-12-04"
+   ],
+   "units": 395,
+   "movein": "2029.09",
+   "home": "https://brand.hldni.com/thewaycity/",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910294&pblancNo=2026910294",
+   "company": "유한회사 에이치엠서빈",
+   "price": "3억 9,290만 원",
+   "priceNote": "부터 (59㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910289_2026910289",
+   "kind": "remndr",
+   "name": "이안 엑소디움 에이펙스",
+   "type": "무순위",
+   "area": "대구",
+   "addr": "대구광역시 달서구 감삼동 599-51 (도로명주소 : 대구광역시 달서구 달구벌대로 1514)",
+   "posted": "2026-11-23",
+   "start": "2026-11-30",
+   "end": "2026-11-30",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-03",
+   "cntrct": [
+    "2026-12-10",
+    "2026-12-10"
+   ],
+   "units": 6,
+   "movein": "2026.12",
+   "home": "",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910289&pblancNo=2026910289",
+   "company": "(주)위성도시건설",
+   "price": "6억 4,350만 원",
+   "priceNote": "부터 (84㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910305_2026910305",
+   "kind": "remndr",
+   "name": "판교TH212(2차)",
+   "type": "무순위",
+   "area": "경기",
+   "addr": "경기도 성남시 분당구 판교대장지구 B2, B3BL",
+   "posted": "2026-11-23",
+   "start": "2026-11-30",
+   "end": "2026-11-30",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-03",
+   "cntrct": [
+    "2026-12-10",
+    "2026-12-10"
+   ],
+   "units": 1,
+   "movein": "2027.01",
+   "home": "https://blog.naver.com/kkvista",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910305&pblancNo=2026910305",
+   "company": "(주)하이아트",
+   "price": "15억 9,300만 원",
+   "priceNote": "부터 (128㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910301_2026910301",
+   "kind": "remndr",
+   "name": "이천 서희스타힐스 SKY (조합원 취소분)",
+   "type": "무순위",
+   "area": "경기",
+   "addr": "경기도 이천시 안흥동 279-1번지 일원",
+   "posted": "2026-11-23",
+   "start": "2026-12-01",
+   "end": "2026-12-01",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-04",
+   "cntrct": [
+    "2026-12-08",
+    "2026-12-08"
+   ],
+   "units": 3,
+   "movein": "2029.01",
+   "home": "http://www.이천서희스타힐스스카이.com",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910301&pblancNo=2026910301",
+   "company": "안흥동 지역주택조합",
+   "price": "6억 3,050만 원",
+   "priceNote": "부터 (84㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910302_2026910302",
+   "kind": "remndr",
+   "name": "한화포레나 영흥숲(4차)",
+   "type": "무순위",
+   "area": "경기",
+   "addr": "경기도 수원시 영통구 원천동 333-1번지 일원",
+   "posted": "2026-11-23",
+   "start": "2026-12-01",
+   "end": "2026-12-01",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-04",
+   "cntrct": [
+    "2026-12-11",
+    "2026-12-11"
+   ],
+   "units": 2,
+   "movein": "2026.12",
+   "home": "",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910302&pblancNo=2026910302",
+   "company": "(주)한화",
+   "price": "5억 1,220만 원",
+   "priceNote": "부터 (66㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910311_2026910311",
+   "kind": "remndr",
+   "name": "향남역 그로브 스위첸",
+   "type": "무순위",
+   "area": "경기",
+   "addr": "경기도 화성특례시 만세구 향남읍 하길리 404-2번지 일원",
+   "posted": "2026-11-26",
+   "start": "2026-12-01",
+   "end": "2026-12-01",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-04",
+   "cntrct": [
+    "2026-12-11",
+    "2026-12-11"
+   ],
+   "units": 2,
+   "movein": "2029.06",
+   "home": "https://향남역스위첸.com",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910311&pblancNo=2026910311",
+   "company": "대신자산신탁 주식회사",
+   "price": "4억 4,940만 원",
+   "priceNote": "부터 (71㎡) · 최고가 기준"
   },
   {
    "id": "h2026000585_2026000585",
@@ -284,6 +536,34 @@
    "priceNote": "부터 (59㎡) · 최고가 기준"
   },
   {
+   "id": "h2026930047_2026930047",
+   "kind": "remndr",
+   "name": "청량리 롯데캐슬 하이루체",
+   "type": "불법행위 재공급",
+   "area": "서울",
+   "addr": "서울특별시 동대문구 청량리동 199번지 일원",
+   "posted": "2026-11-26",
+   "start": "2026-12-02",
+   "end": "2026-12-02",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-07",
+   "cntrct": [
+    "2026-12-10",
+    "2026-12-10"
+   ],
+   "units": 1,
+   "movein": "2026.12",
+   "home": "https://www.lottecastle.co.kr/APT/AT00395/main/index.do",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930047&pblancNo=2026930047",
+   "company": "청량리제7구역주택재개발정비사업조합",
+   "price": "8억 2,383만 원",
+   "priceNote": "부터 (59㎡) · 최고가 기준"
+  },
+  {
    "id": "h2026000589_2026000589",
    "kind": "apt",
    "name": "트리븐 가흥",
@@ -312,6 +592,118 @@
    "priceNote": "부터 (84㎡) · 최고가 기준"
   },
   {
+   "id": "h2026930049_2026930049",
+   "kind": "remndr",
+   "name": "e편한세상 시흥장현 퍼스트베뉴",
+   "type": "불법행위 재공급",
+   "area": "경기",
+   "addr": "경기도 시흥시 장현천로155(시흥장현 공공주택지구 B-10블록)",
+   "posted": "2026-12-02",
+   "start": "2026-12-07",
+   "end": "2026-12-07",
+   "spsply": [
+    "2026-12-07",
+    "2026-12-07"
+   ],
+   "rank1": "",
+   "ann": "2026-12-10",
+   "cntrct": [
+    "2027-01-19",
+    "2027-01-19"
+   ],
+   "units": 1,
+   "movein": "2027.03",
+   "home": "",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930049&pblancNo=2026930049",
+   "company": "시흥도시공사",
+   "price": "4억 5,700만 원",
+   "priceNote": "부터 (84㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910312_2026910312",
+   "kind": "remndr",
+   "name": "아크메르 동탄 95",
+   "type": "무순위",
+   "area": "경기",
+   "addr": "경기도 화성특례시 동탄구 반송동 95번지[동탄(1) M1-1-2블록]",
+   "posted": "2026-12-02",
+   "start": "2026-12-07",
+   "end": "2026-12-07",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-10",
+   "cntrct": [
+    "2026-12-12",
+    "2026-12-12"
+   ],
+   "units": 182,
+   "movein": "2032.01",
+   "home": "https://아크메르동탄.kr",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910312&pblancNo=2026910312",
+   "company": "케이비부동산신탁(주)",
+   "price": "17억 1,210만 원",
+   "priceNote": "부터 (84㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910313_2026910313",
+   "kind": "remndr",
+   "name": "아크메르 동탄 99",
+   "type": "무순위",
+   "area": "경기",
+   "addr": "경기도 화성특례시 동탄구 반송동 99번지[동탄(1) M1-2-2블록]",
+   "posted": "2026-12-02",
+   "start": "2026-12-07",
+   "end": "2026-12-07",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-10",
+   "cntrct": [
+    "2026-12-12",
+    "2026-12-12"
+   ],
+   "units": 371,
+   "movein": "2032.01",
+   "home": "https://아크메르동탄.kr",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313",
+   "company": "케이비부동산신탁(주)",
+   "price": "17억 1,420만 원",
+   "priceNote": "부터 (84㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910308_2026910308",
+   "kind": "remndr",
+   "name": "화성 향남 롯데캐슬 시그니처",
+   "type": "무순위",
+   "area": "경기",
+   "addr": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
+   "posted": "2026-12-02",
+   "start": "2026-12-08",
+   "end": "2026-12-08",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-11",
+   "cntrct": [
+    "2026-12-12",
+    "2026-12-12"
+   ],
+   "units": 37,
+   "movein": "2029.12",
+   "home": "https://www.hwaseong-lottecastlesignature.com",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308",
+   "company": "신영부동산신탁 주식회사",
+   "price": "5억 3,900만 원",
+   "priceNote": "부터 (84㎡) · 최고가 기준"
+  },
+  {
    "id": "h2026000592_2026000592",
    "kind": "apt",
    "name": "경북도청 푸르지오 퍼스티온",
@@ -337,6 +729,62 @@
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000592&pblancNo=2026000592",
    "company": "(주)대우건설,중흥건설(주),제일건설(주)",
    "price": "4억 3,610만 원",
+   "priceNote": "부터 (84㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910310_2026910310",
+   "kind": "remndr",
+   "name": "계양신도시 카이브 유보라(AC3BL)",
+   "type": "무순위",
+   "area": "인천",
+   "addr": "인천광역시 계양구 동양동 458-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC3블록)",
+   "posted": "2026-12-04",
+   "start": "2026-12-09",
+   "end": "2026-12-09",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-14",
+   "cntrct": [
+    "2026-12-17",
+    "2026-12-17"
+   ],
+   "units": 190,
+   "movein": "2029.08",
+   "home": "https://www.gy-bando.com",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910310&pblancNo=2026910310",
+   "company": "(주)반도건설",
+   "price": "8억 1,850만 원",
+   "priceNote": "부터 (84㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910309_2026910309",
+   "kind": "remndr",
+   "name": "계양신도시 카이브 유보라(AC4BL)",
+   "type": "무순위",
+   "area": "인천",
+   "addr": "인천광역시 계양구 동양동 420-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC4블록)",
+   "posted": "2026-12-04",
+   "start": "2026-12-09",
+   "end": "2026-12-09",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-14",
+   "cntrct": [
+    "2026-12-17",
+    "2026-12-17"
+   ],
+   "units": 176,
+   "movein": "2029.08",
+   "home": "https://www.gy-bando.com",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910309&pblancNo=2026910309",
+   "company": "(주)반도건설",
+   "price": "8억 1,450만 원",
    "priceNote": "부터 (84㎡) · 최고가 기준"
   },
   {
@@ -592,6 +1040,146 @@
    "priceNote": "부터 (59㎡) · 최고가 기준"
   },
   {
+   "id": "h2026910315_2026910315",
+   "kind": "remndr",
+   "name": "중앙하이츠 구성 플랫폼시티",
+   "type": "무순위",
+   "area": "경기",
+   "addr": "경기도 용인시 기흥구 마북동 298-1번지 일원",
+   "posted": "2026-12-09",
+   "start": "2026-12-14",
+   "end": "2026-12-14",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-17",
+   "cntrct": [
+    "2026-12-22",
+    "2026-12-22"
+   ],
+   "units": 21,
+   "movein": "2028.06",
+   "home": "https://www.중앙하이츠구성플랫폼시티.com",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910315&pblancNo=2026910315",
+   "company": "마북동298의1번지일원가로주택정비사업조합",
+   "price": "5억 7,730만 원",
+   "priceNote": "부터 (59㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910321_2026910321",
+   "kind": "remndr",
+   "name": "청라 아크원 푸르지오",
+   "type": "무순위",
+   "area": "인천",
+   "addr": "인천광역시 서해구 청라동 86-1번지 (청라국제업무단지 M5BL)",
+   "posted": "2026-12-08",
+   "start": "2026-12-14",
+   "end": "2026-12-14",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-17",
+   "cntrct": [
+    "2026-12-23",
+    "2026-12-23"
+   ],
+   "units": 324,
+   "movein": "2031.08",
+   "home": "https://www.arkone-prugio.com",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321",
+   "company": "(주)청라스마트시티",
+   "price": "8억 8,210만 원",
+   "priceNote": "부터 (84㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910320_2026910320",
+   "kind": "remndr",
+   "name": "평택 고덕 우미 린 더 프리미어",
+   "type": "무순위",
+   "area": "경기",
+   "addr": "경기도 평택시 고덕 국제화계획지구 내 Abc-33블록",
+   "posted": "2026-12-08",
+   "start": "2026-12-14",
+   "end": "2026-12-14",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-17",
+   "cntrct": [
+    "2026-12-22",
+    "2026-12-22"
+   ],
+   "units": 5,
+   "movein": "2029.05",
+   "home": "https://pg2.lynn.co.kr/",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320",
+   "company": "우미건설(주),지에스건설(주),이에스아이주식회사",
+   "price": "6억 6,760만 원",
+   "priceNote": "부터 (111㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910319_2026910319",
+   "kind": "remndr",
+   "name": "남춘천 센트레빌",
+   "type": "무순위",
+   "area": "강원",
+   "addr": "강원특별자치도 춘천시 효자동 681-12 일원",
+   "posted": "2026-12-10",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-18",
+   "cntrct": [
+    "2026-12-24",
+    "2026-12-24"
+   ],
+   "units": 119,
+   "movein": "2030.10",
+   "home": "https://www.남춘천센트레빌.com",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910319&pblancNo=2026910319",
+   "company": "(주)케이티에스테이트",
+   "price": "4억 6,513만 원",
+   "priceNote": "부터 (59㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910316_2026910316",
+   "kind": "remndr",
+   "name": "연산 센텀 월드메르디앙",
+   "type": "무순위",
+   "area": "부산",
+   "addr": "부산광역시 연제구 연산동 418-8(외1필지)",
+   "posted": "2026-12-10",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-18",
+   "cntrct": [
+    "2026-12-22",
+    "2026-12-22"
+   ],
+   "units": 10,
+   "movein": "2029.04",
+   "home": "https://www.연산센텀월드메르디앙.com",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910316&pblancNo=2026910316",
+   "company": "연산동태광맨션가로주택정비사업조합",
+   "price": "4억 2,316만 원",
+   "priceNote": "부터 (59㎡) · 최고가 기준"
+  },
+  {
    "id": "h2026000619_2026000619",
    "kind": "apt",
    "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
@@ -617,6 +1205,62 @@
    "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
    "company": "양지지구 2블럭 지역주택조합",
    "price": "4억 1,900만 원",
+   "priceNote": "부터 (59㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910314_2026910314",
+   "kind": "remndr",
+   "name": "천왕역 모아엘가 트레뷰(12차)",
+   "type": "무순위",
+   "area": "서울",
+   "addr": "서울특별시 구로구 오리로 1165",
+   "posted": "2026-12-10",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-18",
+   "cntrct": [
+    "2026-12-21",
+    "2026-12-21"
+   ],
+   "units": 18,
+   "movein": "2027.03",
+   "home": "https://천왕역모아엘가트레뷰.net",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314",
+   "company": "주식회사 이레에이치앤씨",
+   "price": "10억 7,600만 원",
+   "priceNote": "부터 (84㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910317_2026910317",
+   "kind": "remndr",
+   "name": "형곡 센트럴 아테라",
+   "type": "무순위",
+   "area": "경북",
+   "addr": "경상북도 구미시 형곡동 141-11번지 외 3필지",
+   "posted": "2026-12-11",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-21",
+   "cntrct": [
+    "2026-12-29",
+    "2026-12-29"
+   ],
+   "units": 72,
+   "movein": "2028.12",
+   "home": "https://arterahg.co.kr",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910317&pblancNo=2026910317",
+   "company": "형곡3주공재건축정비사업조합",
+   "price": "3억 8,200만 원",
    "priceNote": "부터 (59㎡) · 최고가 기준"
   },
   {
@@ -760,6 +1404,34 @@
    "priceNote": "부터 (59㎡) · 최고가 기준"
   },
   {
+   "id": "h2026910324_2026910324",
+   "kind": "remndr",
+   "name": "두산위브더제니스 센트럴 사하",
+   "type": "무순위",
+   "area": "부산",
+   "addr": "부산광역시 사하구 장림로 199 (장림동 1154번지)",
+   "posted": "2026-12-17",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-28",
+   "cntrct": [
+    "2027-01-05",
+    "2027-01-05"
+   ],
+   "units": 1,
+   "movein": "2027.01",
+   "home": "",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910324&pblancNo=2026910324",
+   "company": "장림1구역주택재개발정비사업조합",
+   "price": "4억 6,000만 원",
+   "priceNote": "부터 (84㎡) · 최고가 기준"
+  },
+  {
    "id": "h2026000635_2026000635",
    "kind": "apt",
    "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
@@ -870,6 +1542,34 @@
    "company": "용두동지역주택조합",
    "price": "5억 2,080만 원",
    "priceNote": "부터 (59㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910323_2026910323",
+   "kind": "remndr",
+   "name": "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)",
+   "type": "무순위",
+   "area": "경기",
+   "addr": "경기도 화성시 동탄구 동탄신리천로8길 46, 동탄신도시 금강펜테리움 6차 센트럴파크",
+   "posted": "2026-12-18",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-29",
+   "cntrct": [
+    "2027-01-11",
+    "2027-01-12"
+   ],
+   "units": 7,
+   "movein": "2027.02",
+   "home": "https://blog.naver.com/kkvista",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910323&pblancNo=2026910323",
+   "company": "(주)금강주택",
+   "price": "4억 6,960만 원",
+   "priceNote": "부터 (84㎡) · 최고가 기준"
   },
   {
    "id": "h2026000606_2026000606",
@@ -1068,6 +1768,146 @@
    "priceNote": "부터 (84㎡) · 최고가 기준"
   },
   {
+   "id": "h2026910325_2026910325",
+   "kind": "remndr",
+   "name": "더샵 트리센트(조합원 자격상실 세대분)",
+   "type": "무순위",
+   "area": "부산",
+   "addr": "부산광역시 남구 문현동 334번지 일원",
+   "posted": "2026-12-22",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-31",
+   "cntrct": [
+    "2027-01-08",
+    "2027-01-08"
+   ],
+   "units": 2,
+   "movein": "2029.12",
+   "home": "https://www.더샵트리센트.kr",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910325&pblancNo=2026910325",
+   "company": "문현마루지역주택조합",
+   "price": "8억 2,300만 원",
+   "priceNote": "부터 (84㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910326_2026910326",
+   "kind": "remndr",
+   "name": "아르뮤제자이",
+   "type": "무순위",
+   "area": "경기",
+   "addr": "경기도 안산시 상록구 성포동 586번지 일원",
+   "posted": "2026-12-21",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2027-01-04",
+   "cntrct": [
+    "2027-01-05",
+    "2027-01-05"
+   ],
+   "units": 156,
+   "movein": "2031.03",
+   "home": "https://xi.co.kr/armusee",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910326&pblancNo=2026910326",
+   "company": "우리자산신탁 주식회사",
+   "price": "11억 500만 원",
+   "priceNote": "부터 (84㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026930052_2026930052",
+   "kind": "remndr",
+   "name": "평택지제역자이",
+   "type": "불법행위 재공급",
+   "area": "경기",
+   "addr": "경기도 평택시 지제동삭3로 11(영신지구 도시개발사업구역 A3BL)",
+   "posted": "2026-12-23",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "spsply": [
+    "2026-12-28",
+    "2026-12-28"
+   ],
+   "rank1": "",
+   "ann": "2027-01-04",
+   "cntrct": [
+    "2027-01-12",
+    "2027-01-12"
+   ],
+   "units": 1,
+   "movein": "2027.03",
+   "home": "",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930052&pblancNo=2026930052",
+   "company": "교보자산신탁(주)",
+   "price": "4억 8,680만 원",
+   "priceNote": "부터 (84㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910327_2026910327",
+   "kind": "remndr",
+   "name": "해링턴 플레이스 문래",
+   "type": "무순위",
+   "area": "서울",
+   "addr": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+   "posted": "2026-12-23",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2027-01-04",
+   "cntrct": [
+    "2027-01-09",
+    "2027-01-09"
+   ],
+   "units": 128,
+   "movein": "2030.03",
+   "home": "https://www.해링턴플레이스문래.com",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910327&pblancNo=2026910327",
+   "company": "우리자산신탁 주식회사",
+   "price": "17억 7,500만 원",
+   "priceNote": "부터 (84㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910330_2026910330",
+   "kind": "remndr",
+   "name": "호반써밋 초량",
+   "type": "무순위",
+   "area": "부산",
+   "addr": "부산광역시 동구 초량3동 659번지 일원",
+   "posted": "2026-12-21",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2026-12-31",
+   "cntrct": [
+    "2027-01-06",
+    "2027-01-06"
+   ],
+   "units": 45,
+   "movein": "2029.08",
+   "home": "https://hobansummit-choryang.co.kr/",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910330&pblancNo=2026910330",
+   "company": "초량3구역주택재개발정비사업조합",
+   "price": "5억 6,320만 원",
+   "priceNote": "부터 (59㎡) · 최고가 기준"
+  },
+  {
    "id": "h2026000616_2026000616",
    "kind": "apt",
    "name": "검단 서해그랑블 라비에",
@@ -1150,6 +1990,34 @@
    "company": "한국자산신탁(주)",
    "price": "6억 9,440만 원",
    "priceNote": "부터 (84㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026930054_2026930054",
+   "kind": "remndr",
+   "name": "동작 보라매역 프리센트",
+   "type": "불법행위 재공급",
+   "area": "서울",
+   "addr": "서울특별시 동작구 신대방동 377-1",
+   "posted": "2026-12-24",
+   "start": "2026-12-29",
+   "end": "2026-12-30",
+   "spsply": [
+    "2026-12-29",
+    "2026-12-29"
+   ],
+   "rank1": "",
+   "ann": "2027-01-05",
+   "cntrct": [
+    "2027-01-19",
+    "2027-01-21"
+   ],
+   "units": 2,
+   "movein": "2027.01",
+   "home": "https://pricent.co.kr/",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054",
+   "company": "대신자산신탁 주식회사",
+   "price": "6억 6,100만 원",
+   "priceNote": "부터 (42㎡) · 최고가 기준"
   },
   {
    "id": "h2026000648_2026000648",
@@ -1292,6 +2160,34 @@
    "priceNote": "부터 (84㎡) · 최고가 기준"
   },
   {
+   "id": "h2026910329_2026910329",
+   "kind": "remndr",
+   "name": "구미 파크원 데시앙",
+   "type": "무순위",
+   "area": "경북",
+   "addr": "경상북도 구미시 도량동 산40-4번지 일원",
+   "posted": "2026-12-28",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2027-01-07",
+   "cntrct": [
+    "2027-01-14",
+    "2027-01-14"
+   ],
+   "units": 217,
+   "movein": "2030.02",
+   "home": "https://구미파크원데시앙.com",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910329&pblancNo=2026910329",
+   "company": "지엠파크 주식회사",
+   "price": "5억 9,800만 원",
+   "priceNote": "부터 (98㎡) · 최고가 기준"
+  },
+  {
    "id": "h2026000644_2026000644",
    "kind": "apt",
    "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
@@ -1318,6 +2214,34 @@
    "company": "한국토지주택공사 경기남부지역본부",
    "price": "4억 534만 원",
    "priceNote": "부터 (51㎡) · 최고가 기준"
+  },
+  {
+   "id": "h2026910322_2026910322",
+   "kind": "remndr",
+   "name": "청계 노르웨이숲(15차)",
+   "type": "무순위",
+   "area": "서울",
+   "addr": "서울특별시 중구 황학동 1756번지 일원",
+   "posted": "2026-12-28",
+   "start": "2027-01-04",
+   "end": "2027-01-05",
+   "spsply": [
+    "",
+    ""
+   ],
+   "rank1": "",
+   "ann": "2027-01-08",
+   "cntrct": [
+    "2027-01-14",
+    "2027-01-17"
+   ],
+   "units": 10,
+   "movein": "2028.07",
+   "home": "https://청계노르웨이숲.com",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322",
+   "company": "황학동청계지역주택조합",
+   "price": "7억 4,826만 원",
+   "priceNote": "부터 (39㎡) · 최고가 기준"
   },
   {
    "id": "h2026000651_2026000651",
