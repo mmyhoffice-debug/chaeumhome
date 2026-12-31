@@ -2,7 +2,7 @@
  "coord_ok": false,
  "slug": "daejeon-youth",
  "name": "대전 자양동",
- "updated": "2026-12-30 01:55 UTC",
+ "updated": "2026-12-31 01:46 UTC",
  "lat": null,
  "lon": null,
  "trades": {
@@ -10,63 +10,63 @@
    10,
    85
   ],
-  "count_all": 519,
-  "new84_count": 492,
+  "count_all": 535,
+  "new84_count": 508,
   "new84_median": 28000,
   "new84_recent": [
    {
-    "apt": "한울",
-    "umd": "용전동",
-    "area": 25.337,
-    "floor": "12",
-    "price": 6500,
-    "built": 2002,
-    "date": "2026-12-27"
-   },
-   {
-    "apt": "아침마을",
-    "umd": "가양동",
-    "area": 84.76,
-    "floor": "22",
-    "price": 36000,
-    "built": 2011,
-    "date": "2026-12-27"
-   },
-   {
-    "apt": "어진마을",
-    "umd": "인동",
-    "area": 59.98,
+    "apt": "한밭자이",
+    "umd": "삼성동",
+    "area": 59.9929,
     "floor": "13",
-    "price": 23000,
-    "built": 2007,
-    "date": "2026-12-26"
+    "price": 30000,
+    "built": 2006,
+    "date": "2026-12-29"
    },
    {
-    "apt": "아침마을",
-    "umd": "가양동",
-    "area": 84.76,
-    "floor": "11",
-    "price": 37900,
+    "apt": "대신새들뫼1단지",
+    "umd": "대동",
+    "area": 84.98,
+    "floor": "7",
+    "price": 41300,
+    "built": 2010,
+    "date": "2026-12-29"
+   },
+   {
+    "apt": "신흥SKVIEW",
+    "umd": "신흥동",
+    "area": 84.9717,
+    "floor": "3",
+    "price": 54000,
+    "built": 2022,
+    "date": "2026-12-29"
+   },
+   {
+    "apt": "스마트뷰",
+    "umd": "성남동",
+    "area": 84.89,
+    "floor": "1",
+    "price": 32000,
     "built": 2011,
-    "date": "2026-12-26"
+    "date": "2026-12-29"
    },
    {
-    "apt": "휴먼시아2단지",
-    "umd": "천동",
-    "area": 75.61,
-    "floor": "11",
-    "price": 24500,
-    "built": 2008,
-    "date": "2026-12-26"
+    "apt": "은어송하늘채리버뷰",
+    "umd": "대성동",
+    "area": 59.9307,
+    "floor": "30",
+    "price": 36400,
+    "built": 2024,
+    "date": "2026-12-28"
    },
    {
-    "apt": "위드힐",
-    "umd": "천동",
-    "area": 84.99,
+    "apt": "홍도",
+    "umd": "홍도동",
+    "area": 84.735,
     "floor": "5",
-    "price": 34500,
-    "built": 2013,
-    "date": "2026-12-26"
+    "price": 24000,
+    "built": 1996,
+    "date": "2026-12-28"
    }
   ],
   "months": 4,
@@ -97,11 +97,11 @@
     "apt": "신흥SKVIEW",
     "umd": "신흥동",
     "built": 2022,
-    "n": 38,
-    "last": 42300,
-    "last_date": "2026-12-19",
-    "last_floor": "16",
-    "last_area": 59.9649,
+    "n": 39,
+    "last": 54000,
+    "last_date": "2026-12-29",
+    "last_floor": "3",
+    "last_area": 84.9717,
     "median": 42000
    },
    {
@@ -119,12 +119,12 @@
     "apt": "이스트시티1단지",
     "umd": "대동",
     "built": 2018,
-    "n": 14,
-    "last": 35200,
-    "last_date": "2026-12-22",
-    "last_floor": "8",
-    "last_area": 59.95,
-    "median": 51000
+    "n": 15,
+    "last": 42800,
+    "last_date": "2026-12-28",
+    "last_floor": "6",
+    "last_area": 74.95,
+    "median": 42800
    },
    {
     "apt": "이스트시티2단지",
@@ -174,10 +174,10 @@
     "apt": "대신새들뫼1단지",
     "umd": "대동",
     "built": 2010,
-    "n": 4,
-    "last": 39500,
-    "last_date": "2026-12-11",
-    "last_floor": "1",
+    "n": 5,
+    "last": 41300,
+    "last_date": "2026-12-29",
+    "last_floor": "7",
     "last_area": 84.98,
     "median": 40000
    },
@@ -229,9 +229,9 @@
     "apt": "용방마을",
     "umd": "용운동",
     "built": 2003,
-    "n": 11,
-    "last": 14350,
-    "last_date": "2026-12-04",
+    "n": 12,
+    "last": 15000,
+    "last_date": "2026-12-17",
     "last_floor": "14",
     "last_area": 49.98,
     "median": 16500
@@ -292,6 +292,17 @@
     "median": 15700
    },
    {
+    "apt": "동아아파트(201)",
+    "umd": "자양동",
+    "built": 1990,
+    "n": 5,
+    "last": 17700,
+    "last_date": "2026-12-23",
+    "last_floor": "9",
+    "last_area": 84.89,
+    "median": 18000
+   },
+   {
     "apt": "삼정하이츠",
     "umd": "용운동",
     "built": 1990,
@@ -303,15 +314,15 @@
     "median": 9000
    },
    {
-    "apt": "동아아파트(201)",
+    "apt": "임광(83-6)",
     "umd": "자양동",
     "built": 1990,
-    "n": 4,
-    "last": 21500,
-    "last_date": "2026-12-14",
-    "last_floor": "6",
-    "last_area": 84.89,
-    "median": 19700
+    "n": 1,
+    "last": 10000,
+    "last_date": "2026-12-03",
+    "last_floor": "3",
+    "last_area": 76.86,
+    "median": 10000
    },
    {
     "apt": "조일",
@@ -391,6 +402,6 @@
     "median": 6700
    }
   ],
-  "near_count": 213
+  "near_count": 219
  }
 }

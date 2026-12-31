@@ -2,7 +2,7 @@
  "coord_ok": false,
  "slug": "busan-ilgwang-thes",
  "name": "부산 일광 THE S",
- "updated": "2026-12-30 01:53 UTC",
+ "updated": "2026-12-31 01:44 UTC",
  "lat": null,
  "lon": null,
  "schools": [
@@ -36,7 +36,7 @@
    80,
    86
   ],
-  "count_all": 474,
+  "count_all": 477,
   "new84_count": 48,
   "new84_median": 50000,
   "new84_recent": [
