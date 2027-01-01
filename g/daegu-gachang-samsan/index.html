@@ -237,8 +237,8 @@ function rate(P,n,adj){if(adj){if(n>=3)return 12;if(n==2)return 8}else{if(n>=4)r
 function u(){var P=num('tp'),n=+document.getElementById('tn').value,adj=document.getElementById('ta').value=='1',big=document.getElementById('tm').value=='1',red=+document.getElementById('tr').value*1e4,o=document.getElementById('to');
  if(!P){o.innerHTML='매매가를 넣으면 바로 계산됩니다';return}
  var r=rate(P,n,adj),heavy=r>=8,base=P*r/100,edu=P*(heavy?0.4:r*0.1)/100,nong=big?P*(r==12?1.0:(r==8?0.6:0.2))/100:0;
- var cut=(red&&P<=12e8&&!heavy)?Math.min(base,red):0,tot=base-cut+edu+nong;
- o.innerHTML='취득세율 <b>'+r+'%</b>'+(heavy?' <b style="color:#E03131">(중과)</b>':'')+'<br>취득세 <b>'+W(base)+'</b>'+(cut?' − 감면 <b>'+W(cut)+'</b>':'')+'<br>지방교육세 <b>'+W(edu)+'</b> · 농어촌특별세 <b>'+W(nong)+'</b><br>합계 약 <b class="big">'+W(tot)+'</b>'}
+ var cut=(red&&n===1&&P<=12e8)?Math.min(base,red):0,tot=base-cut+edu+nong;
+ o.innerHTML='취득세율 <b>'+r+'%</b>'+(heavy?' <b style="color:#E03131">(중과)</b>':'')+'<br>취득세 <b>'+W(base)+'</b>'+(cut?' − 감면 <b>'+W(cut)+'</b>':'')+'<br>지방교육세 <b>'+W(edu)+'</b> · 농어촌특별세 <b>'+W(nong)+'</b><br>합계 약 <b class="big">'+W(tot)+'</b>'+(red&&n>1?'<br><small>생애최초·출산 감면은 이 집이 1주택일 때만 계산에 넣어요</small>':'')}
 tp.addEventListener('input',function(){var d=tp.value.replace(/[^0-9]/g,'');tp.value=d?(+d).toLocaleString('ko-KR'):'';u()});
 ['tn','ta','tm','tr'].forEach(function(i){document.getElementById(i).addEventListener('input',u)});u();
 var ll=document.getElementById('ll'),lv=document.getElementById('lv');
