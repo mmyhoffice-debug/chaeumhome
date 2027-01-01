@@ -2,7 +2,7 @@
  "coord_ok": false,
  "slug": "busan-ilgwang-thes",
  "name": "부산 일광 THE S",
- "updated": "2026-12-31 01:44 UTC",
+ "updated": "2027-01-01 01:56 UTC",
  "lat": null,
  "lon": null,
  "schools": [
@@ -36,9 +36,9 @@
    80,
    86
   ],
-  "count_all": 477,
-  "new84_count": 48,
-  "new84_median": 50000,
+  "count_all": 346,
+  "new84_count": 39,
+  "new84_median": 50800,
   "new84_recent": [
    {
     "apt": "일광한신더휴센트럴포레1단지",
